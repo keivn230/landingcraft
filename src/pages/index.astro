@@ -1,0 +1,150 @@
+---
+import Base from '../layouts/Base.astro';
+import ModelCard from '../components/ModelCard.astro';
+import CompanyAdvantages from '../components/CompanyAdvantages.astro';
+import Certificates from '../components/Certificates.astro';
+import BlogCard from '../components/BlogCard.astro';
+import '../styles/generated/templates/tpl-mxsecpq5-1.css';
+import VideoFacade from '../components/VideoFacade.astro';
+import { models } from '../data/site';
+
+const aboutPoints = [
+  { title: 'Marine-Grade 5083 Aluminum:', text: '5083-H116 alloy gives high strength, excellent corrosion resistance and low maintenance in seawater.' },
+  { title: 'Quality Certifications:', text: 'CE, SGS and ISO certified, with every landing craft tested before delivery.' },
+  { title: 'Built to Order:', text: 'Hull size, deck layout and equipment are tailored to your work, from 7.9 m to 21 m.' },
+  { title: 'Factory-Direct Pricing:', text: 'Competitive factory prices, clear payment milestones and a 3-year hull structural warranty.' },
+];
+
+const advantages = [
+  { title: 'Precision Engineering', text: 'We design every landing craft in CAD/CAM to CCS standards and ultrasonically test critical welds, because at sea “close enough” is not good enough.', image: 'Poseidon-engineers-working-on-landing-craft-designs-at-their-computers.webp' },
+  { title: 'Master Craftsmanship', text: 'Your landing craft is built by our own team of more than 100 certified welders, each with at least five years of experience, for clean, sound welds that stand up to demanding sea conditions.', image: 'Welding-aluminum-hull-plates-in-the-Poseidon-factory.webp' },
+  { title: 'Proven Quality', text: 'Every landing craft passes strength, stability and electrical safety tests before it leaves the shipyard. We use certified aluminum plate and TIG/MIG welding throughout.', image: 'Company-employees-accompanied-the-client-during-the-sea-trial-testing-of-the-aluminum-landing-craft.webp' },
+  { title: 'Global Customer Support', text: 'We have delivered more than 200 landing craft to over 30 countries, including the United States, Europe and Australia, and we understand local regulatory requirements. Our team supports you from design and shipping through to after-sales service.', image: 'Poseidon-Landing-Craft-team-group-photo.webp' },
+];
+
+const certificates = [
+  'certificate-issued-by-China-Classification-Society-Certification-Co.webp',
+  'ISO-9001-quality-management-system-certificate-issued-by-China-Classification-Society-Certification-Co.webp',
+  'ISO-9001-quality-management-system-certificate.webp',
+  'quality-management-system-certificate-issued-by-China-Classification-Society-Certification-Co.webp',
+  'quality-management-system-certificate.webp',
+];
+
+const blogs = [
+  { slug: 'aluminum-landing-craft-for-passenger-and-crew-transfer', title: 'Aluminum Landing Craft for Passenger and Crew Transfer', image: 'passengers-stepping-ashore-from-a-blue-landing-craft-with-sunshade-onto-the-beach.webp' },
+  { slug: 'aluminum-landing-craft-for-fisheries-and-aquaculture', title: 'Aluminum Landing Craft for Fisheries and Aquaculture', image: 'unpainted-aluminum-landing-craft-with-wheelhouse-running-at-speed-along-a-forested-coast.webp' },
+  { slug: 'aluminum-landing-craft-for-construction-and-work-support', title: 'Aluminum Landing Craft for Construction and Work Support', image: 'grey-landing-craft-with-flybridge-loading-at-a-coastal-construction-site.webp' },
+  { slug: 'aluminum-landing-craft-for-cargo-and-supply-transport', title: 'Aluminum Landing Craft for Cargo and Supply Transport', image: 'black-aluminum-landing-craft-carrying-a-pickup-truck-on-deck-at-speed.webp' },
+];
+---
+<Base
+  title="Aluminum Landing Craft Manufacturer in China | Poseidon Boat"
+  description="Welded aluminum landing craft manufacturer in China: 7.9–21 m (26–69 ft) models built to order in 5083 aluminum. 200+ landing craft delivered to 30+ countries."
+  siteName="Poseidon Boat"
+  lang="en-US"
+  image="https://poseidonlandingcraft.com/uploads/poseidon-aluminum-landing-craft.webp"
+>
+  <Fragment slot="head">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:locale" content="en_US" />
+  </Fragment>
+
+  <section class="hero" builder-data-element="section" aria-label="Aluminum Landing Craft Manufacturer">
+    <div class="w-full" builder-data-element="container">
+      <img class="hero__image" builder-data-element="image" src="/uploads/poseidon-aluminum-landing-craft.webp" alt="Poseidon aluminum landing craft" width="1920" height="920" loading="eager" />
+      <div class="hero__content" builder-data-element="div">
+        <h1 class="hero__title" builder-data-element="heading">Aluminum Landing Craft Manufacturer — Built to Order from 7.9 to 21 m</h1>
+        <a class="hero__button btn btn--primary" builder-data-element="link" href="/products/">VIEW PRODUCTS</a>
+      </div>
+    </div>
+    <div class="container hero__features" builder-data-element="container">
+      <div class="hero__feature" builder-data-element="div"><h2 class="hero__feature-title" builder-data-element="heading">Fuel-Efficient</h2></div>
+      <div class="hero__feature" builder-data-element="div"><h2 class="hero__feature-title" builder-data-element="heading">Multi-Purpose</h2></div>
+      <div class="hero__feature" builder-data-element="div"><h2 class="hero__feature-title" builder-data-element="heading">Beach-Ready</h2></div>
+    </div>
+  </section>
+
+  <section class="section" builder-data-element="section" id="about">
+    <div class="container about__grid" builder-data-element="container">
+      <div class="about__media" builder-data-element="div">
+        <img class="about__image" builder-data-element="image" src="/uploads/Pickup-truck-driving-up-the-bow-ramp-of-an-aluminum-landing-craft-scaled.webp" alt="Pickup truck driving up the bow ramp of an aluminum landing craft" loading="lazy" width="1600" height="1756" />
+      </div>
+      <div class="about__body" builder-data-element="div">
+        <h2 class="about__title" builder-data-element="heading">About Poseidon Boat</h2>
+        <p class="about__desc" builder-data-element="text">Poseidon Landing Craft is a specialist manufacturer of aluminum landing craft, operating three modern shipyards in China. For 14 years we have built 7.9–21 m landing craft from high-strength 5083-H116 marine aluminum, and more than 200 of them now work in over 30 countries. Our landing craft hold CE, SGS and ISO certifications and are used for cargo transport, passenger and tourism services, construction support and rescue work.</p>
+        <ul class="about__list" builder-data-element="list">
+          {aboutPoints.map((p) => <li><strong>{p.title}</strong> {p.text}</li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" builder-data-element="section" id="models">
+    <div class="container" builder-data-element="container">
+      <h2 class="section__title" builder-data-element="heading">Our Landing Craft Models</h2>
+      <div class="models__grid" builder-data-element="div">
+        {models.map((m) => (
+          <ModelCard title={m.name} image={`/uploads/${m.image}`} length={m.length} beam={m.beam} payload={m.payload} />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CompanyAdvantages items={advantages} id="advantages" />
+
+  <Certificates id="certificates" />
+
+  <section class="section section--tight" builder-data-element="section" id="partners">
+    <div class="container" builder-data-element="container">
+      <h2 class="section__title" builder-data-element="heading">Strategic Partners</h2>
+      <div class="partners__image" builder-data-element="div">
+        <img class="partners__picture" builder-data-element="image" src="/uploads/Logos-of-marine-engine-and-equipment-brands-including-Yamaha-Volvo-Penta-Mercury-Garmin-and-Jotun-scaled.webp" alt="Marine engine and equipment brand partners including Yamaha, Volvo Penta, Mercury, Garmin and Jotun" loading="lazy" width="1600" height="796" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section" builder-data-element="section" id="experience">
+    <div class="container" builder-data-element="container">
+      <h2 class="section__title" builder-data-element="heading">14 Years of Manufacturing Experience</h2>
+      <div class="experience__top" builder-data-element="div">
+        <div class="experience__media" builder-data-element="div">
+          <img class="experience__image" builder-data-element="image" src="/uploads/Aerial-view-of-the-Poseidon-Landing-Craft-factory-in-Qingdao-China.webp" alt="Aerial view of the Poseidon Landing Craft factory in Qingdao, China" loading="lazy" width="1600" height="1095" />
+        </div>
+        <div class="experience__body" builder-data-element="div">
+          <p class="experience__text" builder-data-element="text">Poseidon Landing Craft is a specialist manufacturer of aluminum landing craft. We operate from a modern 21,000 m² facility with a skilled team of more than 300 people, including over 100 certified welders. Every landing craft is built to CCS standards, giving you proven durability at factory-direct prices. To date, we have delivered more than 200 landing craft to over 30 countries.</p>
+          <a class="experience__button btn btn--primary" builder-data-element="link" href="/contact-us/">CONTACT US</a>
+        </div>
+      </div>
+      <div class="experience__stats" builder-data-element="div">
+        <div class="stat" builder-data-element="div">
+          <div class="stat__label" builder-data-element="div">Factory Area</div>
+          <div class="stat__number" builder-data-element="div">21000+</div>
+          <div class="stat__unit" builder-data-element="div">Square Meters</div>
+        </div>
+        <div class="stat" builder-data-element="div">
+          <div class="stat__label" builder-data-element="div">Our Team</div>
+          <div class="stat__number" builder-data-element="div">300+</div>
+          <div class="stat__unit" builder-data-element="div">Employees</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" builder-data-element="section" id="video">
+    <div class="container" builder-data-element="container">
+      <h2 class="section__title" builder-data-element="heading">Factory Video</h2>
+      <VideoFacade video="2R_AaiJg5Rc" title="Poseidon Landing Craft Factory Video" />
+    </div>
+  </section>
+
+  <section class="section" builder-data-element="section" id="blogs">
+    <div class="container" builder-data-element="container">
+      <h2 class="section__title" builder-data-element="heading">Recent Blogs</h2>
+      <div class="blogs__grid" builder-data-element="div">
+        {blogs.map((b) => (
+          <BlogCard title={b.title} image={`/uploads/${b.image}`} />
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>

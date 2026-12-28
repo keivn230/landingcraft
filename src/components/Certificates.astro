@@ -1,0 +1,22 @@
+---
+import { certificates } from '../data/company';
+
+interface Props {
+  title?: string;
+  id?: string;
+}
+
+const { title = 'Our Certificates', id } = Astro.props;
+---
+<section class="section section--tight" id={id}>
+  <div class="container">
+    <h2 class="section__title">{title}</h2>
+    <div class="certificates__grid">
+      {certificates.map((c) => (
+        <div class="certificate">
+          <img src={`/uploads/${c.src}`} alt={c.alt} loading="lazy" />
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

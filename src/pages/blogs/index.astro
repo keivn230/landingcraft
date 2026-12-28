@@ -1,0 +1,48 @@
+---
+import Base from '../../layouts/Base.astro';
+import { articles } from '../../data/content';
+import JsonLd from '../../components/JsonLd.astro';
+import BlogCard from '../../components/BlogCard.astro';
+import { absUrl, breadcrumbSchema } from '../../data/seo';
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Blog',
+    name: 'Landing Craft Guides & News',
+    url: absUrl('/blogs/'),
+    publisher: {
+      '@type': 'Organization',
+      name: 'Poseidon Boat',
+      logo: { '@type': 'ImageObject', url: absUrl('/uploads/Plogo.webp') },
+    },
+  },
+  breadcrumbSchema([
+    { name: 'Home', path: '/' },
+    { name: 'Blogs', path: '/blogs/' },
+  ]),
+];
+---
+<Base title="Landing Craft Guides & News | Poseidon Boat" description="Guides and news about aluminum landing craft: applications, sizing, materials and operations." siteName="Poseidon Boat" lang="en-US">
+  <Fragment slot="head">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <JsonLd data={schema} />
+  </Fragment>
+
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Blogs</span></nav>
+      <h1 class="page-hero__title">Landing Craft Guides &amp; News</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="blogs__grid">
+        {articles.map((b) => (
+          <BlogCard title={b.title} image={b.image} excerpt={b.excerpt} />
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,29 @@
+# build output
+dist/
+.cloudflare/
+
+# generated types
+.astro/
+
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# environment variables
+.env
+.env.production
+
+# macOS-specific files
+.DS_Store
+
+# sitereal engine state (one machine, one run)
+.sitereal/
+
+# AI assistant setup (where sitereal is on this computer; each machine writes its own)
+.mcp.json
+.codex/config.toml

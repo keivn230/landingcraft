@@ -1,0 +1,23 @@
+---
+import { faqs } from '../data/company';
+
+interface Props {
+  title?: string;
+  id?: string;
+}
+
+const { title = 'Frequently Asked Questions', id } = Astro.props;
+---
+<section class="section" id={id}>
+  <div class="container">
+    <h2 class="section__title">{title}</h2>
+    <div class="faq">
+      {faqs.map((f, i) => (
+        <details class="faq__item" open={i === 0}>
+          <summary class="faq__q">{f.q}</summary>
+          <div class="faq__a"><p>{f.a}</p></div>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

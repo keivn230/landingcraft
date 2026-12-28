@@ -1,0 +1,13 @@
+# Cloudflare Pages redirects for the old WordPress archive URLs (removed in the new site)
+/category/all-blogs/ /blogs/ 301
+/category/uncategorized/ /blogs/ 301
+/product-category/7-9m-26ft-9m-30ft-landing-craft/ /products/ 301
+/product-category/10m-33ft-12m-39ft-landing-craft/ /products/ 301
+/product-category/14m-46ft-15m-49ft-landing-craft/ /products/ 301
+/product-category/18m-59ft-21m-69ft-landing-craft/ /products/ 301
+/product-tag/fisheries-and-aquaculture/ /application/fisheries-and-aquaculture-landing-craft/ 301
+/product-tag/cargo-supply-transport/ /application/cargo-and-supply-transport-landing-craft/ 301
+/product-tag/construction-work-support/ /application/construction-and-work-support-landing-craft/ 301
+/product-tag/passenger-crew-transfer/ /application/passenger-and-crew-transfer-landing-craft/ 301
+/product-tag/emergency-response-rescue/ /application/emergency-response-and-rescue-landing-craft/ 301
+/product-tag/multi-purpose-commercial-use/ /application/multi-purpose-landing-craft/ 301

@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Thank You | Poseidon Boat" description="Thank you for contacting Poseidon Boat. We will reply within 12 hours." noindex={true} siteName="Poseidon Boat" lang="en-US">
+  <Fragment slot="head"><link rel="icon" href="/favicon.svg" type="image/svg+xml" /></Fragment>
+
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Thank You</span></nav>
+      <h1 class="page-hero__title">Thank you!</h1>
+      <p class="page-hero__lead">Thank you for contacting us. We will reply within 12 hours.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="detail-hero__actions">
+        <a class="thank-you__action btn btn--primary" href="/products/">Browse Products</a>
+        <a class="thank-you__action btn btn--outline" href="/">Back to Home</a>
+      </div>
+    </div>
+  </section>
+</Base>

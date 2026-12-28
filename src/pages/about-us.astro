@@ -1,0 +1,103 @@
+---
+import Base from '../layouts/Base.astro';
+import CompanyAdvantages from '../components/CompanyAdvantages.astro';
+import '../styles/generated/templates/tpl-mxsecpq5-1.css';
+import { aboutAdvantages, aboutReviews, faqs } from '../data/company';
+import { breadcrumbSchema, faqSchema } from '../data/seo';
+import JsonLd from '../components/JsonLd.astro';
+import VideoBlock from '../components/VideoBlock.astro';
+import Faq from '../components/Faq.astro';
+
+const schema = [
+  breadcrumbSchema([
+    { name: 'Home', path: '/' },
+    { name: 'About Us', path: '/about-us/' },
+  ]),
+  faqSchema(faqs),
+];
+---
+<Base title="Aluminum Landing Craft Manufacturer | About Poseidon" description="About Poseidon Landing Craft — 14 years manufacturing aluminum landing craft in China." siteName="Poseidon Boat" lang="en-US" image="https://poseidonlandingcraft.com/uploads/aluminum-landing-craft-beached-on-an-island-shore.webp">
+  <Fragment slot="head">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <JsonLd data={schema} />
+  </Fragment>
+
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>About Us</span></nav>
+      <h1 class="page-hero__title">Aluminum Landing Craft Manufacturer</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__body">
+          <p class="about__desc">Poseidon Boat is a specialist manufacturer of professional aluminum landing craft from 7.9 to 21 m. For 14 years we have built them from marine-grade 5083-H116 alloy for cargo transport, coastal construction, passenger services and emergency rescue, and more than 200 of our landing craft now work in over 30 countries. Every landing craft is engineered to the customer’s specification, for commercial operators and government agencies alike.</p>
+          <p class="about__desc">Whether you need a single landing craft for shallow-water cargo delivery or are preparing a tender, we build to the structural and payload requirements your project specifies. We offer full OEM/ODM services and adapt each hull design to the job. Contact us to discuss your requirements.</p>
+          <div class="about__actions" builder-data-element="div"><a class="about__button btn btn--primary" href="/contact-us/" builder-data-element="link">CONTACT US</a></div>
+        </div>
+        <div class="about__media">
+          <img class="about__image" src="/uploads/aluminum-landing-craft-beached-on-an-island-shore.webp" alt="aluminum landing craft beached on an island shore" loading="eager" width="1600" height="1200" builder-data-element="image" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__media">
+          <img class="about__image" src="/uploads/Landing-craft-with-sunshade-grounded-in-clear-shallow-water-near-the-shore.webp" alt="Landing craft with sunshade grounded in clear shallow water near the shore" loading="lazy" width="1917" height="2560" builder-data-element="image" />
+        </div>
+        <div class="about__body">
+          <h2 class="about__title">Hull Engineering &amp; Welding Standards</h2>
+          <p class="about__desc">We use only 5083-H116 marine alloy and high-quality filler wire for every hull. Our certified welders use pulsed MIG and TIG processes, and every landing craft is fitted out in-house. Because we control the whole build, we can deliver a complete turnkey package with a long hull life.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__body">
+          <h2 class="about__title">Advanced Quality Control &amp; Inspection</h2>
+          <p class="about__desc">Quality is engineered into every aluminum landing craft through a rigorous verification process. Beyond precision MIG/TIG welding, we carry out ultrasonic testing (UT) on critical stress points to verify weld integrity. Together with a leak test on every hull and sea trials, our QC procedures follow ISO, CE and CCS standards to ensure safety and reliability at sea.</p>
+        </div>
+        <div class="about__media">
+          <img class="about__image" src="/uploads/Pickup-truck-boarding-an-aluminum-landing-craft-at-a-boat-ramp.webp" alt="Pickup truck boarding an aluminum landing craft at a boat ramp" loading="lazy" width="1600" height="1600" builder-data-element="image" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CompanyAdvantages items={aboutAdvantages} />
+  <VideoBlock title="Factory Video" id="factory-video" />
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section__title">Certified Standards</h2>
+      <p class="about__desc center-lead">Poseidon landing craft are designed and built to recognized regulatory standards. All CAD/CAM designs and nesting drawings follow CCS standards, ensuring compliance with China MSA rules for coastal survey and stability. Unlike builders who outsource assembly, we manage every stage—design, fabrication and quality control—in-house, so commercial operators worldwide can rely on every landing craft we deliver.</p>
+      <figure class="figure-block">
+        <img class="certificates__image" src="/uploads/Poseidon-Landing-Craft-certificates-displayed-on-stands.webp" alt="Poseidon Landing Craft certificates displayed on stands" loading="lazy" width="1600" height="933" builder-data-element="image" />
+      </figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section__title">Customer Reviews</h2>
+      <div class="reviews__track">
+        {aboutReviews.map((r) => (
+          <article class="review">
+            <p class="review__text">“{r.text}”</p>
+            <p class="review__author">{r.author}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Faq />
+</Base>

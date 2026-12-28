@@ -1,0 +1,18 @@
+---
+import { applicationMenu } from '../data/appDetails';
+
+interface Props {
+  current?: string;
+}
+
+const { current } = Astro.props;
+---
+<nav class="app-menu" aria-label="Applications">
+  <ul class="app-menu__list">
+    {applicationMenu.map((a) => (
+      <li>
+        <span class="app-menu__link">{a.label}</span>
+      </li>
+    ))}
+  </ul>
+</nav>

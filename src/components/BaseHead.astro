@@ -1,0 +1,111 @@
+---
+/* The tags every page has in its head: each layout in src/layouts uses it. */
+import InterFontSnippet from './snippets/InterFontSnippet.astro';
+import JsonLd from './JsonLd.astro';
+import '../styles/fonts.css';
+import { SITE_URL, DEFAULT_OG_IMAGE, absUrl, clampDescription } from '../data/seo';
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+  noindex?: boolean;
+  siteName?: string;
+  canonical?: string;
+  favicon?: string;
+  type?: string;
+}
+const {
+  title = 'sitereal',
+  description: rawDescription,
+  image,
+  noindex = false,
+  siteName,
+  canonical: rawCanonical,
+  favicon,
+  type = 'website',
+} = Astro.props;
+
+const description = rawDescription ? clampDescription(rawDescription) : rawDescription;
+const canonical = rawCanonical || new URL(Astro.url.pathname, SITE_URL).href;
+const ogImage = absUrl(image || DEFAULT_OG_IMAGE);
+const gaId = import.meta.env.PUBLIC_GA_ID;
+
+const orgSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'Shandong Poseidon Marine Technology Co., Ltd.',
+  alternateName: 'Poseidon Boat',
+  url: SITE_URL,
+  logo: absUrl('/uploads/Plogo.webp'),
+  email: 'info@sdposeidon.com',
+  telephone: '+86-131-5327-5596',
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Qingdao',
+    addressRegion: 'Shandong',
+    addressCountry: 'CN',
+  },
+  sameAs: [
+    'https://www.facebook.com/profile.php?id=61564202433531',
+    'https://www.youtube.com/@PoseidonBoat_aluminum_2024/videos',
+  ],
+};
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Poseidon Boat',
+  url: SITE_URL,
+};
+---
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="generator" content="sitereal" />
+<title>{title}</title>
+{description && <meta name="description" content={description} />}
+{noindex && <meta name="robots" content="noindex, nofollow" />}
+{favicon && <link rel="icon" href={favicon} />}
+{canonical && <link rel="canonical" href={canonical} />}
+
+<meta property="og:type" content={type} />
+<meta property="og:locale" content="en_US" />
+<meta property="og:title" content={title} />
+{description && <meta property="og:description" content={description} />}
+{siteName && <meta property="og:site_name" content={siteName} />}
+{canonical && <meta property="og:url" content={canonical} />}
+{ogImage && <meta property="og:image" content={ogImage} />}
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+{description && <meta name="twitter:description" content={description} />}
+{ogImage && <meta name="twitter:image" content={ogImage} />}
+
+<InterFontSnippet />
+<JsonLd data={[orgSchema, websiteSchema]} />
+{gaId && (
+  <>
+    <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}></script>
+    <script is:inline define:vars={{ gaId }}>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', gaId);
+      document.addEventListener('sitereal:sent', function () { gtag('event', 'generate_lead', { form_location: 'inquiry' }); });
+    </script>
+  </>
+)}
+<script is:inline>
+  (function () {
+    function set() {
+      var forms = document.querySelectorAll('form[data-form]');
+      for (var i = 0; i < forms.length; i++) {
+        if (!forms[i].getAttribute('action')) forms[i].setAttribute('action', '/api/inquiry');
+      }
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', set);
+    else set();
+  })();
+</script>
+<script is:inline src="/scripts/nav.js" defer></script>
+<script is:inline src="/scripts/form.js" defer></script>
+<script is:inline src="/scripts/video.js" defer></script>

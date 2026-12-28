@@ -1,0 +1,36 @@
+---
+import { experienceText } from '../data/company';
+
+interface Props {
+  title?: string;
+  id?: string;
+}
+
+const { title = '14 Years of Manufacturing Experience', id } = Astro.props;
+---
+<section class="section" id={id}>
+  <div class="container">
+    <h2 class="section__title">{title}</h2>
+    <div class="experience__top">
+      <div class="experience__media">
+        <img src="/uploads/Aerial-view-of-the-Poseidon-Landing-Craft-factory-in-Qingdao-China.webp" alt="Aerial view of the Poseidon Landing Craft factory in Qingdao, China" loading="lazy" />
+      </div>
+      <div class="experience__body">
+        <p class="experience__text">{experienceText}</p>
+        <a class="experience__button btn btn--primary" href="/contact-us/">CONTACT US</a>
+      </div>
+    </div>
+    <div class="experience__stats">
+      <div class="stat">
+        <div class="stat__label">Factory Area</div>
+        <div class="stat__number">21000+</div>
+        <div class="stat__unit">Square Meters</div>
+      </div>
+      <div class="stat">
+        <div class="stat__label">Our Team</div>
+        <div class="stat__number">300+</div>
+        <div class="stat__unit">Employees</div>
+      </div>
+    </div>
+  </div>
+</section>

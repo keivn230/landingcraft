@@ -1,0 +1,120 @@
+---
+import Base from '../layouts/Base.astro';
+import JsonLd from '../components/JsonLd.astro';
+import { breadcrumbSchema } from '../data/seo';
+
+const schema = breadcrumbSchema([
+  { name: 'Home', path: '/' },
+  { name: 'Privacy Policy', path: '/privacy-policy/' },
+]);
+---
+<Base title="Privacy Policy | Poseidon Boat" description="How Shandong Poseidon Marine Technology Co., Ltd. handles information submitted through this website." siteName="Poseidon Boat" lang="en-US">
+  <Fragment slot="head">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <JsonLd data={schema} />
+  </Fragment>
+
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Privacy Policy</span></nav>
+      <h1 class="page-hero__title">Privacy Policy</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="prose prose--centered">
+        <h2>Privacy Policy</h2>
+        <p>POSEIDON BOAT — Website: https://poseidonlandingcraft.com</p>
+
+        <h2>1. Introduction</h2>
+        <p>POSEIDON BOAT (“we”, “our”, “us”) values your trust and is committed to protecting your personal information. We manufacture and sell aluminum landing craft and workboats globally. This Privacy Policy explains how we collect, store, and use your information when you interact with our website https://poseidonlandingcraft.com. By using our website, you consent to the practices described in this Privacy Policy.</p>
+
+        <h2>2. Data We Collect</h2>
+        <h3>2.1 Contact Form Data</h3>
+        <p>When you submit any form on our website—such as inquiry forms, quote requests, or technical support forms—we collect the information you provide, including but not limited to:</p>
+        <ul>
+          <li>Name</li>
+          <li>Email address</li>
+          <li>Phone number</li>
+          <li>Company name</li>
+          <li>Project information or message content</li>
+          <li>Any files or documents uploaded</li>
+        </ul>
+        <p>We use this information solely for our internal commercial purposes, such as responding to your inquiries, preparing quotations, and improving our services.</p>
+        <h3>2.2 Email Communication</h3>
+        <p>If you email us directly, the information in your email is stored in our company email system for customer service and project communication purposes.</p>
+        <h3>2.3 Website Usage Data</h3>
+        <p>To improve user experience and ensure website performance, our system may collect:</p>
+        <ul>
+          <li>IP address</li>
+          <li>Browser type</li>
+          <li>Device information</li>
+          <li>Anonymous usage statistics (e.g., page visits, time spent)</li>
+        </ul>
+        <p>This data is collected only for technical optimization and security monitoring.</p>
+
+        <h2>3. How We Use Your Data</h2>
+        <p>We use your personal data for the following business purposes:</p>
+        <ul>
+          <li>Responding to inquiries and providing quotations</li>
+          <li>Preparing technical information about our landing craft</li>
+          <li>Customer communication and after-sales service</li>
+          <li>Internal marketing analysis to improve our products and website</li>
+          <li>Ensuring website performance and security</li>
+        </ul>
+        <p>We do not use your data for unrelated marketing, nor do we sell any personal information.</p>
+
+        <h2>4. No Third-Party Sharing</h2>
+        <p>This is a key point of our policy:</p>
+        <h3>POSEIDON BOAT does NOT share, sell, rent, or distribute your personal information to any third party.</h3>
+        <p>Your data is used exclusively within our company for legitimate business purposes.</p>
+        <p>The only exceptions apply if required by law, such as responding to government or legal requests.</p>
+
+        <h2>5. Cookies</h2>
+        <p>Our website may use basic cookies to:</p>
+        <ul>
+          <li>Improve website functionality</li>
+          <li>Remember your browsing preferences</li>
+          <li>Analyze anonymous visitor behavior</li>
+        </ul>
+        <p>You can disable cookies in your browser at any time.</p>
+        <p>We do not use cookies to collect personal information, nor do we use advertising tracking cookies.</p>
+
+        <h2>6. Data Security</h2>
+        <p>We take appropriate technical and administrative measures to protect your data, including:</p>
+        <ul>
+          <li>SSL/HTTPS encryption</li>
+          <li>Secure email servers</li>
+          <li>Restricted internal access to customer data</li>
+        </ul>
+        <p>In the event of any data breach, we will take immediate action to secure the system and notify affected users where required.</p>
+
+        <h2>7. Data Retention</h2>
+        <p>We retain your submitted information for as long as necessary to provide customer service, prepare quotations, manage business relationships, or comply with legal obligations. You may request deletion of your data at any time, unless we are required to retain certain information for legal or security reasons.</p>
+
+        <h2>8. Your Rights</h2>
+        <p>You may request the following at any time:</p>
+        <ul>
+          <li>Access to your personal data</li>
+          <li>Correction of inaccurate information</li>
+          <li>Deletion of your data (where legally permitted)</li>
+        </ul>
+        <p>To submit a request, please contact us through our website or email.</p>
+
+        <h2>9. External Links</h2>
+        <p>Our website may contain links to third-party websites. We are not responsible for their privacy practices. Please review their policies before interacting with them.</p>
+
+        <h2>10. Release of Data for Legal Purposes</h2>
+        <p>We may release personal information if required to comply with legal obligations, government requests, or to protect our company from fraudulent or unlawful activity.</p>
+        <p>Any such disclosure will follow the laws and regulations of the relevant jurisdiction.</p>
+
+        <h2>11. Updates to This Policy</h2>
+        <p>We may update this Privacy Policy as needed. Any changes will be posted on this page with an updated revision date.</p>
+
+        <h2>Contact Us</h2>
+        <p>For questions regarding this Privacy Policy or your personal data, please contact us via our website: https://poseidonlandingcraft.com</p>
+      </div>
+    </div>
+  </section>
+</Base>

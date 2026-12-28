@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Page Not Found | Poseidon Boat" description="The page you are looking for could not be found. Browse our aluminum landing craft models or contact our team." noindex={true} siteName="Poseidon Boat" lang="en-US">
+  <Fragment slot="head"><link rel="icon" href="/favicon.svg" type="image/svg+xml" /></Fragment>
+
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>404</span></nav>
+      <h1 class="page-hero__title">Page Not Found</h1>
+      <p class="page-hero__lead">Sorry, the page you are looking for has moved or no longer exists. Browse our landing craft models or get in touch and we will point you in the right direction.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="detail-hero__actions">
+        <a class="notfound__action btn btn--primary" href="/products/">Browse Products</a>
+        <a class="notfound__action btn btn--outline" href="/blogs/">Read Blogs</a>
+        <a class="notfound__action btn btn--outline" href="/contact-us/">Contact Us</a>
+      </div>
+    </div>
+  </section>
+</Base>

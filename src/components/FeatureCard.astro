@@ -1,0 +1,34 @@
+---
+interface Props {
+  title?: string;
+  text?: string;
+}
+const { title = "Feature title", text = "One or two lines on what this feature does for the reader." } = Astro.props;
+---
+<div class="feature-card" builder-data-element="div">
+  <slot>
+    <svg class="feature-card__icon" builder-data-element="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Zm0 2.3 6.5 3.6L12 11.5 5.5 7.9 12 4.3ZM5 9.6l6 3.3v6.8l-6-3.3V9.6Zm8 10.1v-6.8l6-3.3v6.8l-6 3.3Z" /></svg>
+  </slot>
+  <h3 class="feature-card__title" builder-data-element="heading">{title}</h3>
+  <p class="feature-card__text" builder-data-element="text">{text}</p>
+</div>
+<style>
+  /* Feature card */
+  .feature-card {
+    display: grid;
+    gap: var(--space-s, .75rem);
+    align-content: start;
+    padding: var(--space-l, 1.5rem);
+    border: var(--border, 1px solid color-mix(in srgb, currentColor 15%, transparent));
+    border-radius: var(--radius-m, .5rem);
+  }
+
+  .feature-card__icon {
+    inline-size: 2rem;
+    block-size: 2rem;
+  }
+
+  .feature-card__title {
+    font-size: var(--h4, 1.75rem);
+  }
+</style>

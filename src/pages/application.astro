@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import { models } from '../data/site';
+import ModelCard from '../components/ModelCard.astro';
+import { applicationFeatures } from '../data/company';
+import ApplicationsMenu from '../components/ApplicationsMenu.astro';
+import JsonLd from '../components/JsonLd.astro';
+import { breadcrumbSchema } from '../data/seo';
+
+const schema = breadcrumbSchema([
+  { name: 'Home', path: '/' },
+  { name: 'Applications', path: '/application/' },
+]);
+---
+<Base title="Commercial Landing Craft Applications | Poseidon Boat" description="Built from marine-grade 5083 aluminum, our commercial landing craft are designed for demanding work on the water." siteName="Poseidon Boat" lang="en-US">
+  <Fragment slot="head">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <JsonLd data={schema} />
+  </Fragment>
+
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Applications</span></nav>
+      <h1 class="page-hero__title">Aluminum Landing Craft Applications</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__media">
+          <img src="/uploads/Commercial-landing-craft-carrying-a-pickup-truck-and-crew-across-a-bay.webp" alt="Commercial landing craft carrying a pickup truck and crew across a bay" loading="eager" />
+        </div>
+        <div class="about__body">
+          <h2 class="about__title">Multi-Purpose Commercial Use</h2>
+          <p class="about__desc">Built from marine-grade 5083 aluminum, our commercial landing craft are designed for demanding work on the water. As a guide, 7.9–12 m models suit aquaculture, 7.9–10 m models suit rescue work, 10–21 m models handle cargo and supply runs, 14–21 m models support construction, and the 11 m, 12 m and 21 m models serve passenger and crew transport. Deck layouts can be fully customized, so each landing craft is built around the job it needs to do.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section__title">Applications</h2>
+      <p class="about__desc">Hull size, layout and equipment can be customized to your requirements.</p>
+      <ApplicationsMenu />
+      <div class="models__grid">
+        {models.map((m) => (
+          <ModelCard title={m.name} image={`/uploads/${m.image}`} length={m.length} beam={m.beam} payload={m.payload} />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section__title">Product Features</h2>
+      <div class="feature-list">
+        {applicationFeatures.map((f) => (
+          <article>
+            <h3 class="feature-list__title">{f.title}</h3>
+            <p class="feature-list__text">{f.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>

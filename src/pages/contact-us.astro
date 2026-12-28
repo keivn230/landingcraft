@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import JsonLd from '../components/JsonLd.astro';
+import { breadcrumbSchema } from '../data/seo';
+
+const schema = breadcrumbSchema([
+  { name: 'Home', path: '/' },
+  { name: 'Contact Us', path: '/contact-us/' },
+]);
+---
+<Base title="Contact Us for a Landing Craft Quote | Poseidon Boat" description="Tell us how you will use the landing craft and we will prepare a quote. Tel +86 131 5327 5596, info@sdposeidon.com." siteName="Poseidon Boat" lang="en-US">
+  <Fragment slot="head">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <JsonLd data={schema} />
+  </Fragment>
+
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Contact Us</span></nav>
+      <h1 class="page-hero__title">Contact Us</h1>
+      <p class="page-hero__lead">Tell us how you will use the landing craft, the size or payload you need, and we will prepare a quote for you.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-card">
+          <p class="contact-card__label">Phone</p>
+          <p class="contact-card__value"><a href="tel:+8613153275596">+86 131 5327 5596</a></p>
+        </div>
+        <div class="contact-card">
+          <p class="contact-card__label">Email</p>
+          <p class="contact-card__value"><a href="mailto:info@sdposeidon.com">info@sdposeidon.com</a></p>
+        </div>
+        <div class="contact-card">
+          <p class="contact-card__label">Address</p>
+          <p class="contact-card__value">Huangdao District, Qingdao, Shandong, China</p>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <h2 class="section__title">Send Us an Inquiry</h2>
+        <form class="contact-form" data-form="contact-page-form" id="contact-form" method="post">
+          <div class="contact-form__row">
+            <div class="contact-form__field">
+              <label for="c-name">Name</label>
+              <input id="c-name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="c-email">Email</label>
+              <input id="c-email" name="email" type="email" autocomplete="email" required />
+            </div>
+          </div>
+          <div class="contact-form__field">
+            <label for="c-phone">Phone</label>
+            <input id="c-phone" name="phone" type="tel" autocomplete="tel" />
+          </div>
+          <div class="contact-form__field">
+            <label for="c-message">Message</label>
+            <textarea id="c-message" name="message" rows="6" required placeholder="Landing craft size, payload, engine preference, destination port..."></textarea>
+          </div>
+          <div class="contact-form__trap" aria-hidden="true">
+            <label for="c-company">Company</label>
+            <input id="c-company" name="company" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+          <p class="contact-form__note" data-form-part="note" role="status" aria-live="polite"></p>
+          <button class="contact-form__submit btn btn--primary" type="submit">Send Inquiry</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,32 @@
+---
+interface Props {
+  title?: string;
+  image?: string;
+  length?: string;
+  beam?: string;
+  payload?: string;
+}
+const { title = "Landing Craft", image = "/uploads/poseidon-aluminum-landing-craft.webp", length = "", beam = "", payload = "" } = Astro.props;
+---
+<article class="model-card" builder-data-element="div">
+  <div class="model-card__media" builder-data-element="div">
+    <img class="model-card__image" builder-data-element="image" src={image} alt={title} loading="lazy" />
+  </div>
+  <div class="model-card__body" builder-data-element="div">
+    <h3 class="model-card__title" builder-data-element="heading">{title}</h3>
+    <dl class="model-card__specs" builder-data-element="list">
+      <div class="model-card__spec" builder-data-element="div">
+        <dt class="model-card__spec-label" builder-data-element="text">Length</dt>
+        <dd class="model-card__spec-value" builder-data-element="text">{length}</dd>
+      </div>
+      <div class="model-card__spec" builder-data-element="div">
+        <dt class="model-card__spec-label" builder-data-element="text">Beam</dt>
+        <dd class="model-card__spec-value" builder-data-element="text">{beam}</dd>
+      </div>
+      <div class="model-card__spec" builder-data-element="div">
+        <dt class="model-card__spec-label" builder-data-element="text">Payload</dt>
+        <dd class="model-card__spec-value" builder-data-element="text">{payload}</dd>
+      </div>
+    </dl>
+  </div>
+</article>

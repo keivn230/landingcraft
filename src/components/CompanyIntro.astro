@@ -1,0 +1,27 @@
+---
+import { companyIntroGroups } from '../data/company';
+
+interface Props {
+  title?: string;
+  id?: string;
+}
+
+const { title = 'Company Introduction', id } = Astro.props;
+---
+<section class="section" id={id}>
+  <div class="container">
+    <h2 class="section__title">{title}</h2>
+    {companyIntroGroups.map((group) => (
+      <div class="company-intro__group">
+        <h3 class="company-intro__title">{group.title}</h3>
+        <div class="company-intro__grid">
+          {group.images.map((img) => (
+            <div class="company-intro__item">
+              <img src={`/uploads/${img.src}`} alt={img.alt} loading="lazy" />
+            </div>
+          ))}
+        </div>
+      </div>
+    ))}
+  </div>
+</section>

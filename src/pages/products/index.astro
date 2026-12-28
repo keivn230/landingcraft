@@ -1,0 +1,86 @@
+---
+import Base from '../../layouts/Base.astro';
+import { models, modelGroups } from '../../data/site';
+import ModelCard from '../../components/ModelCard.astro';
+import { productCategories } from '../../data/content';
+import { productIntroPoints, productAdvantages, faqs } from '../../data/company';
+import { breadcrumbSchema, faqSchema } from '../../data/seo';
+import JsonLd from '../../components/JsonLd.astro';
+import CompanyIntro from '../../components/CompanyIntro.astro';
+import CompanyAdvantages from '../../components/CompanyAdvantages.astro';
+import Faq from '../../components/Faq.astro';
+import VideoBlock from '../../components/VideoBlock.astro';
+
+const schema = [
+  breadcrumbSchema([
+    { name: 'Home', path: '/' },
+    { name: 'Products', path: '/products/' },
+  ]),
+  faqSchema(faqs),
+];
+---
+<Base title="Aluminum Landing Craft for Sale (7.9–21 m) | Poseidon Boat" description="Browse 7.9–21 m aluminum landing craft models built to order. Hull size, layout and equipment can be customized to your requirements." siteName="Poseidon Boat" lang="en-US">
+  <Fragment slot="head">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <JsonLd data={schema} />
+  </Fragment>
+
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Products</span></nav>
+      <h1 class="page-hero__title">Aluminum Landing Craft for Sale</h1>
+      <p class="page-hero__lead">Hull size, layout and equipment can be customized to your requirements.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="group-heading">Product Series</h2>
+      <div class="models__grid">
+        {productCategories.map((c) => (
+          <div class="model-card">
+            <div class="model-card__media"><img src={c.image} alt={c.h1} loading="lazy" /></div>
+            <div class="model-card__body">
+              <h3 class="model-card__title">{c.h1}</h3>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      {modelGroups.map((group) => (
+        <Fragment>
+          <h2 class="group-heading">{group}</h2>
+          <div class="models__grid">
+            {models.filter((m) => m.group === group).map((m) => (
+              <ModelCard title={m.name} image={`/uploads/${m.image}`} length={m.length} beam={m.beam} payload={m.payload} />
+            ))}
+          </div>
+        </Fragment>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section__title">Product Introduction</h2>
+      <ul class="about__list">
+        {productIntroPoints.map((p) => <li>{p}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <h2 class="section__title">Built to Your Specification</h2>
+      <figure class="figure-block">
+        <img src="/uploads/Landing-Craft-Production-Configuration-Diagram.webp" alt="Landing Craft Production Configuration Diagram" loading="lazy" />
+      </figure>
+    </div>
+  </section>
+
+  <CompanyAdvantages items={productAdvantages} title="Product Advantages" />
+
+  <CompanyIntro />
+  <Faq />
+  <VideoBlock title="Introduction Video" />
+</Base>

@@ -1,0 +1,17 @@
+---
+import VideoFacade from './VideoFacade.astro';
+
+interface Props {
+  title?: string;
+  id?: string;
+  video?: string;
+}
+
+const { title = 'Introduction Video', id = 'video', video = '2R_AaiJg5Rc' } = Astro.props;
+---
+<section class="section section--tight" id={id}>
+  <div class="container">
+    <h2 class="section__title">{title}</h2>
+    <VideoFacade video={video} title={`Poseidon Landing Craft ${title}`} />
+  </div>
+</section>

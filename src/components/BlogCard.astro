@@ -1,0 +1,15 @@
+---
+interface Props {
+  title?: string;
+  image?: string;
+  excerpt?: string;
+}
+const { title = "Landing Craft Guide", image = "/uploads/poseidon-aluminum-landing-craft.webp", excerpt = "" } = Astro.props;
+---
+<article class="blog-card" builder-data-element="div">
+  <div class="blog-card__media" builder-data-element="div">
+    <img class="blog-card__image" builder-data-element="image" src={image} alt={title} loading="lazy" />
+  </div>
+  <h3 class="blog-card__title" builder-data-element="heading">{title}</h3>
+  <p class="blog-card__excerpt" builder-data-element="text">{excerpt}</p>
+</article>
