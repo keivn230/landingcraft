@@ -5,7 +5,7 @@ interface Props {
 }
 const { video, title = 'Poseidon Landing Craft video' } = Astro.props;
 ---
-<div class="video-facade" data-video-id={video} data-video-title={title}>
+<div class="video-facade" builder-data-element="div" data-video-id={video} data-video-title={title}>
   <button class="video-facade__button" type="button" aria-label={`Play video: ${title}`}>
     <img class="video-facade__thumb" src={`https://i.ytimg.com/vi/${video}/hqdefault.jpg`} alt="" width="480" height="360" loading="lazy" decoding="async" />
     <span class="video-facade__play" aria-hidden="true">

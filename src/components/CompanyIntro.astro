@@ -8,20 +8,22 @@ interface Props {
 
 const { title = 'Company Introduction', id } = Astro.props;
 ---
-<section class="section" id={id}>
-  <div class="container">
-    <h2 class="section__title">{title}</h2>
-    {companyIntroGroups.map((group) => (
-      <div class="company-intro__group">
-        <h3 class="company-intro__title">{group.title}</h3>
-        <div class="company-intro__grid">
-          {group.images.map((img) => (
-            <div class="company-intro__item">
-              <img src={`/uploads/${img.src}`} alt={img.alt} loading="lazy" />
-            </div>
-          ))}
+<section class="section" builder-data-element="section" id={id}>
+  <div class="container" builder-data-element="container">
+    <h2 class="section__title" builder-data-element="heading">{title}</h2>
+    <div class="company-intro__groups" builder-data-element="div">
+      {companyIntroGroups.map((group) => (
+        <div class="company-intro__group" builder-data-element="div">
+          <h3 class="company-intro__title" builder-data-element="heading">{group.title}</h3>
+          <div class="company-intro__grid" builder-data-element="div">
+            {group.images.map((img) => (
+              <div class="company-intro__item" builder-data-element="div">
+                <img src={`/uploads/${img.src}`} alt={img.alt} loading="lazy" builder-data-element="image" />
+              </div>
+            ))}
+          </div>
         </div>
-      </div>
-    ))}
+      ))}
+    </div>
   </div>
 </section>

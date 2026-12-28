@@ -1,48 +1,55 @@
 ---
+import '../../styles/generated/reset.css';
 import Base from '../../layouts/Base.astro';
-import { articles } from '../../data/content';
-import JsonLd from '../../components/JsonLd.astro';
 import BlogCard from '../../components/BlogCard.astro';
-import { absUrl, breadcrumbSchema } from '../../data/seo';
-
-const schema = [
-  {
-    '@context': 'https://schema.org',
-    '@type': 'Blog',
-    name: 'Landing Craft Guides & News',
-    url: absUrl('/blogs/'),
-    publisher: {
-      '@type': 'Organization',
-      name: 'Poseidon Boat',
-      logo: { '@type': 'ImageObject', url: absUrl('/uploads/Plogo.webp') },
-    },
-  },
-  breadcrumbSchema([
-    { name: 'Home', path: '/' },
-    { name: 'Blogs', path: '/blogs/' },
-  ]),
-];
+import '../../styles/generated/framework.css';
+import '../../styles/generated/global.css';
+import '../../styles/generated/templates/tpl-mxsecpq5-1.css';
+import InterFontSnippet from '../../components/snippets/InterFontSnippet.astro';
+import StructuredDataBlogsIndexSnippet from '../../components/snippets/StructuredDataBlogsIndexSnippet.astro';
+import { articles } from '../../data/content';
 ---
-<Base title="Landing Craft Guides & News | Poseidon Boat" description="Guides and news about aluminum landing craft: applications, sizing, materials and operations." siteName="Poseidon Boat" lang="en-US">
+<Base title="Landing Craft Guides & News | Poseidon Boat" description="Guides and news about aluminum landing craft: applications, sizing, materials and operations." siteName="Poseidon Boat" canonical="https://poseidonlandingcraft.com/blogs" lang="en-us">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <JsonLd data={schema} />
+    <meta property="og:locale" content="en_US" />
+    <meta name="author" content="Poseidon Boat" />
+    <InterFontSnippet />
+    <StructuredDataBlogsIndexSnippet />
   </Fragment>
-
-  <section class="page-hero">
-    <div class="container page-hero__inner">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Blogs</span></nav>
-      <h1 class="page-hero__title">Landing Craft Guides &amp; News</h1>
+  <section class="page-hero page-hero--crumb" builder-data-element="section">
+    <div class="container page-hero__inner" builder-data-element="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb" builder-data-element="nav">
+        <a class="breadcrumb__link" href="/" builder-data-element="link">Home</a>
+        <span class="breadcrumb__sep" aria-hidden="true" builder-data-element="text">›</span>
+        <a class="breadcrumb__link-2" href="/blogs/" builder-data-element="link">Blogs</a>
+        <span class="breadcrumb__sep" aria-hidden="true" builder-data-element="text">›</span>
+        <h1 class="breadcrumb__title" builder-data-element="heading">Landing Craft Guides &amp; News</h1>
+      </nav>
     </div>
   </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="blogs__grid">
+  <section class="section blogs-page" builder-data-element="section">
+    <div class="container" builder-data-element="container">
+      <div class="blogs__grid" builder-data-element="div">
         {articles.map((b) => (
           <BlogCard title={b.title} image={b.image} excerpt={b.excerpt} />
         ))}
       </div>
+      <div class="blogs__pagination" builder-data-element="div" aria-label="Pagination">
+        <span class="blogs__page-btn" aria-disabled="true" builder-data-element="text">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 12H6m0 0 6 6m-6-6 6-6" vector-effect="non-scaling-stroke" /></svg>
+          Previous
+        </span>
+        <span class="blogs__page-num" aria-current="page" builder-data-element="text">1</span>
+        <span class="blogs__page-btn" aria-disabled="true" builder-data-element="text">
+          Next
+          <svg class="blogs-page__icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" aria-hidden="true" builder-data-element="icon"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 12h12m0 0-6-6m6 6-6 6" vector-effect="non-scaling-stroke" /></svg>
+        </span>
+      </div>
     </div>
   </section>
+  <Fragment slot="body-end">
+  <script is:inline src="/scripts/nav.js" defer></script>
+  <script is:inline src="/scripts/form.js" defer></script>
+  </Fragment>
 </Base>

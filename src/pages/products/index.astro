@@ -1,86 +1,90 @@
 ---
+import '../../styles/generated/reset.css';
 import Base from '../../layouts/Base.astro';
-import { models, modelGroups } from '../../data/site';
 import ModelCard from '../../components/ModelCard.astro';
-import { productCategories } from '../../data/content';
-import { productIntroPoints, productAdvantages, faqs } from '../../data/company';
-import { breadcrumbSchema, faqSchema } from '../../data/seo';
-import JsonLd from '../../components/JsonLd.astro';
-import CompanyIntro from '../../components/CompanyIntro.astro';
 import CompanyAdvantages from '../../components/CompanyAdvantages.astro';
+import '../../styles/generated/framework.css';
+import '../../styles/generated/global.css';
+import '../../styles/generated/templates/tpl-mxsecpq5-1.css';
+import InterFontSnippet from '../../components/snippets/InterFontSnippet.astro';
+import StructuredDataProductsIndexSnippet from '../../components/snippets/StructuredDataProductsIndexSnippet.astro';
+import CompanyIntro from '../../components/CompanyIntro.astro';
 import Faq from '../../components/Faq.astro';
+import RelatedProducts from '../../components/RelatedProducts.astro';
 import VideoBlock from '../../components/VideoBlock.astro';
-
-const schema = [
-  breadcrumbSchema([
-    { name: 'Home', path: '/' },
-    { name: 'Products', path: '/products/' },
-  ]),
-  faqSchema(faqs),
-];
+import { models, modelGroups } from '../../data/site';
+import { productIntroText, productIntroPoints, productAdvantages, faqs } from '../../data/company';
 ---
-<Base title="Aluminum Landing Craft for Sale (7.9–21 m) | Poseidon Boat" description="Browse 7.9–21 m aluminum landing craft models built to order. Hull size, layout and equipment can be customized to your requirements." siteName="Poseidon Boat" lang="en-US">
+<Base title="Aluminum Landing Craft for Sale (7.9–21 m) | Poseidon Boat" description="Browse 7.9–21 m aluminum landing craft models built to order. Hull size, layout and equipment can be customized to your requirements." siteName="Poseidon Boat" canonical="https://poseidonlandingcraft.com/products" lang="en-us">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <JsonLd data={schema} />
+    <meta property="og:locale" content="en_US" />
+    <meta name="author" content="Poseidon Boat" />
+    <InterFontSnippet />
+    <StructuredDataProductsIndexSnippet />
   </Fragment>
-
-  <section class="page-hero">
-    <div class="container page-hero__inner">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Products</span></nav>
-      <h1 class="page-hero__title">Aluminum Landing Craft for Sale</h1>
-      <p class="page-hero__lead">Hull size, layout and equipment can be customized to your requirements.</p>
+  <section class="page-hero" builder-data-element="section">
+    <div class="container page-hero__inner" builder-data-element="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb" builder-data-element="nav">
+        <a class="breadcrumb__link" href="/" builder-data-element="link">Home</a>
+        <span class="breadcrumb__sep" aria-hidden="true" builder-data-element="text">›</span>
+        <a class="breadcrumb__link-2" href="/products/" builder-data-element="link">Products</a>
+        <span class="breadcrumb__sep" aria-hidden="true" builder-data-element="text">›</span>
+        <h1 class="breadcrumb__title" builder-data-element="heading">Aluminum Landing Craft for Sale</h1>
+      </nav>
     </div>
   </section>
-
-  <section class="section">
-    <div class="container">
-      <h2 class="group-heading">Product Series</h2>
-      <div class="models__grid">
-        {productCategories.map((c) => (
-          <div class="model-card">
-            <div class="model-card__media"><img src={c.image} alt={c.h1} loading="lazy" /></div>
-            <div class="model-card__body">
-              <h3 class="model-card__title">{c.h1}</h3>
-            </div>
-          </div>
+  <section class="section" builder-data-element="section">
+    <div class="container products-layout" builder-data-element="container">
+      <aside class="products-aside" builder-data-element="div">
+        <h2 class="group-heading" builder-data-element="heading">Browse Models</h2>
+        <p class="products-aside__desc" builder-data-element="text">Hull size, layout and equipment can be customized to your requirements.</p>
+        <ul class="products-aside__list" builder-data-element="list">
+          {((modelGroups ?? []) as any[]).map((group) => (
+            <li class="products-aside__item" builder-data-element="text">
+              <span class="products-aside__link" builder-data-element="text">{group}</span>
+            </li>
+          ))}
+        </ul>
+      </aside>
+      <div class="models__grid models__grid--3col" builder-data-element="div">
+        {models.map((m) => (
+          <ModelCard title={m.name} image={`/uploads/${m.image}`} length={m.length} beam={m.beam} payload={m.payload} />
         ))}
       </div>
-
-      {modelGroups.map((group) => (
-        <Fragment>
-          <h2 class="group-heading">{group}</h2>
-          <div class="models__grid">
-            {models.filter((m) => m.group === group).map((m) => (
-              <ModelCard title={m.name} image={`/uploads/${m.image}`} length={m.length} beam={m.beam} payload={m.payload} />
-            ))}
-          </div>
-        </Fragment>
-      ))}
     </div>
   </section>
-
-  <section class="section">
-    <div class="container">
-      <h2 class="section__title">Product Introduction</h2>
-      <ul class="about__list">
-        {productIntroPoints.map((p) => <li>{p}</li>)}
-      </ul>
+  <section class="section" builder-data-element="section">
+    <div class="container" builder-data-element="container">
+      <h2 class="section__title" builder-data-element="heading">Product Introduction</h2>
+      <div class="products-intro" builder-data-element="div">
+        <p class="products-intro__text" builder-data-element="text">{productIntroText}</p>
+        <ul class="products-intro__list" builder-data-element="list">
+          {((productIntroPoints ?? []) as any[]).map((p) => (
+            <li class="products-intro__item" builder-data-element="text">{p}</li>
+          ))}
+        </ul>
+      </div>
     </div>
   </section>
-
-  <section class="section section--tight">
-    <div class="container">
-      <h2 class="section__title">Built to Your Specification</h2>
-      <figure class="figure-block">
-        <img src="/uploads/Landing-Craft-Production-Configuration-Diagram.webp" alt="Landing Craft Production Configuration Diagram" loading="lazy" />
+  <section class="section section--tight" builder-data-element="section">
+    <div class="container" builder-data-element="container">
+      <div class="spec-head" builder-data-element="div">
+        <h2 class="section__title" builder-data-element="heading">Built to Your Specification</h2>
+        <p class="spec-head__text" builder-data-element="text">Hull size, layout and equipment can be customized to your requirements.</p>
+      </div>
+      <figure class="spec-figure" builder-data-element="div">
+        <img class="spec-figure__image" src="/uploads/Landing-Craft-Production-Configuration-Diagram.webp" alt="Landing Craft Production Configuration Diagram" loading="lazy" builder-data-element="image" width="1600" height="704" />
       </figure>
     </div>
   </section>
-
-  <CompanyAdvantages items={productAdvantages} title="Product Advantages" />
-
+  <CompanyAdvantages items={productAdvantages} title="Product Advantages" layout="rows" />
   <CompanyIntro />
   <Faq />
   <VideoBlock title="Introduction Video" />
+  <RelatedProducts slugs={['10m-landing-craft', '18m-landing-craft', '11m-landing-craft', '12m-landing-craft']} />
+  <Fragment slot="body-end">
+  <script is:inline src="/scripts/nav.js" defer></script>
+  <script is:inline src="/scripts/form.js" defer></script>
+  </Fragment>
 </Base>

@@ -10,6 +10,9 @@ export interface FaqItem {
   a: string;
 }
 
+export const productIntroText =
+  'Our aluminum landing craft range from 7.9 to 21 m and carry 1 to 30 tons. Choose by the work you do: 7.9–9 m models (1–3 t) suit light supply runs and aquaculture; 10–12 m models (4–6 t) handle island freight and passenger transfers; 14–15 m models (5–10 t) carry vehicles and heavy equipment; and 18–21 m models (15–30 t) serve large-scale logistics and ferry services. Every landing craft is built to order, with a reinforced wide bow for repeated beach landings.';
+
 export const productIntroPoints = [
   'Built to carry cargo, vehicles and passengers.',
   'Maneuverable hulls with flexible deck layouts.',

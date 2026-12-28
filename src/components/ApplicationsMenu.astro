@@ -7,7 +7,7 @@ interface Props {
 
 const { current } = Astro.props;
 ---
-<nav class="app-menu" aria-label="Applications">
+<nav class="app-menu" builder-data-element="nav" aria-label="Applications">
   <ul class="app-menu__list">
     {applicationMenu.map((a) => (
       <li>

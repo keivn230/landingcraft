@@ -6,7 +6,7 @@ interface Props {
 }
 const { blocks, fallbackAlt = 'Poseidon aluminum landing craft' } = Astro.props;
 ---
-<div class="prose content-blocks">
+<div class="prose content-blocks" builder-data-element="div">
   {blocks.map((b) => {
     if (b.type === 'img') {
       return <figure class="content-blocks__figure"><img src={b.src} alt={b.alt || fallbackAlt} loading="lazy" decoding="async" /></figure>;

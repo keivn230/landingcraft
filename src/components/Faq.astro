@@ -8,9 +8,9 @@ interface Props {
 
 const { title = 'Frequently Asked Questions', id } = Astro.props;
 ---
-<section class="section" id={id}>
-  <div class="container">
-    <h2 class="section__title">{title}</h2>
+<section class="section" builder-data-element="section" id={id}>
+  <div class="container" builder-data-element="container">
+    <h2 class="section__title" builder-data-element="heading">{title}</h2>
     <div class="faq">
       {faqs.map((f, i) => (
         <details class="faq__item" open={i === 0}>

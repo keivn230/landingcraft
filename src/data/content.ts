@@ -47,11 +47,11 @@ export const productCategories: ProductCategory[] = scraped.categories.map((c) =
 
 export const articles: Article[] = scraped.posts.map((p) => ({
   slug: p.slug,
-  title: p.title.replace(/\s*\|\s*Poseidon Boat\s*$/, ''),
+  title: (p.listTitle ?? p.title).replace(/\s*\|\s*Poseidon Boat\s*$/, ''),
   h1: p.h1,
   date: p.date,
   blocks: p.blocks as ContentBlock[],
-  image: firstImage(p.blocks as ContentBlock[]),
+  image: p.cardImage ?? firstImage(p.blocks as ContentBlock[]),
   excerpt: firstExcerpt(p.blocks as ContentBlock[]),
 }));
 

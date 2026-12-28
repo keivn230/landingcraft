@@ -236,7 +236,7 @@ export const models: Model[] = [
     length: '21m/69ft',
     beam: '5m/16.4ft',
     payload: '20 tons',
-    image: '21m-aluminum-landing-craft-cruising-past-a-forested-shore.webp',
+    image: '21m-69ft-aluminum-landing-craft-with-two-deck-cabin-underway-on-a-lake.webp',
     gallery: [
       '21m-landing-craft-carrying-crew-and-equipment-near-the-shoreline-scaled.webp',
       '21m-expedition-landing-craft-with-bow-ramp-raised-in-rough-water.webp',
@@ -261,8 +261,8 @@ export const models: Model[] = [
     group: modelGroups[3],
     length: '21m/69ft',
     beam: '6m/20ft',
-    payload: 'Passenger',
-    image: '21m-69ft-aluminum-landing-craft-with-two-deck-cabin-underway-on-a-lake.webp',
+    payload: '25–30 tons',
+    image: 'passenger-and-crew-transfer-landing-craft.webp',
     gallery: [
       'Fully-seated-covered-deck-of-the-21m-passenger-landing-craft.webp',
       'Passenger-seating-rows-inside-the-21m-landing-craft.webp',

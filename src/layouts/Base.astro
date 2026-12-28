@@ -5,6 +5,8 @@ import '../styles/generated/reset.css';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
 import '../styles/generated/templates/tpl-mxsecpq5-1.css';
+import { applicationMenu } from '../data/appDetails';
+import { models, modelGroups } from '../data/site';
 ---
 <!doctype html>
 <html lang={Astro.props.lang ?? 'en'} dir={Astro.props.dir}>
@@ -17,7 +19,7 @@ import '../styles/generated/templates/tpl-mxsecpq5-1.css';
       <a class="site-header__skip hidden-until-focus" builder-data-element="nav-skip" href="#main" data-nav-part="skip">Skip to content</a>
       <div class="site-header__inner" builder-data-element="container">
         <a class="site-header__logo" builder-data-element="link" href="/" aria-label="Poseidon Boat — Home">
-          <img class="site-header__logo-image" builder-data-element="image" src="/uploads/Plogo-240.webp" alt="Poseidon Landing Craft logo" width="240" height="201" />
+          <img class="site-header__logo-image" builder-data-element="image" src="/uploads/Plogo-240.webp" alt="poseidonlandingcraft logo" width="120" height="100" />
         </a>
         <nav class="site-header__nav" builder-data-element="nav" aria-label="Main" data-nav-part="nav">
           <button class="site-header__toggle" builder-data-element="nav-toggle" type="button" aria-expanded="false" aria-label="Menu" data-nav-part="toggle">
@@ -29,11 +31,30 @@ import '../styles/generated/templates/tpl-mxsecpq5-1.css';
               <li class="site-header__item" builder-data-element="nav-item" data-nav-part="item">
                 <a class="site-header__link" builder-data-element="nav-link" href="/" data-nav-part="link">Home</a>
               </li>
-              <li class="site-header__item" builder-data-element="nav-item" data-nav-part="item">
-                <a class="site-header__link" builder-data-element="nav-link" href="/products/" data-nav-part="link">Products</a>
+              <li class="site-header__item site-header__item--has-sub" builder-data-element="nav-item" data-nav-part="item">
+                <a class="site-header__link" builder-data-element="nav-link" href="/products/" data-nav-part="link" aria-haspopup="true">Products<span class="site-header__caret" aria-hidden="true"></span></a>
+                <ul class="site-header__submenu" role="list">
+                  {modelGroups.map((group) => (
+                    <li class="site-header__subitem site-header__subitem--has-sub">
+                      <a class="site-header__sublink" href="/products/">
+                        {group}<span class="site-header__caret site-header__caret--dark" aria-hidden="true"></span>
+                      </a>
+                      <ul class="site-header__submenu site-header__submenu--nested" role="list">
+                        {models.filter((m) => m.group === group).map((m) => (
+                          <li><a class="site-header__sublink" href="/products/">{m.name}</a></li>
+                        ))}
+                      </ul>
+                    </li>
+                  ))}
+                </ul>
               </li>
-              <li class="site-header__item" builder-data-element="nav-item" data-nav-part="item">
-                <a class="site-header__link" builder-data-element="nav-link" href="/application/" data-nav-part="link">Applications</a>
+              <li class="site-header__item site-header__item--has-sub" builder-data-element="nav-item" data-nav-part="item">
+                <a class="site-header__link" builder-data-element="nav-link" href="/application/" data-nav-part="link" aria-haspopup="true">Applications<span class="site-header__caret" aria-hidden="true"></span></a>
+                <ul class="site-header__submenu" role="list">
+                  {applicationMenu.map((a) => (
+                    <li><a class="site-header__sublink" href="/application/">{a.label}</a></li>
+                  ))}
+                </ul>
               </li>
               <li class="site-header__item" builder-data-element="nav-item" data-nav-part="item">
                 <a class="site-header__link" builder-data-element="nav-link" href="/about-us/" data-nav-part="link">About Us</a>
@@ -47,7 +68,7 @@ import '../styles/generated/templates/tpl-mxsecpq5-1.css';
             </ul>
           </div>
         </nav>
-        <a class="site-header__button btn btn--primary" builder-data-element="button" href="/contact-us/">Inquiry</a>
+        <a class="site-header__button btn btn--white" builder-data-element="button" href="/contact-us/">Inquiry</a>
       </div>
     </header>
     <main builder-data-element="site-content" id="main">
@@ -58,7 +79,7 @@ import '../styles/generated/templates/tpl-mxsecpq5-1.css';
         <div class="site-footer__top" builder-data-element="div">
           <div class="site-footer__brand" builder-data-element="div">
             <a class="site-footer__logo" builder-data-element="link" href="/" aria-label="Poseidon Boat — Home">
-              <img class="site-footer__logo-image" builder-data-element="image" src="/uploads/Plogo-240.webp" alt="Poseidon Landing Craft logo" width="240" height="201" loading="lazy" />
+              <img class="site-footer__logo-image" builder-data-element="image" src="/uploads/Plogo-240.webp" alt="poseidonlandingcraft logo" width="120" height="100" loading="lazy" />
             </a>
             <h2 class="site-footer__tagline" builder-data-element="heading">Specialist Manufacturer of Aluminum Landing Craft</h2>
           </div>
@@ -67,10 +88,16 @@ import '../styles/generated/templates/tpl-mxsecpq5-1.css';
               <h3 class="site-footer__title" builder-data-element="heading">Follow Us</h3>
               <ul class="site-footer__list" builder-data-element="list" role="list">
                 <li class="site-footer__item" builder-data-element="div">
-                  <a class="site-footer__link" builder-data-element="link" href="https://www.youtube.com/@PoseidonBoat_aluminum_2024/videos" target="_blank" rel="noopener">YouTube</a>
+                  <a class="site-footer__link site-footer__link--social" builder-data-element="link" href="https://www.youtube.com/@PoseidonBoat_aluminum_2024/videos" target="_blank" rel="noopener">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.4961 15.1451C9.8295 15.526 9 15.0446 9 14.2768V9.7232c0-.7678.8295-1.2492 1.4961-.8683l3.9845 2.2769c.6718.3839.6718 1.3525 0 1.7364z" vector-effect="non-scaling-stroke"/><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M22 4c0-1.1046-.8954-2-2-2H4c-1.1046 0-2 .8954-2 2v16c0 1.1046.8954 2 2 2h16c1.1046 0 2-.8954 2-2z" vector-effect="non-scaling-stroke"/></svg>
+                    YouTube
+                  </a>
                 </li>
                 <li class="site-footer__item" builder-data-element="div">
-                  <a class="site-footer__link" builder-data-element="link" href="https://www.facebook.com/profile.php?id=61564202433531" target="_blank" rel="noopener">Facebook</a>
+                  <a class="site-footer__link site-footer__link--social" builder-data-element="link" href="https://www.facebook.com/profile.php?id=61564202433531" target="_blank" rel="noopener">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.5616 13.375V23h4.3836v-9.625h3.2685l.6219-3.9815h-3.8904V6.8109c0-1.0904.5436-2.1522 2.286-2.1522H18V1.269S16.3942 1 14.86 1c-3.2041 0-5.2984 1.9068-5.2984 5.3589v3.0346H6v3.9815z" vector-effect="non-scaling-stroke"/></svg>
+                    Facebook
+                  </a>
                 </li>
               </ul>
               <ul class="site-footer__contact" builder-data-element="list" role="list">
@@ -100,6 +127,16 @@ import '../styles/generated/templates/tpl-mxsecpq5-1.css';
                 <li class="site-footer__item" builder-data-element="div">
                   <a class="site-footer__link" builder-data-element="link" href="/privacy-policy/">Privacy Policy</a>
                 </li>
+              </ul>
+            </div>
+            <div class="site-footer__column" builder-data-element="div">
+              <h3 class="site-footer__title" builder-data-element="heading">Applications</h3>
+              <ul class="site-footer__list" builder-data-element="list" role="list">
+                {applicationMenu.map((a) => (
+                  <li class="site-footer__item" builder-data-element="div">
+                    <a class="site-footer__link" builder-data-element="link" href="/application/">{a.label}</a>
+                  </li>
+                ))}
               </ul>
             </div>
           </nav>

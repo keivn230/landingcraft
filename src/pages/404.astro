@@ -1,24 +1,37 @@
 ---
-import Base from '../layouts/Base.astro';
+import '../styles/generated/reset.css';
+import Base from '../layouts/NotFound.astro';
+import '../styles/generated/global.css';
+import InterFontSnippet from '../components/snippets/InterFontSnippet.astro';
 ---
-<Base title="Page Not Found | Poseidon Boat" description="The page you are looking for could not be found. Browse our aluminum landing craft models or contact our team." noindex={true} siteName="Poseidon Boat" lang="en-US">
-  <Fragment slot="head"><link rel="icon" href="/favicon.svg" type="image/svg+xml" /></Fragment>
-
-  <section class="page-hero">
-    <div class="container page-hero__inner">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>404</span></nav>
-      <h1 class="page-hero__title">Page Not Found</h1>
-      <p class="page-hero__lead">Sorry, the page you are looking for has moved or no longer exists. Browse our landing craft models or get in touch and we will point you in the right direction.</p>
+<Base title="Page Not Found | Poseidon Boat" description="The page you are looking for could not be found. Browse our aluminum landing craft models or contact our team." noindex siteName="Poseidon Boat" canonical="https://poseidonlandingcraft.com/404" lang="en-us">
+  <Fragment slot="head">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="author" content="Poseidon Boat" />
+    <InterFontSnippet />
+  </Fragment>
+  <section class="page-hero" builder-data-element="section">
+    <div class="container page-hero__inner" builder-data-element="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb" builder-data-element="nav">
+        <a class="breadcrumb__link" href="/" builder-data-element="link">Home</a>
+        <span class="breadcrumb__sep" aria-hidden="true" builder-data-element="text">›</span>
+        <span class="breadcrumb__text" builder-data-element="text">404</span>
+      </nav>
+      <h1 class="page-hero__title" builder-data-element="heading">Page Not Found</h1>
+      <p class="page-hero__lead" builder-data-element="text">Sorry, the page you are looking for has moved or no longer exists. Browse our landing craft models or get in touch and we will point you in the right direction.</p>
     </div>
   </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="detail-hero__actions">
-        <a class="notfound__action btn btn--primary" href="/products/">Browse Products</a>
-        <a class="notfound__action btn btn--outline" href="/blogs/">Read Blogs</a>
-        <a class="notfound__action btn btn--outline" href="/contact-us/">Contact Us</a>
+  <section class="section" builder-data-element="section">
+    <div class="container" builder-data-element="container">
+      <div class="detail-hero__actions" builder-data-element="div">
+        <a class="notfound__action btn btn--primary" href="/products/" builder-data-element="link">Browse Products</a>
+        <a class="notfound__action btn btn--outline" href="/blogs/" builder-data-element="link">Read Blogs</a>
+        <a class="notfound__action btn btn--outline" href="/contact-us/" builder-data-element="link">Contact Us</a>
       </div>
     </div>
   </section>
+  <Fragment slot="body-end">
+  <script is:inline src="/scripts/nav.js" defer></script>
+  </Fragment>
 </Base>

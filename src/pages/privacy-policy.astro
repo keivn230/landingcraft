@@ -1,120 +1,126 @@
 ---
+import '../styles/generated/reset.css';
 import Base from '../layouts/Base.astro';
-import JsonLd from '../components/JsonLd.astro';
-import { breadcrumbSchema } from '../data/seo';
-
-const schema = breadcrumbSchema([
-  { name: 'Home', path: '/' },
-  { name: 'Privacy Policy', path: '/privacy-policy/' },
-]);
+import '../styles/generated/framework.css';
+import '../styles/generated/global.css';
+import '../styles/generated/templates/tpl-mxsecpq5-1.css';
+import InterFontSnippet from '../components/snippets/InterFontSnippet.astro';
+import StructuredDataPrivacyPolicySnippet from '../components/snippets/StructuredDataPrivacyPolicySnippet.astro';
 ---
-<Base title="Privacy Policy | Poseidon Boat" description="How Shandong Poseidon Marine Technology Co., Ltd. handles information submitted through this website." siteName="Poseidon Boat" lang="en-US">
+<Base title="Privacy Policy | Poseidon Boat" description="How Shandong Poseidon Marine Technology Co., Ltd. handles information submitted through this website." siteName="Poseidon Boat" canonical="https://poseidonlandingcraft.com/privacy-policy" lang="en-us">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <JsonLd data={schema} />
+    <meta property="og:locale" content="en_US" />
+    <meta name="author" content="Poseidon Boat" />
+    <InterFontSnippet />
+    <StructuredDataPrivacyPolicySnippet />
   </Fragment>
-
-  <section class="page-hero">
-    <div class="container page-hero__inner">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Privacy Policy</span></nav>
-      <h1 class="page-hero__title">Privacy Policy</h1>
+  <section class="page-hero" builder-data-element="section">
+    <div class="container page-hero__inner" builder-data-element="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb" builder-data-element="nav">
+        <a class="breadcrumb__link" href="/" builder-data-element="link">Home</a>
+        <span class="breadcrumb__sep" aria-hidden="true" builder-data-element="text">›</span>
+        <span class="breadcrumb__text" builder-data-element="text">Privacy Policy</span>
+      </nav>
     </div>
   </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="prose prose--centered">
-        <h2>Privacy Policy</h2>
-        <p>POSEIDON BOAT — Website: https://poseidonlandingcraft.com</p>
-
-        <h2>1. Introduction</h2>
-        <p>POSEIDON BOAT (“we”, “our”, “us”) values your trust and is committed to protecting your personal information. We manufacture and sell aluminum landing craft and workboats globally. This Privacy Policy explains how we collect, store, and use your information when you interact with our website https://poseidonlandingcraft.com. By using our website, you consent to the practices described in this Privacy Policy.</p>
-
-        <h2>2. Data We Collect</h2>
-        <h3>2.1 Contact Form Data</h3>
-        <p>When you submit any form on our website—such as inquiry forms, quote requests, or technical support forms—we collect the information you provide, including but not limited to:</p>
-        <ul>
-          <li>Name</li>
-          <li>Email address</li>
-          <li>Phone number</li>
-          <li>Company name</li>
-          <li>Project information or message content</li>
-          <li>Any files or documents uploaded</li>
+  <section class="section" builder-data-element="section">
+    <div class="container" builder-data-element="container">
+      <h1 class="page-title" builder-data-element="heading">Privacy Policy</h1>
+    </div>
+  </section>
+  <section class="section prose-section" builder-data-element="section">
+    <div class="container" builder-data-element="container">
+      <div class="prose prose--centered" builder-data-element="div">
+        <h2 class="prose--centered__heading" builder-data-element="heading">Privacy Policy</h2>
+        <p class="prose--centered__text" builder-data-element="text">
+          POSEIDON BOAT<br>Website:{' '}
+          <a class="prose--centered__link" href="https://poseidonlandingcraft.com" builder-data-element="link">https://poseidonlandingcraft.com</a>
+        </p>
+        <h2 class="prose--centered__heading-2" builder-data-element="heading">1. Introduction</h2>
+        <p class="prose--centered__text-2" builder-data-element="text">POSEIDON BOAT (“we”, “our”, “us”) values your trust and is committed to protecting your personal information. We manufacture and sell aluminum landing craft and workboats globally.<br />This Privacy Policy explains how we collect, store, and use your information when you interact with our website <a href="https://poseidonlandingcraft.com">https://poseidonlandingcraft.com</a>.<br />By using our website, you consent to the practices described in this Privacy Policy.</p>
+        <h2 class="prose--centered__heading-3" builder-data-element="heading">2. Data We Collect</h2>
+        <h3 class="prose--centered__heading-4" builder-data-element="heading">2.1 Contact Form Data</h3>
+        <p class="prose--centered__text-3" builder-data-element="text">When you submit any form on our website—such as inquiry forms, quote requests, or technical support forms—we collect the information you provide, including but not limited to:</p>
+        <ul class="prose--centered__list" builder-data-element="list">
+          <li class="prose--centered__item" builder-data-element="text">Name</li>
+          <li class="prose--centered__item-2" builder-data-element="text">Email address</li>
+          <li class="prose--centered__item-3" builder-data-element="text">Phone number</li>
+          <li class="prose--centered__item-4" builder-data-element="text">Company name</li>
+          <li class="prose--centered__item-5" builder-data-element="text">Project information or message content</li>
+          <li class="prose--centered__item-6" builder-data-element="text">Any files or documents uploaded</li>
         </ul>
-        <p>We use this information solely for our internal commercial purposes, such as responding to your inquiries, preparing quotations, and improving our services.</p>
-        <h3>2.2 Email Communication</h3>
-        <p>If you email us directly, the information in your email is stored in our company email system for customer service and project communication purposes.</p>
-        <h3>2.3 Website Usage Data</h3>
-        <p>To improve user experience and ensure website performance, our system may collect:</p>
-        <ul>
-          <li>IP address</li>
-          <li>Browser type</li>
-          <li>Device information</li>
-          <li>Anonymous usage statistics (e.g., page visits, time spent)</li>
+        <p class="prose--centered__text-4" builder-data-element="text">We use this information solely for our internal commercial purposes, such as responding to your inquiries, preparing quotations, and improving our services.</p>
+        <h3 class="prose--centered__heading-5" builder-data-element="heading">2.2 Email Communication</h3>
+        <p class="prose--centered__text-5" builder-data-element="text">If you email us directly, the information in your email is stored in our company email system for customer service and project communication purposes.</p>
+        <h3 class="prose--centered__heading-6" builder-data-element="heading">2.3 Website Usage Data</h3>
+        <p class="prose--centered__text-6" builder-data-element="text">To improve user experience and ensure website performance, our system may collect:</p>
+        <ul class="prose--centered__list-2" builder-data-element="list">
+          <li class="prose--centered__item-7" builder-data-element="text">IP address</li>
+          <li class="prose--centered__item-8" builder-data-element="text">Browser type</li>
+          <li class="prose--centered__item-9" builder-data-element="text">Device information</li>
+          <li class="prose--centered__item-10" builder-data-element="text">Anonymous usage statistics (e.g., page visits, time spent)</li>
         </ul>
-        <p>This data is collected only for technical optimization and security monitoring.</p>
-
-        <h2>3. How We Use Your Data</h2>
-        <p>We use your personal data for the following business purposes:</p>
-        <ul>
-          <li>Responding to inquiries and providing quotations</li>
-          <li>Preparing technical information about our landing craft</li>
-          <li>Customer communication and after-sales service</li>
-          <li>Internal marketing analysis to improve our products and website</li>
-          <li>Ensuring website performance and security</li>
+        <p class="prose--centered__text-7" builder-data-element="text">This data is collected only for technical optimization and security monitoring.</p>
+        <h2 class="prose--centered__heading-7" builder-data-element="heading">3. How We Use Your Data</h2>
+        <p class="prose--centered__text-8" builder-data-element="text">We use your personal data for the following business purposes:</p>
+        <ul class="prose--centered__list-3" builder-data-element="list">
+          <li class="prose--centered__item-11" builder-data-element="text">Responding to inquiries and providing quotations</li>
+          <li class="prose--centered__item-12" builder-data-element="text">Preparing technical information about our landing craft</li>
+          <li class="prose--centered__item-13" builder-data-element="text">Customer communication and after-sales service</li>
+          <li class="prose--centered__item-14" builder-data-element="text">Internal marketing analysis to improve our products and website</li>
+          <li class="prose--centered__item-15" builder-data-element="text">Ensuring website performance and security</li>
         </ul>
-        <p>We do not use your data for unrelated marketing, nor do we sell any personal information.</p>
-
-        <h2>4. No Third-Party Sharing</h2>
-        <p>This is a key point of our policy:</p>
-        <h3>POSEIDON BOAT does NOT share, sell, rent, or distribute your personal information to any third party.</h3>
-        <p>Your data is used exclusively within our company for legitimate business purposes.</p>
-        <p>The only exceptions apply if required by law, such as responding to government or legal requests.</p>
-
-        <h2>5. Cookies</h2>
-        <p>Our website may use basic cookies to:</p>
-        <ul>
-          <li>Improve website functionality</li>
-          <li>Remember your browsing preferences</li>
-          <li>Analyze anonymous visitor behavior</li>
+        <p class="prose--centered__text-9" builder-data-element="text">We do not use your data for unrelated marketing, nor do we sell any personal information.</p>
+        <h2 class="prose--centered__heading-8" builder-data-element="heading">4. No Third-Party Sharing</h2>
+        <p class="prose--centered__text-10" builder-data-element="text">This is a key point of our policy:</p>
+        <h3 class="prose--centered__heading-9" builder-data-element="heading">POSEIDON BOAT does NOT share, sell, rent, or distribute your personal information to any third party.</h3>
+        <p class="prose--centered__text-11" builder-data-element="text">Your data is used exclusively within our company for legitimate business purposes.</p>
+        <p class="prose--centered__text-12" builder-data-element="text">The only exceptions apply if required by law, such as responding to government or legal requests.</p>
+        <h2 class="prose--centered__heading-10" builder-data-element="heading">5. Cookies</h2>
+        <p class="prose--centered__text-13" builder-data-element="text">Our website may use basic cookies to:</p>
+        <ul class="prose--centered__list-4" builder-data-element="list">
+          <li class="prose--centered__item-16" builder-data-element="text">Improve website functionality</li>
+          <li class="prose--centered__item-17" builder-data-element="text">Remember your browsing preferences</li>
+          <li class="prose--centered__item-18" builder-data-element="text">Analyze anonymous visitor behavior</li>
         </ul>
-        <p>You can disable cookies in your browser at any time.</p>
-        <p>We do not use cookies to collect personal information, nor do we use advertising tracking cookies.</p>
-
-        <h2>6. Data Security</h2>
-        <p>We take appropriate technical and administrative measures to protect your data, including:</p>
-        <ul>
-          <li>SSL/HTTPS encryption</li>
-          <li>Secure email servers</li>
-          <li>Restricted internal access to customer data</li>
+        <p class="prose--centered__text-14" builder-data-element="text">You can disable cookies in your browser at any time.</p>
+        <p class="prose--centered__text-15" builder-data-element="text">We do not use cookies to collect personal information, nor do we use advertising tracking cookies.</p>
+        <h2 class="prose--centered__heading-11" builder-data-element="heading">6. Data Security</h2>
+        <p class="prose--centered__text-16" builder-data-element="text">We take appropriate technical and administrative measures to protect your data, including:</p>
+        <ul class="prose--centered__list-5" builder-data-element="list">
+          <li class="prose--centered__item-19" builder-data-element="text">SSL/HTTPS encryption</li>
+          <li class="prose--centered__item-20" builder-data-element="text">Secure email servers</li>
+          <li class="prose--centered__item-21" builder-data-element="text">Restricted internal access to customer data</li>
         </ul>
-        <p>In the event of any data breach, we will take immediate action to secure the system and notify affected users where required.</p>
-
-        <h2>7. Data Retention</h2>
-        <p>We retain your submitted information for as long as necessary to provide customer service, prepare quotations, manage business relationships, or comply with legal obligations. You may request deletion of your data at any time, unless we are required to retain certain information for legal or security reasons.</p>
-
-        <h2>8. Your Rights</h2>
-        <p>You may request the following at any time:</p>
-        <ul>
-          <li>Access to your personal data</li>
-          <li>Correction of inaccurate information</li>
-          <li>Deletion of your data (where legally permitted)</li>
+        <p class="prose--centered__text-17" builder-data-element="text">In the event of any data breach, we will take immediate action to secure the system and notify affected users where required.</p>
+        <h2 class="prose--centered__heading-12" builder-data-element="heading">7. Data Retention</h2>
+        <p class="prose--centered__text-18" builder-data-element="text">We retain your submitted information for as long as necessary to provide customer service, prepare quotations, manage business relationships, or comply with legal obligations.<br>You may request deletion of your data at any time, unless we are required to retain certain information for legal or security reasons.</p>
+        <h2 class="prose--centered__heading-13" builder-data-element="heading">8. Your Rights</h2>
+        <p class="prose--centered__text-19" builder-data-element="text">You may request the following at any time:</p>
+        <ul class="prose--centered__list-6" builder-data-element="list">
+          <li class="prose--centered__item-22" builder-data-element="text">Access to your personal data</li>
+          <li class="prose--centered__item-23" builder-data-element="text">Correction of inaccurate information</li>
+          <li class="prose--centered__item-24" builder-data-element="text">Deletion of your data (where legally permitted)</li>
         </ul>
-        <p>To submit a request, please contact us through our website or email.</p>
-
-        <h2>9. External Links</h2>
-        <p>Our website may contain links to third-party websites. We are not responsible for their privacy practices. Please review their policies before interacting with them.</p>
-
-        <h2>10. Release of Data for Legal Purposes</h2>
-        <p>We may release personal information if required to comply with legal obligations, government requests, or to protect our company from fraudulent or unlawful activity.</p>
-        <p>Any such disclosure will follow the laws and regulations of the relevant jurisdiction.</p>
-
-        <h2>11. Updates to This Policy</h2>
-        <p>We may update this Privacy Policy as needed. Any changes will be posted on this page with an updated revision date.</p>
-
-        <h2>Contact Us</h2>
-        <p>For questions regarding this Privacy Policy or your personal data, please contact us via our website: https://poseidonlandingcraft.com</p>
+        <p class="prose--centered__text-20" builder-data-element="text">To submit a request, please contact us through our website or email.</p>
+        <h2 class="prose--centered__heading-14" builder-data-element="heading">9. External Links</h2>
+        <p class="prose--centered__text-21" builder-data-element="text">Our website may contain links to third-party websites.<br>We are not responsible for their privacy practices. Please review their policies before interacting with them.</p>
+        <h2 class="prose--centered__heading-15" builder-data-element="heading">10. Release of Data for Legal Purposes</h2>
+        <p class="prose--centered__text-22" builder-data-element="text">We may release personal information if required to comply with legal obligations, government requests, or to protect our company from fraudulent or unlawful activity.</p>
+        <p class="prose--centered__text-23" builder-data-element="text">Any such disclosure will follow the laws and regulations of the relevant jurisdiction.</p>
+        <h2 class="prose--centered__heading-16" builder-data-element="heading">11. Updates to This Policy</h2>
+        <p class="prose--centered__text-24" builder-data-element="text">We may update this Privacy Policy as needed.<br>Any changes will be posted on this page with an updated revision date.</p>
+        <h2 class="prose--centered__heading-17" builder-data-element="heading">Contact Us</h2>
+        <p class="prose--centered__text-25" builder-data-element="text">
+          For questions regarding this Privacy Policy or your personal data, please contact us via our website:<br>
+          <a class="prose--centered__link-2" href="https://poseidonlandingcraft.com" builder-data-element="link">https://poseidonlandingcraft.com</a>
+        </p>
       </div>
     </div>
   </section>
+  <Fragment slot="body-end">
+  <script is:inline src="/scripts/nav.js" defer></script>
+  <script is:inline src="/scripts/form.js" defer></script>
+  </Fragment>
 </Base>

@@ -31,10 +31,10 @@ const certificates = [
 ];
 
 const blogs = [
+  { slug: 'aluminum-landing-craft-for-emergency-response-and-rescue', title: 'Aluminum Landing Craft for Emergency Response and Rescue', image: 'aluminum-landing-craft-with-sunshade-beached-in-shallow-surf-bow-ramp-down.webp' },
   { slug: 'aluminum-landing-craft-for-passenger-and-crew-transfer', title: 'Aluminum Landing Craft for Passenger and Crew Transfer', image: 'passengers-stepping-ashore-from-a-blue-landing-craft-with-sunshade-onto-the-beach.webp' },
   { slug: 'aluminum-landing-craft-for-fisheries-and-aquaculture', title: 'Aluminum Landing Craft for Fisheries and Aquaculture', image: 'unpainted-aluminum-landing-craft-with-wheelhouse-running-at-speed-along-a-forested-coast.webp' },
   { slug: 'aluminum-landing-craft-for-construction-and-work-support', title: 'Aluminum Landing Craft for Construction and Work Support', image: 'grey-landing-craft-with-flybridge-loading-at-a-coastal-construction-site.webp' },
-  { slug: 'aluminum-landing-craft-for-cargo-and-supply-transport', title: 'Aluminum Landing Craft for Cargo and Supply Transport', image: 'black-aluminum-landing-craft-carrying-a-pickup-truck-on-deck-at-speed.webp' },
 ];
 ---
 <Base
@@ -73,7 +73,7 @@ const blogs = [
         <h2 class="about__title" builder-data-element="heading">About Poseidon Boat</h2>
         <p class="about__desc" builder-data-element="text">Poseidon Landing Craft is a specialist manufacturer of aluminum landing craft, operating three modern shipyards in China. For 14 years we have built 7.9–21 m landing craft from high-strength 5083-H116 marine aluminum, and more than 200 of them now work in over 30 countries. Our landing craft hold CE, SGS and ISO certifications and are used for cargo transport, passenger and tourism services, construction support and rescue work.</p>
         <ul class="about__list" builder-data-element="list">
-          {aboutPoints.map((p) => <li><strong>{p.title}</strong> {p.text}</li>)}
+          {((aboutPoints ?? []) as any[]).map((p) => ( <li class="about__list-item" builder-data-element="text"><strong class="about__list-label" builder-data-element="text">{p.title}</strong><span class="about__list-text" builder-data-element="text"> {p.text}</span></li>))}
         </ul>
       </div>
     </div>
@@ -83,7 +83,7 @@ const blogs = [
     <div class="container" builder-data-element="container">
       <h2 class="section__title" builder-data-element="heading">Our Landing Craft Models</h2>
       <div class="models__grid" builder-data-element="div">
-        {models.map((m) => (
+        {models.slice(0, 8).map((m) => (
           <ModelCard title={m.name} image={`/uploads/${m.image}`} length={m.length} beam={m.beam} payload={m.payload} />
         ))}
       </div>
