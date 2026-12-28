@@ -15,12 +15,12 @@
     },
     "langFlag": "US",
     "hosting": {
-      "target": "apache",
       "actions": {
-        "github": false,
+        "github": true,
         "host": false
       },
-      "how": "git"
+      "how": "git",
+      "target": "cloudflare-workers"
     },
     "libraries": {
       "starwind": {
