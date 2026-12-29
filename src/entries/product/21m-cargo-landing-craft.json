@@ -1,154 +1,155 @@
 {
- "id": "21m-cargo-landing-craft",
- "title": "21m Cargo Landing Craft",
- "slug": "21m-cargo-landing-craft",
- "length": "21m/69ft",
- "beam": "5m/16.4ft",
- "payload": "20 tons",
- "image": "/uploads/21m-69ft-aluminum-landing-craft-with-two-deck-cabin-underway-on-a-lake.webp",
- "intro": "Best for heavy logistics, vehicle transport and research support. This 21 m (69 ft) landing craft carries up to 20 tons on a 5 m beam, with a 7 mm 5083 marine aluminum bottom and a reinforced hull built for long coastal passages. The large open deck takes SUVs, trucks or scientific equipment.",
- "info": [
-  {
-   "text": "Length Overall: 21m/69ft"
-  },
-  {
-   "text": "Beam: 5m/16.4ft"
-  },
-  {
-   "text": "Bottom Plate: 7mm"
-  },
-  {
-   "text": "Side Plate: 6mm"
-  },
-  {
-   "text": "Recommended Power: 600–1,200 hp"
-  },
-  {
-   "text": "Warranty: 3 Years"
-  },
-  {
-   "text": "Handrails"
-  },
-  {
-   "text": "Acrylic Windscreen"
-  },
-  {
-   "text": "Bollard"
-  },
-  {
-   "text": "Fuel Tank Inspection Hatch"
-  },
-  {
-   "text": "Sealed Storage Hatch"
-  },
-  {
-   "text": "Fuel Tank"
-  },
-  {
-   "text": "Safety Door Hinges"
-  },
-  {
-   "text": "Control Panel"
-  },
-  {
-   "text": "Self-Draining Deck Scuppers"
-  },
-  {
-   "text": "Wheelhouse on Flybridge"
-  },
-  {
-   "text": "Fuel Filler Hose"
-  },
-  {
-   "text": "Fuel Hose"
-  },
-  {
-   "text": "Exhaust Vent Hose"
-  },
-  {
-   "text": "Fuel Tank Gauge"
-  },
-  {
-   "text": "Zinc Anodes"
-  },
-  {
-   "text": "Navigation Light"
-  },
-  {
-   "text": "Anchor Light"
-  },
-  {
-   "text": "Bilge Pump"
-  },
-  {
-   "text": "Cushioned Side Seating"
-  },
-  {
-   "text": "Deck Wash Pump"
-  },
-  {
-   "text": "Marine Seats ×2"
-  },
-  {
-   "text": "SeaStar Steering System"
-  },
-  {
-   "text": "Hardtop Roof"
-  },
-  {
-   "text": "Side Door"
-  },
-  {
-   "text": "Rubber Fenders"
-  },
-  {
-   "text": "Toilet and Sink"
-  }
- ],
- "gallery": [
-  {
-   "src": "/uploads/21m-69ft-aluminum-landing-craft-with-two-deck-cabin-on-a-lake-scaled.webp",
-   "alt": "21m (69ft) aluminum landing craft with two-deck cabin on a lake"
-  },
-  {
-   "src": "/uploads/21m-landing-craft-carrying-crew-and-equipment-near-the-shoreline-scaled.webp",
-   "alt": "21m landing craft carrying crew and equipment near the shoreline"
-  },
-  {
-   "src": "/uploads/21m-landing-craft-with-raised-bow-ramp-and-crew-on-deck-in-choppy-water.webp",
-   "alt": "21m landing craft with raised bow ramp and crew on deck in choppy water"
-  },
-  {
-   "src": "/uploads/Front-view-of-the-21m-landing-craft-cabin-and-raised-bow-ramp-scaled.webp",
-   "alt": "Front view of the 21m landing craft cabin and raised bow ramp"
-  }
- ],
- "features": [
-  {
-   "title": "20-Ton Payload",
-   "text": "The 21 m model carries up to 20 tons, so it is well suited to heavy trucks and mixed cargo. The hull is built from 5083 marine aluminum.",
-   "image": "/uploads/21m-aluminum-landing-craft-cruising-past-a-forested-shore.webp"
-  },
-  {
-   "title": "Reinforced for Long Voyages",
-   "text": "Reinforced hull plating and frames give the 21 m model the strength and stability for long coastal passages.",
-   "image": "/uploads/21m-expedition-landing-craft-with-bow-ramp-raised-in-rough-water.webp"
-  },
-  {
-   "title": "Multi-Purpose Loading",
-   "text": "The spacious deck takes SUVs and scientific equipment, and the shallow draft lets the landing craft reach remote shorelines and research stations.",
-   "image": "/uploads/21m-research-support-landing-craft-with-cabin-and-open-aft-deck.webp"
-  },
-  {
-   "title": "Built for Expeditions",
-   "text": "Large fuel tanks, non-skid decks and a big cargo area make the 21 m model a dependable base for long research and exploration missions.",
-   "image": "/uploads/21m-landing-craft-with-two-level-cabin-underway-in-open-water.webp"
-  }
- ],
- "related": [
-  "15m-landing-craft",
-  "9m-landing-craft",
-  "10m-landing-craft",
-  "7-9m-landing-craft"
- ]
+  "id": "21m-cargo-landing-craft",
+  "title": "21m Cargo Landing Craft",
+  "slug": "21m-cargo-landing-craft",
+  "length": "21m/69ft",
+  "beam": "5m/16.4ft",
+  "payload": "20 tons",
+  "image": "/uploads/21m-69ft-aluminum-landing-craft-with-two-deck-cabin-underway-on-a-lake.webp",
+  "intro": "Best for heavy logistics, vehicle transport and research support. This 21 m (69 ft) landing craft carries up to 20 tons on a 5 m beam, with a 7 mm 5083 marine aluminum bottom and a reinforced hull built for long coastal passages. The large open deck takes SUVs, trucks or scientific equipment.",
+  "info": [
+    {
+      "text": "Length Overall: 21m/69ft"
+    },
+    {
+      "text": "Beam: 5m/16.4ft"
+    },
+    {
+      "text": "Bottom Plate: 7mm"
+    },
+    {
+      "text": "Side Plate: 6mm"
+    },
+    {
+      "text": "Recommended Power: 600–1,200 hp"
+    },
+    {
+      "text": "Warranty: 3 Years"
+    },
+    {
+      "text": "Handrails"
+    },
+    {
+      "text": "Acrylic Windscreen"
+    },
+    {
+      "text": "Bollard"
+    },
+    {
+      "text": "Fuel Tank Inspection Hatch"
+    },
+    {
+      "text": "Sealed Storage Hatch"
+    },
+    {
+      "text": "Fuel Tank"
+    },
+    {
+      "text": "Safety Door Hinges"
+    },
+    {
+      "text": "Control Panel"
+    },
+    {
+      "text": "Self-Draining Deck Scuppers"
+    },
+    {
+      "text": "Wheelhouse on Flybridge"
+    },
+    {
+      "text": "Fuel Filler Hose"
+    },
+    {
+      "text": "Fuel Hose"
+    },
+    {
+      "text": "Exhaust Vent Hose"
+    },
+    {
+      "text": "Fuel Tank Gauge"
+    },
+    {
+      "text": "Zinc Anodes"
+    },
+    {
+      "text": "Navigation Light"
+    },
+    {
+      "text": "Anchor Light"
+    },
+    {
+      "text": "Bilge Pump"
+    },
+    {
+      "text": "Cushioned Side Seating"
+    },
+    {
+      "text": "Deck Wash Pump"
+    },
+    {
+      "text": "Marine Seats ×2"
+    },
+    {
+      "text": "SeaStar Steering System"
+    },
+    {
+      "text": "Hardtop Roof"
+    },
+    {
+      "text": "Side Door"
+    },
+    {
+      "text": "Rubber Fenders"
+    },
+    {
+      "text": "Toilet and Sink"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/uploads/21m-69ft-aluminum-landing-craft-with-two-deck-cabin-on-a-lake-scaled.webp",
+      "alt": "21m (69ft) aluminum landing craft with two-deck cabin on a lake"
+    },
+    {
+      "src": "/uploads/21m-landing-craft-carrying-crew-and-equipment-near-the-shoreline-scaled.webp",
+      "alt": "21m landing craft carrying crew and equipment near the shoreline"
+    },
+    {
+      "src": "/uploads/21m-landing-craft-with-raised-bow-ramp-and-crew-on-deck-in-choppy-water.webp",
+      "alt": "21m landing craft with raised bow ramp and crew on deck in choppy water"
+    },
+    {
+      "src": "/uploads/Front-view-of-the-21m-landing-craft-cabin-and-raised-bow-ramp-scaled.webp",
+      "alt": "Front view of the 21m landing craft cabin and raised bow ramp"
+    }
+  ],
+  "features": [
+    {
+      "title": "20-Ton Payload",
+      "text": "The 21 m model carries up to 20 tons, so it is well suited to heavy trucks and mixed cargo. The hull is built from 5083 marine aluminum.",
+      "image": "/uploads/21m-aluminum-landing-craft-cruising-past-a-forested-shore.webp"
+    },
+    {
+      "title": "Reinforced for Long Voyages",
+      "text": "Reinforced hull plating and frames give the 21 m model the strength and stability for long coastal passages.",
+      "image": "/uploads/21m-expedition-landing-craft-with-bow-ramp-raised-in-rough-water.webp"
+    },
+    {
+      "title": "Multi-Purpose Loading",
+      "text": "The spacious deck takes SUVs and scientific equipment, and the shallow draft lets the landing craft reach remote shorelines and research stations.",
+      "image": "/uploads/21m-research-support-landing-craft-with-cabin-and-open-aft-deck.webp"
+    },
+    {
+      "title": "Built for Expeditions",
+      "text": "Large fuel tanks, non-skid decks and a big cargo area make the 21 m model a dependable base for long research and exploration missions.",
+      "image": "/uploads/21m-landing-craft-with-two-level-cabin-underway-in-open-water.webp"
+    }
+  ],
+  "related": [
+    "15m-landing-craft",
+    "9m-landing-craft",
+    "10m-landing-craft",
+    "7-9m-landing-craft"
+  ],
+  "order": 7000
 }

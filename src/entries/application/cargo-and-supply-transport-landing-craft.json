@@ -1,33 +1,34 @@
 {
- "id": "cargo-and-supply-transport-landing-craft",
- "title": "Cargo & Supply Transport Landing Craft | Poseidon Boat",
- "slug": "cargo-and-supply-transport-landing-craft",
- "h1": "cargo and supply transport landing craft",
- "image": "/uploads/Cargo-landing-craft-carrying-an-excavator-on-its-open-deck.webp",
- "descriptionTitle": "Landing Craft for Cargo and Supply Runs",
- "description": "Designed for coastal logistics, this landing craft combines a spacious open deck with a reinforced bow ramp for fast loading of heavy machinery and vehicles. Its 5083 alloy structure is optimized with finite element analysis (FEA) for high payload efficiency and reliable landings on remote shores without port facilities. Recommended models are 10 m to 21 m, carrying from 4 to 30 tons depending on size.",
- "features": [
-  {
-   "title": "Heavy-Load Deck",
-   "text": "A spacious deck designed for heavy machinery and a reinforced hull let this landing craft carry large loads efficiently."
-  },
-  {
-   "title": "Fast Loading",
-   "text": "A wide bow ramp, hydraulic on the larger models, allows fast loading and unloading, and the 5083 aluminum construction is built to last."
-  },
-  {
-   "title": "No Port Needed",
-   "text": "The landing craft runs straight onto the shore without needing port facilities, making it well suited to long-range supply runs."
-  },
-  {
-   "title": "Stable for Bulk Cargo",
-   "text": "A modular structure and excellent stability make this range a strong choice for bulk material transport."
-  }
- ],
- "related": [
-  "21m-cargo-landing-craft",
-  "10m-landing-craft",
-  "12m-landing-craft",
-  "15m-landing-craft"
- ]
+  "id": "cargo-and-supply-transport-landing-craft",
+  "title": "Cargo & Supply Transport Landing Craft | Poseidon Boat",
+  "slug": "cargo-and-supply-transport-landing-craft",
+  "h1": "cargo and supply transport landing craft",
+  "image": "/uploads/Cargo-landing-craft-carrying-an-excavator-on-its-open-deck.webp",
+  "descriptiontitle": "Landing Craft for Cargo and Supply Runs",
+  "description": "Designed for coastal logistics, this landing craft combines a spacious open deck with a reinforced bow ramp for fast loading of heavy machinery and vehicles. Its 5083 alloy structure is optimized with finite element analysis (FEA) for high payload efficiency and reliable landings on remote shores without port facilities. Recommended models are 10 m to 21 m, carrying from 4 to 30 tons depending on size.",
+  "features": [
+    {
+      "title": "Heavy-Load Deck",
+      "text": "A spacious deck designed for heavy machinery and a reinforced hull let this landing craft carry large loads efficiently."
+    },
+    {
+      "title": "Fast Loading",
+      "text": "A wide bow ramp, hydraulic on the larger models, allows fast loading and unloading, and the 5083 aluminum construction is built to last."
+    },
+    {
+      "title": "No Port Needed",
+      "text": "The landing craft runs straight onto the shore without needing port facilities, making it well suited to long-range supply runs."
+    },
+    {
+      "title": "Stable for Bulk Cargo",
+      "text": "A modular structure and excellent stability make this range a strong choice for bulk material transport."
+    }
+  ],
+  "related": [
+    "21m-cargo-landing-craft",
+    "10m-landing-craft",
+    "12m-landing-craft",
+    "15m-landing-craft"
+  ],
+  "order": 1000
 }

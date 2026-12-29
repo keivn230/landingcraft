@@ -8,7 +8,6 @@ import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
 import '../styles/generated/templates/tpl-mxsecpq5-1.css';
 import InterFontSnippet from '../components/snippets/InterFontSnippet.astro';
-import StructuredDataApplicationSnippet from '../components/snippets/StructuredDataApplicationSnippet.astro';
 import { models } from '../data/site';
 import { applicationFeatures } from '../data/company';
 import { applicationMenu } from '../data/appDetails';
@@ -16,13 +15,12 @@ import { applicationMenu } from '../data/appDetails';
 const applicationModelCards = models.map((m) => ({ ...m, image: '/uploads/' + m.image }));
 const relatedApplicationItems = ['10m-landing-craft', '18m-landing-craft', '14m-landing-craft', '12m-landing-craft'].map((slug) => models.find((m) => m.slug === slug)).filter((m): m is (typeof models)[number] => Boolean(m)).map((m) => ({ name: m.name, image: '/uploads/' + m.image, href: '/product/' + m.slug + '/' }));
 ---
-<Base title="Commercial Landing Craft Applications | Poseidon Boat" description="Built from marine-grade 5083 aluminum, our commercial landing craft are designed for demanding work on the water." siteName="Poseidon Boat" canonical="https://poseidonlandingcraft.com/application" lang="en-us">
+<Base title="Commercial Landing Craft Applications | Poseidon Boat" description="Commercial aluminum landing craft for aquaculture, cargo, construction, passenger and rescue work, with 5083 alloy hulls and modular decks built to order." siteName="Poseidon Boat" canonical="https://poseidonlandingcraft.com/application" lang="en-us">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:locale" content="en_US" />
     <meta name="author" content="Poseidon Boat" />
     <InterFontSnippet />
-    <StructuredDataApplicationSnippet />
   </Fragment>
   <section class="page-hero" builder-data-element="section">
     <div class="container page-hero__inner" builder-data-element="container">

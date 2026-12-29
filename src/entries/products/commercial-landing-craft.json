@@ -1,49 +1,50 @@
 {
- "id": "commercial-landing-craft",
- "title": "18–21m (59–69ft) Commercial Landing Craft | Poseidon Boat",
- "slug": "commercial-landing-craft",
- "label": "18m/59ft – 21m/69ft landing craft",
- "h1": "Commercial Landing Craft",
- "intro": [
-  {
-   "text": "Built for large-scale commercial logistics and transport."
-  },
-  {
-   "text": "Customizable decks for personnel, vehicles or heavy machinery."
-  },
-  {
-   "text": "Modular construction allows flexible layouts for different tasks."
-  },
-  {
-   "text": "Reinforced hulls for demanding coastal conditions."
-  }
- ],
- "advantages": [
-  {
-   "title": "All-in-One Work Platform",
-   "text": "A hydraulic ramp, a large open deck and crew quarters in one hull make these landing craft versatile platforms for coastal operations.",
-   "image": "/uploads/21m-aluminum-landing-craft-with-two-deck-cabin-and-crew-on-deck.webp"
-  },
-  {
-   "title": "Custom Project Design",
-   "text": "Modular deck layouts let us build each landing craft to the exact requirements of commercial operators and government agencies.",
-   "image": "/uploads/21m-aluminum-landing-craft-with-two-deck-cabin-and-crew-on-deck.webp"
-  },
-  {
-   "title": "Payloads up to 30 Tons",
-   "text": "Modular construction and 5083 aluminum give these landing craft the strength to carry up to 30 tons safely.",
-   "image": "/uploads/21m-red-and-white-passenger-landing-craft-under-construction-in-the-factory.webp"
-  },
-  {
-   "title": "Built for Long Shifts",
-   "text": "Designed for long working days, these landing craft carry large fuel tanks for extended coastal missions.",
-   "image": "/uploads/21m-red-and-white-passenger-landing-craft-under-construction-in-the-factory.webp"
-  }
- ],
- "related": [
-  "21m-passenger-landing-craft",
-  "9m-landing-craft",
-  "14m-landing-craft",
-  "21m-cargo-landing-craft"
- ]
+  "id": "commercial-landing-craft",
+  "title": "18–21m (59–69ft) Commercial Landing Craft | Poseidon Boat",
+  "slug": "commercial-landing-craft",
+  "label": "18m/59ft – 21m/69ft landing craft",
+  "h1": "Commercial Landing Craft",
+  "intro": [
+    {
+      "text": "Built for large-scale commercial logistics and transport."
+    },
+    {
+      "text": "Customizable decks for personnel, vehicles or heavy machinery."
+    },
+    {
+      "text": "Modular construction allows flexible layouts for different tasks."
+    },
+    {
+      "text": "Reinforced hulls for demanding coastal conditions."
+    }
+  ],
+  "advantages": [
+    {
+      "title": "All-in-One Work Platform",
+      "text": "A hydraulic ramp, a large open deck and crew quarters in one hull make these landing craft versatile platforms for coastal operations.",
+      "image": "/uploads/21m-aluminum-landing-craft-with-two-deck-cabin-and-crew-on-deck.webp"
+    },
+    {
+      "title": "Custom Project Design",
+      "text": "Modular deck layouts let us build each landing craft to the exact requirements of commercial operators and government agencies.",
+      "image": "/uploads/18m-white-aluminum-landing-craft-with-flybridge-running-at-sea.webp"
+    },
+    {
+      "title": "Payloads up to 30 Tons",
+      "text": "Modular construction and 5083 aluminum give these landing craft the strength to carry up to 30 tons safely.",
+      "image": "/uploads/21m-red-and-white-passenger-landing-craft-under-construction-in-the-factory.webp"
+    },
+    {
+      "title": "Built for Long Shifts",
+      "text": "Designed for long working days, these landing craft carry large fuel tanks for extended coastal missions.",
+      "image": "/uploads/18m-aluminum-landing-craft-with-full-length-hardtop-frame-on-a-transport-trailer.webp"
+    }
+  ],
+  "related": [
+    "21m-passenger-landing-craft",
+    "9m-landing-craft",
+    "14m-landing-craft",
+    "21m-cargo-landing-craft"
+  ],
+  "order": 2000
 }

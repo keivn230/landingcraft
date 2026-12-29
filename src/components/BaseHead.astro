@@ -4,6 +4,7 @@ import InterFontSnippet from './snippets/InterFontSnippet.astro';
 import JsonLd from './JsonLd.astro';
 import '../styles/fonts.css';
 import { SITE_URL, DEFAULT_OG_IMAGE, absUrl, clampDescription } from '../data/seo';
+import { oldJsonLd } from '../data/old-jsonld';
 
 interface Props {
   title?: string;
@@ -26,9 +27,17 @@ const {
   type = 'website',
 } = Astro.props;
 
-const description = rawDescription ? clampDescription(rawDescription) : rawDescription;
-const canonical = rawCanonical || new URL(Astro.url.pathname, SITE_URL).href;
-const ogImage = absUrl(image || DEFAULT_OG_IMAGE);
+  const description = rawDescription ? clampDescription(rawDescription) : rawDescription;
+  const rawPath = rawCanonical ? new URL(rawCanonical, SITE_URL).pathname : Astro.url.pathname;
+  const canonicalPath = rawPath.endsWith('/') || /\.[a-z0-9]+$/i.test(rawPath) ? rawPath : rawPath + '/';
+  const canonical = new URL(canonicalPath, SITE_URL).href;
+  const robots = 'follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large';
+  const rawOgImage = image || DEFAULT_OG_IMAGE;
+  const ogUrl = rawOgImage ? new URL(rawOgImage, SITE_URL) : null;
+  if (ogUrl && ogUrl.pathname.startsWith('/uploads/')) {
+    ogUrl.pathname = ogUrl.pathname.replace('/uploads/', '/wp-content/uploads/');
+  }
+  const ogImage = ogUrl ? ogUrl.href : '';
 const gaId = import.meta.env.PUBLIC_GA_ID;
 
 const orgSchema = {
@@ -63,7 +72,7 @@ const websiteSchema = {
 <meta name="generator" content="sitereal" />
 <title>{title}</title>
 {description && <meta name="description" content={description} />}
-{noindex && <meta name="robots" content="noindex, nofollow" />}
+<meta name="robots" content={noindex ? 'noindex, nofollow' : robots} />
 {favicon && <link rel="icon" href={favicon} />}
 {canonical && <link rel="canonical" href={canonical} />}
 
@@ -81,7 +90,7 @@ const websiteSchema = {
 {ogImage && <meta name="twitter:image" content={ogImage} />}
 
 <InterFontSnippet />
-<JsonLd data={[orgSchema, websiteSchema]} />
+<JsonLd data={oldJsonLd[canonicalPath.replace(/\/+$/, '') || '/'] || [orgSchema, websiteSchema]} />
 {gaId && (
   <>
     <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}></script>

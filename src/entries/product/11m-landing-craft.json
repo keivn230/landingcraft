@@ -1,163 +1,164 @@
 {
- "id": "11m-landing-craft",
- "title": "11m Landing Craft",
- "slug": "11m-landing-craft",
- "length": "11m/36ft",
- "beam": "4m/13ft",
- "payload": "5–6 tons",
- "image": "/uploads/11m-36ft-aluminum-landing-craft-with-wheelhouse-bow-ramp-lowered-at-the-dock.webp",
- "intro": "Best for crew transport, island logistics and vehicle deliveries that need on-board facilities. This 11 m (36 ft) wide-body landing craft has an enclosed wheelhouse for up to 5–6 people, a private bathroom with toilet and sink, a 4 m beam and a payload of 5–6 tons. A 0.31 m draft lets it land cargo, people or a pickup truck on shallow beaches.",
- "info": [
-  {
-   "text": "Length Overall: 11m/36ft"
-  },
-  {
-   "text": "Beam: 4m/13ft"
-  },
-  {
-   "text": "Depth: 1.49m/4.9ft"
-  },
-  {
-   "text": "Draft: 0.31m/1ft"
-  },
-  {
-   "text": "Bottom Plate: 6mm"
-  },
-  {
-   "text": "Transom Plate: 6mm"
-  },
-  {
-   "text": "Side Plate: 5mm"
-  },
-  {
-   "text": "Outboard Shaft Length: 25 in"
-  },
-  {
-   "text": "Recommended Power: 300–800 hp"
-  },
-  {
-   "text": "Payload: 6 tons"
-  },
-  {
-   "text": "Enclosed Wheelhouse with 5 Seats"
-  },
-  {
-   "text": "Control Panel"
-  },
-  {
-   "text": "Front and Rear Windows with Wipers"
-  },
-  {
-   "text": "Separate Bathroom with Toilet & Sink"
-  },
-  {
-   "text": "Manual Ramp Winch"
-  },
-  {
-   "text": "Shallow-V Bottom"
-  },
-  {
-   "text": "Self-Draining Deck"
-  },
-  {
-   "text": "Hinged Bow Ramp"
-  },
-  {
-   "text": "Fuel Tank 400L/106gal & Gauge"
-  },
-  {
-   "text": "Anti-Slip Checkered Deck"
-  },
-  {
-   "text": "Sacrificial Anodes"
-  },
-  {
-   "text": "Exhaust Vent Hose"
-  },
-  {
-   "text": "Cleats & Handrails"
-  },
-  {
-   "text": "Navigation & Anchor Lights"
-  },
-  {
-   "text": "Bilge Pump"
-  },
-  {
-   "text": "Hydraulic Steering"
-  },
-  {
-   "text": "Fender"
-  },
-  {
-   "text": "Deck Wash Pump"
-  },
-  {
-   "text": "Compass"
-  },
-  {
-   "text": "Two-Tone Paint"
-  },
-  {
-   "text": "Remote-Controlled Searchlight"
-  },
-  {
-   "text": "Aluminum Deck Hatches"
-  },
-  {
-   "text": "Side Door"
-  },
-  {
-   "text": "Radar Mount"
-  },
-  {
-   "text": "Horn"
-  }
- ],
- "gallery": [
-  {
-   "src": "/uploads/11m-36ft-unpainted-aluminum-landing-craft-with-bow-ramp-in-the-factory.webp",
-   "alt": "11m (36ft) unpainted aluminum landing craft with bow ramp in the factory"
-  },
-  {
-   "src": "/uploads/11m-landing-craft-with-wheelhouse-under-construction-in-the-factory.webp",
-   "alt": "11m landing craft with wheelhouse under construction in the factory"
-  },
-  {
-   "src": "/uploads/Twin-250-hp-outboard-engines-on-the-11m-landing-crafts-transom.webp",
-   "alt": "Twin 250 hp outboard engines on the 11m landing craft's transom"
-  },
-  {
-   "src": "/uploads/11m-aluminum-landing-craft-with-cabin-on-a-modular-transporter-at-the-port.webp",
-   "alt": "11m aluminum landing craft with cabin on a modular transporter at the port"
-  }
- ],
- "features": [
-  {
-   "title": "Wide-Body Deck for Heavy Cargo",
-   "text": "With a payload of up to 6 tons and a 4 m beam, the 11 m model stays stable while carrying a pickup truck, ATVs or heavy cargo. The hull is built from 5083 marine aluminum.",
-   "image": "/uploads/11m-wide-body-landing-craft-resting-in-shallow-water-with-bow-ramp-raised.webp"
-  },
-  {
-   "title": "Wheelhouse and Private Bathroom",
-   "text": "The enclosed wheelhouse seats 5 to 6 people and comes with a separate bathroom, so crews can work longer shifts in comfort.",
-   "image": "/uploads/Wheelhouse-and-bow-ramp-of-the-11m-landing-craft-in-the-factory.webp"
-  },
-  {
-   "title": "0.31 m Shallow Draft",
-   "text": "A shallow-V hull with a 0.31 m draft performs well in very shallow water, and the 6 mm bottom stands up to frequent beach landings.",
-   "image": "/uploads/White-and-red-aluminum-landing-craft-with-enclosed-wheelhouse-afloat.webp"
-  },
-  {
-   "title": "Built for Longer Runs",
-   "text": "A 400-liter (106-gallon) fuel tank, an anti-slip deck and a hinged bow ramp with manual winch make the 11 m model efficient on longer runs with frequent loading.",
-   "image": "/uploads/Aluminum-landing-craft-with-sunshade-beached-at-a-lakeshore-bow-ramp-down.webp"
-  }
- ],
- "related": [
-  "14m-landing-craft",
-  "9m-landing-craft",
-  "21m-cargo-landing-craft",
-  "12m-landing-craft"
- ]
+  "id": "11m-landing-craft",
+  "title": "11m Landing Craft",
+  "slug": "11m-landing-craft",
+  "length": "11m/36ft",
+  "beam": "4m/13ft",
+  "payload": "5–6 tons",
+  "image": "/uploads/11m-36ft-aluminum-landing-craft-with-wheelhouse-bow-ramp-lowered-at-the-dock.webp",
+  "intro": "Best for crew transport, island logistics and vehicle deliveries that need on-board facilities. This 11 m (36 ft) wide-body landing craft has an enclosed wheelhouse for up to 5–6 people, a private bathroom with toilet and sink, a 4 m beam and a payload of 5–6 tons. A 0.31 m draft lets it land cargo, people or a pickup truck on shallow beaches.",
+  "info": [
+    {
+      "text": "Length Overall: 11m/36ft"
+    },
+    {
+      "text": "Beam: 4m/13ft"
+    },
+    {
+      "text": "Depth: 1.49m/4.9ft"
+    },
+    {
+      "text": "Draft: 0.31m/1ft"
+    },
+    {
+      "text": "Bottom Plate: 6mm"
+    },
+    {
+      "text": "Transom Plate: 6mm"
+    },
+    {
+      "text": "Side Plate: 5mm"
+    },
+    {
+      "text": "Outboard Shaft Length: 25 in"
+    },
+    {
+      "text": "Recommended Power: 300–800 hp"
+    },
+    {
+      "text": "Payload: 6 tons"
+    },
+    {
+      "text": "Enclosed Wheelhouse with 5 Seats"
+    },
+    {
+      "text": "Control Panel"
+    },
+    {
+      "text": "Front and Rear Windows with Wipers"
+    },
+    {
+      "text": "Separate Bathroom with Toilet & Sink"
+    },
+    {
+      "text": "Manual Ramp Winch"
+    },
+    {
+      "text": "Shallow-V Bottom"
+    },
+    {
+      "text": "Self-Draining Deck"
+    },
+    {
+      "text": "Hinged Bow Ramp"
+    },
+    {
+      "text": "Fuel Tank 400L/106gal & Gauge"
+    },
+    {
+      "text": "Anti-Slip Checkered Deck"
+    },
+    {
+      "text": "Sacrificial Anodes"
+    },
+    {
+      "text": "Exhaust Vent Hose"
+    },
+    {
+      "text": "Cleats & Handrails"
+    },
+    {
+      "text": "Navigation & Anchor Lights"
+    },
+    {
+      "text": "Bilge Pump"
+    },
+    {
+      "text": "Hydraulic Steering"
+    },
+    {
+      "text": "Fender"
+    },
+    {
+      "text": "Deck Wash Pump"
+    },
+    {
+      "text": "Compass"
+    },
+    {
+      "text": "Two-Tone Paint"
+    },
+    {
+      "text": "Remote-Controlled Searchlight"
+    },
+    {
+      "text": "Aluminum Deck Hatches"
+    },
+    {
+      "text": "Side Door"
+    },
+    {
+      "text": "Radar Mount"
+    },
+    {
+      "text": "Horn"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/uploads/11m-36ft-unpainted-aluminum-landing-craft-with-bow-ramp-in-the-factory.webp",
+      "alt": "11m (36ft) unpainted aluminum landing craft with bow ramp in the factory"
+    },
+    {
+      "src": "/uploads/11m-landing-craft-with-wheelhouse-under-construction-in-the-factory.webp",
+      "alt": "11m landing craft with wheelhouse under construction in the factory"
+    },
+    {
+      "src": "/uploads/Twin-250-hp-outboard-engines-on-the-11m-landing-crafts-transom.webp",
+      "alt": "Twin 250 hp outboard engines on the 11m landing craft's transom"
+    },
+    {
+      "src": "/uploads/11m-aluminum-landing-craft-with-cabin-on-a-modular-transporter-at-the-port.webp",
+      "alt": "11m aluminum landing craft with cabin on a modular transporter at the port"
+    }
+  ],
+  "features": [
+    {
+      "title": "Wide-Body Deck for Heavy Cargo",
+      "text": "With a payload of up to 6 tons and a 4 m beam, the 11 m model stays stable while carrying a pickup truck, ATVs or heavy cargo. The hull is built from 5083 marine aluminum.",
+      "image": "/uploads/11m-wide-body-landing-craft-resting-in-shallow-water-with-bow-ramp-raised.webp"
+    },
+    {
+      "title": "Wheelhouse and Private Bathroom",
+      "text": "The enclosed wheelhouse seats 5 to 6 people and comes with a separate bathroom, so crews can work longer shifts in comfort.",
+      "image": "/uploads/Wheelhouse-and-bow-ramp-of-the-11m-landing-craft-in-the-factory.webp"
+    },
+    {
+      "title": "0.31 m Shallow Draft",
+      "text": "A shallow-V hull with a 0.31 m draft performs well in very shallow water, and the 6 mm bottom stands up to frequent beach landings.",
+      "image": "/uploads/White-and-red-aluminum-landing-craft-with-enclosed-wheelhouse-afloat.webp"
+    },
+    {
+      "title": "Built for Longer Runs",
+      "text": "A 400-liter (106-gallon) fuel tank, an anti-slip deck and a hinged bow ramp with manual winch make the 11 m model efficient on longer runs with frequent loading.",
+      "image": "/uploads/Aluminum-landing-craft-with-sunshade-beached-at-a-lakeshore-bow-ramp-down.webp"
+    }
+  ],
+  "related": [
+    "14m-landing-craft",
+    "9m-landing-craft",
+    "21m-cargo-landing-craft",
+    "12m-landing-craft"
+  ],
+  "order": 2000
 }

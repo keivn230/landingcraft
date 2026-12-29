@@ -1,33 +1,34 @@
 {
- "id": "fisheries-and-aquaculture-landing-craft",
- "title": "Fisheries and Aquaculture Landing Craft | Poseidon Boat",
- "slug": "fisheries-and-aquaculture-landing-craft",
- "h1": "fisheries and aquaculture landing craft",
- "image": "/uploads/Blue-aluminum-center-console-workboat-with-T-top-running-at-speed.webp",
- "descriptionTitle": "Landing Craft for Fish and Shellfish Farms",
- "description": "Built for fisheries and aquaculture, this landing craft is a dependable workhorse for offshore farms. An anti-slip deck and reinforced mounting bases for hydraulic cranes make net-cage work safer and more efficient. The marine-grade 5083 aluminum hull resists salt corrosion, which reduces maintenance and extends service life, and its shallow draft gives easy access to remote aquaculture sites. Recommended models are 7.9 m to 12 m, with optional crane and winch mounts. Tell us about your farm and we will suggest the right layout.",
- "features": [
-  {
-   "title": "Anti-Slip Working Deck",
-   "text": "Industrial-grade anti-slip surfaces and fast-draining decks help keep crews safe in wet, slippery working conditions."
-  },
-  {
-   "title": "Crane and Winch Mounts",
-   "text": "Reinforced mounting bases and deck structure support hydraulic cranes and winches for handling feed, nets and cages."
-  },
-  {
-   "title": "Corrosion-Resistant Hull",
-   "text": "Marine-grade 5083 aluminum resists corrosion from seawater and fish waste, so the hull lasts for years with minimal maintenance."
-  },
-  {
-   "title": "Access to Remote Sites",
-   "text": "A shallow draft lets the landing craft reach remote farms and beaches easily, making it simple to deliver fish fry, feed and equipment."
-  }
- ],
- "related": [
-  "21m-cargo-landing-craft",
-  "21m-passenger-landing-craft",
-  "10m-landing-craft",
-  "18m-landing-craft"
- ]
+  "id": "fisheries-and-aquaculture-landing-craft",
+  "title": "Fisheries and Aquaculture Landing Craft | Poseidon Boat",
+  "slug": "fisheries-and-aquaculture-landing-craft",
+  "h1": "fisheries and aquaculture landing craft",
+  "image": "/uploads/Blue-aluminum-center-console-workboat-with-T-top-running-at-speed.webp",
+  "descriptiontitle": "Landing Craft for Fish and Shellfish Farms",
+  "description": "Built for fisheries and aquaculture, this landing craft is a dependable workhorse for offshore farms. An anti-slip deck and reinforced mounting bases for hydraulic cranes make net-cage work safer and more efficient. The marine-grade 5083 aluminum hull resists salt corrosion, which reduces maintenance and extends service life, and its shallow draft gives easy access to remote aquaculture sites. Recommended models are 7.9 m to 12 m, with optional crane and winch mounts. Tell us about your farm and we will suggest the right layout.",
+  "features": [
+    {
+      "title": "Anti-Slip Working Deck",
+      "text": "Industrial-grade anti-slip surfaces and fast-draining decks help keep crews safe in wet, slippery working conditions."
+    },
+    {
+      "title": "Crane and Winch Mounts",
+      "text": "Reinforced mounting bases and deck structure support hydraulic cranes and winches for handling feed, nets and cages."
+    },
+    {
+      "title": "Corrosion-Resistant Hull",
+      "text": "Marine-grade 5083 aluminum resists corrosion from seawater and fish waste, so the hull lasts for years with minimal maintenance."
+    },
+    {
+      "title": "Access to Remote Sites",
+      "text": "A shallow draft lets the landing craft reach remote farms and beaches easily, making it simple to deliver fish fry, feed and equipment."
+    }
+  ],
+  "related": [
+    "21m-cargo-landing-craft",
+    "21m-passenger-landing-craft",
+    "10m-landing-craft",
+    "18m-landing-craft"
+  ],
+  "order": 4000
 }

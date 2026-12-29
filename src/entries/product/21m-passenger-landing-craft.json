@@ -1,154 +1,155 @@
 {
- "id": "21m-passenger-landing-craft",
- "title": "21m Passenger Landing Craft",
- "slug": "21m-passenger-landing-craft",
- "length": "21m/69ft",
- "beam": "6m/20ft",
- "payload": "25–30 tons",
- "image": "/uploads/passenger-and-crew-transfer-landing-craft.webp",
- "intro": "Best for island ferry services and high-capacity passenger transport. This 21 m (69 ft) landing craft is custom-built with a 6 m beam and a fully seated deck for up to 100 passengers, on a 7 mm 5083 marine aluminum bottom. A 0.35 m draft and a 3,000-liter (793-gallon) fuel tank support long coastal ferry runs and direct beach landings.",
- "info": [
-  {
-   "text": "Length Overall: 21m/69ft"
-  },
-  {
-   "text": "Beam: 6m/20ft"
-  },
-  {
-   "text": "Bottom Plate: 7mm"
-  },
-  {
-   "text": "Side Plate: 6mm"
-  },
-  {
-   "text": "Recommended Power: 600–1,200 hp"
-  },
-  {
-   "text": "Warranty: 3 Years"
-  },
-  {
-   "text": "Handrails"
-  },
-  {
-   "text": "Acrylic Windscreen"
-  },
-  {
-   "text": "Bollard"
-  },
-  {
-   "text": "Fuel Tank Inspection Hatch"
-  },
-  {
-   "text": "Sealed Storage Hatch"
-  },
-  {
-   "text": "Fuel Tank"
-  },
-  {
-   "text": "Safety Door Hinges"
-  },
-  {
-   "text": "Control Panel"
-  },
-  {
-   "text": "Self-Draining Deck Scuppers"
-  },
-  {
-   "text": "Wheelhouse on Flybridge"
-  },
-  {
-   "text": "Fuel Filler Hose"
-  },
-  {
-   "text": "Fuel Hose"
-  },
-  {
-   "text": "Exhaust Vent Hose"
-  },
-  {
-   "text": "Fuel Tank Gauge"
-  },
-  {
-   "text": "Zinc Anodes"
-  },
-  {
-   "text": "Navigation Light"
-  },
-  {
-   "text": "Anchor Light"
-  },
-  {
-   "text": "Bilge Pump"
-  },
-  {
-   "text": "Cushioned Side Seating"
-  },
-  {
-   "text": "Deck Wash Pump"
-  },
-  {
-   "text": "Marine Seats ×2"
-  },
-  {
-   "text": "SeaStar Steering System"
-  },
-  {
-   "text": "Hardtop Roof"
-  },
-  {
-   "text": "Side Door"
-  },
-  {
-   "text": "Rubber Fenders"
-  },
-  {
-   "text": "Toilet and Sink"
-  }
- ],
- "gallery": [
-  {
-   "src": "/uploads/21m-69ft-red-passenger-landing-craft-nearing-completion-in-the-factory-scaled.webp",
-   "alt": "21m (69ft) red passenger landing craft nearing completion in the factory"
-  },
-  {
-   "src": "/uploads/New-blue-passenger-seats-installed-on-the-21m-landing-craft.webp",
-   "alt": "New blue passenger seats installed on the 21m landing craft"
-  },
-  {
-   "src": "/uploads/Rows-of-passenger-seats-on-the-covered-deck-of-the-21m-landing-craft-scaled.webp",
-   "alt": "Rows of passenger seats on the covered deck of the 21m landing craft"
-  },
-  {
-   "src": "/uploads/Stern-of-the-21m-landing-craft-with-twin-outboard-engines-in-the-factory-scaled.webp",
-   "alt": "Stern of the 21m landing craft with twin outboard engines in the factory"
-  }
- ],
- "features": [
-  {
-   "title": "100-Passenger Layout",
-   "text": "Our 21 m landing craft is custom-built for high-capacity transport. Its 6 m beam allows a fully seated deck for up to 100 passengers; final capacity depends on the passenger rules in your country.",
-   "image": "/uploads/21m-passenger-and-cargo-landing-craft-hull-with-full-length-canopy.webp"
-  },
-  {
-   "title": "1,000 hp Propulsion",
-   "text": "With around 1,000 hp, the 21 m model runs efficient ferry services, and its 5083 aluminum hull is built for long service in coastal waters.",
-   "image": "/uploads/Twin-outboard-engines-powering-the-21m-passenger-landing-craft.webp"
-  },
-  {
-   "title": "Shallow-Draft Hull",
-   "text": "With a draft of just 0.35 m, the 21 m model can reach remote island shorelines and sandy beaches.",
-   "image": "/uploads/Passenger-seating-rows-inside-the-21m-landing-craft.webp"
-  },
-  {
-   "title": "3,000-Liter Fuel Capacity",
-   "text": "A 3,000-liter (793-gallon) fuel tank gives the range for extended routes, and the fully seated deck is laid out for passenger comfort.",
-   "image": "/uploads/Fully-seated-covered-deck-of-the-21m-passenger-landing-craft.webp"
-  }
- ],
- "related": [
-  "14m-landing-craft",
-  "9m-landing-craft",
-  "7-9m-landing-craft",
-  "18m-landing-craft"
- ]
+  "id": "21m-passenger-landing-craft",
+  "title": "21m Passenger Landing Craft",
+  "slug": "21m-passenger-landing-craft",
+  "length": "21m/69ft",
+  "beam": "6m/20ft",
+  "payload": "25–30 tons",
+  "image": "/uploads/passenger-and-crew-transfer-landing-craft.webp",
+  "intro": "Best for island ferry services and high-capacity passenger transport. This 21 m (69 ft) landing craft is custom-built with a 6 m beam and a fully seated deck for up to 100 passengers, on a 7 mm 5083 marine aluminum bottom. A 0.35 m draft and a 3,000-liter (793-gallon) fuel tank support long coastal ferry runs and direct beach landings.",
+  "info": [
+    {
+      "text": "Length Overall: 21m/69ft"
+    },
+    {
+      "text": "Beam: 6m/20ft"
+    },
+    {
+      "text": "Bottom Plate: 7mm"
+    },
+    {
+      "text": "Side Plate: 6mm"
+    },
+    {
+      "text": "Recommended Power: 600–1,200 hp"
+    },
+    {
+      "text": "Warranty: 3 Years"
+    },
+    {
+      "text": "Handrails"
+    },
+    {
+      "text": "Acrylic Windscreen"
+    },
+    {
+      "text": "Bollard"
+    },
+    {
+      "text": "Fuel Tank Inspection Hatch"
+    },
+    {
+      "text": "Sealed Storage Hatch"
+    },
+    {
+      "text": "Fuel Tank"
+    },
+    {
+      "text": "Safety Door Hinges"
+    },
+    {
+      "text": "Control Panel"
+    },
+    {
+      "text": "Self-Draining Deck Scuppers"
+    },
+    {
+      "text": "Wheelhouse on Flybridge"
+    },
+    {
+      "text": "Fuel Filler Hose"
+    },
+    {
+      "text": "Fuel Hose"
+    },
+    {
+      "text": "Exhaust Vent Hose"
+    },
+    {
+      "text": "Fuel Tank Gauge"
+    },
+    {
+      "text": "Zinc Anodes"
+    },
+    {
+      "text": "Navigation Light"
+    },
+    {
+      "text": "Anchor Light"
+    },
+    {
+      "text": "Bilge Pump"
+    },
+    {
+      "text": "Cushioned Side Seating"
+    },
+    {
+      "text": "Deck Wash Pump"
+    },
+    {
+      "text": "Marine Seats ×2"
+    },
+    {
+      "text": "SeaStar Steering System"
+    },
+    {
+      "text": "Hardtop Roof"
+    },
+    {
+      "text": "Side Door"
+    },
+    {
+      "text": "Rubber Fenders"
+    },
+    {
+      "text": "Toilet and Sink"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/uploads/21m-69ft-red-passenger-landing-craft-nearing-completion-in-the-factory-scaled.webp",
+      "alt": "21m (69ft) red passenger landing craft nearing completion in the factory"
+    },
+    {
+      "src": "/uploads/New-blue-passenger-seats-installed-on-the-21m-landing-craft.webp",
+      "alt": "New blue passenger seats installed on the 21m landing craft"
+    },
+    {
+      "src": "/uploads/Rows-of-passenger-seats-on-the-covered-deck-of-the-21m-landing-craft-scaled.webp",
+      "alt": "Rows of passenger seats on the covered deck of the 21m landing craft"
+    },
+    {
+      "src": "/uploads/Stern-of-the-21m-landing-craft-with-twin-outboard-engines-in-the-factory-scaled.webp",
+      "alt": "Stern of the 21m landing craft with twin outboard engines in the factory"
+    }
+  ],
+  "features": [
+    {
+      "title": "100-Passenger Layout",
+      "text": "Our 21 m landing craft is custom-built for high-capacity transport. Its 6 m beam allows a fully seated deck for up to 100 passengers; final capacity depends on the passenger rules in your country.",
+      "image": "/uploads/21m-passenger-and-cargo-landing-craft-hull-with-full-length-canopy.webp"
+    },
+    {
+      "title": "1,000 hp Propulsion",
+      "text": "With around 1,000 hp, the 21 m model runs efficient ferry services, and its 5083 aluminum hull is built for long service in coastal waters.",
+      "image": "/uploads/Twin-outboard-engines-powering-the-21m-passenger-landing-craft.webp"
+    },
+    {
+      "title": "Shallow-Draft Hull",
+      "text": "With a draft of just 0.35 m, the 21 m model can reach remote island shorelines and sandy beaches.",
+      "image": "/uploads/Passenger-seating-rows-inside-the-21m-landing-craft.webp"
+    },
+    {
+      "title": "3,000-Liter Fuel Capacity",
+      "text": "A 3,000-liter (793-gallon) fuel tank gives the range for extended routes, and the fully seated deck is laid out for passenger comfort.",
+      "image": "/uploads/Fully-seated-covered-deck-of-the-21m-passenger-landing-craft.webp"
+    }
+  ],
+  "related": [
+    "14m-landing-craft",
+    "9m-landing-craft",
+    "7-9m-landing-craft",
+    "18m-landing-craft"
+  ],
+  "order": 8000
 }

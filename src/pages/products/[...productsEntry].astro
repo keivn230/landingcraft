@@ -24,24 +24,92 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 import '../../styles/generated/reset.css';
 import Base from '../../layouts/Base.astro';
+import ModelCard from '../../components/ModelCard.astro';
+import CompanyAdvantages from '../../components/CompanyAdvantages.astro';
+import CompanyIntro from '../../components/CompanyIntro.astro';
+import Faq from '../../components/Faq.astro';
+import VideoBlock from '../../components/VideoBlock.astro';
+import RelatedProducts from '../../components/RelatedProducts.astro';
 import '../../styles/generated/framework.css';
 import '../../styles/generated/global.css';
 import '../../styles/generated/templates/tpl-mxsecpq5-1.css';
 import InterFontSnippet from '../../components/snippets/InterFontSnippet.astro';
+import { models, modelGroups } from '../../data/site';
+import { faqs, companyIntroGroups, videoId } from '../../data/company';
+import { metaDescriptions } from '../../data/old-meta';
+
+const allModelCards = models.map((m) => ({ ...m, image: '/uploads/' + m.image }));
+const productGroupLinks = [
+  { name: modelGroups[0], href: '/products/small-landing-craft/' },
+  { name: modelGroups[1], href: '/products/civilian-landing-craft/' },
+  { name: modelGroups[2], href: '/products/landing-craft-work-boat/' },
+  { name: modelGroups[3], href: '/products/commercial-landing-craft/' },
+];
+const introGroups = companyIntroGroups.map((g) => ({ ...g, images: g.images.map((img) => ({ ...img, src: '/uploads/' + img.src })) }));
+const categoryAdvantages = (entry.advantages || []).map((a: any) => ({ title: a.title, text: a.text, image: '/uploads/' + a.image, alt: a.alt || '' }));
+const relatedProducts = (entry.related || []).map((id: string) => models.find((m) => m.slug === id)).filter((m): m is (typeof models)[number] => Boolean(m)).map((m) => ({ name: m.name, image: '/uploads/' + m.image, href: '/product/' + m.slug + '/' }));
+const seoDescription = metaDescriptions[entry.id] || entry.title;
 ---
-<Base title={entry.title} siteName="Poseidon Boat" canonical={`https://poseidonlandingcraft.com${entry.url}`} lang="en-us">
+<Base title={entry.title} description={seoDescription} siteName="Poseidon Boat" canonical={`https://poseidonlandingcraft.com${entry.url}`} lang="en-us">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:locale" content="en_US" />
     <meta name="author" content="Poseidon Boat" />
     <InterFontSnippet />
   </Fragment>
-  <section class="products-entry" builder-data-element="section">
-    <div builder-data-element="container">
-      <h1 class="products-entry__title" builder-data-element="heading">{entry.title}</h1>
-      <p class="products-entry__content" builder-data-element="text">{entry.label}</p>
+  <section class="page-hero" builder-data-element="section">
+    <div class="container page-hero__inner" builder-data-element="container">
+      <nav class="breadcrumb" builder-data-element="nav" aria-label="Breadcrumb">
+        <a class="breadcrumb__link" builder-data-element="link" href="/">Home</a>
+        <span class="breadcrumb__sep" builder-data-element="text" aria-hidden="true">›</span>
+        <a class="breadcrumb__link-2" builder-data-element="link" href="/products/">Products</a>
+        <span class="breadcrumb__sep" builder-data-element="text" aria-hidden="true">›</span>
+        <h1 class="breadcrumb__title" builder-data-element="heading">{entry.h1}</h1>
+      </nav>
     </div>
   </section>
+  <section class="section" builder-data-element="section">
+    <div class="container products-layout" builder-data-element="container">
+      <aside class="products-aside" builder-data-element="div">
+        <h2 class="group-heading" builder-data-element="heading">Browse Models</h2>
+        <ul class="products-aside__list" builder-data-element="list">
+          {((productGroupLinks ?? []) as any[]).map((g) => (
+            <li class="products-aside__item" builder-data-element="text">
+              <a class="products-aside__link" builder-data-element="link" href={g.href}>{g.name}</a>
+            </li>
+          ))}
+        </ul>
+      </aside>
+      <div class="models__grid models__grid--3col" builder-data-element="div">
+        {((allModelCards ?? []) as any[]).map((m) => (
+          <ModelCard title={m.name} image={m.image} length={m.length} beam={m.beam} payload={m.payload} href={`/product/${m.slug}/`} />
+        ))}
+      </div>
+    </div>
+  </section>
+  <section class="section" builder-data-element="section">
+    <div class="container" builder-data-element="container">
+      <h2 class="section__title" builder-data-element="heading">Product Introduction</h2>
+      <ul class="products-intro__list" builder-data-element="list">
+        {((entry.intro ?? []) as any[]).map((i) => (
+          <li class="products-intro__item" builder-data-element="text">{i.text}</li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  <section class="section section--tight" builder-data-element="section">
+    <div class="container" builder-data-element="container">
+      <h2 class="section__title" builder-data-element="heading">Built to Your Specification</h2>
+      <figure class="spec-figure" builder-data-element="div">
+        <img class="spec-figure__image" builder-data-element="image" src="/uploads/Landing-Craft-Production-Configuration-Diagram.webp" alt="Landing Craft Production Configuration Diagram" loading="lazy" />
+      </figure>
+    </div>
+  </section>
+  <CompanyAdvantages items={categoryAdvantages} title="Product Advantages" layout="rows" />
+  <CompanyIntro groups={introGroups} />
+  <Faq items={faqs} />
+  <VideoBlock title="Product Video" id="video" video={videoId} videoTitle="Poseidon Landing Craft Introduction Video" thumb="https://i.ytimg.com/vi/2R_AaiJg5Rc/hqdefault.jpg" />
+  <RelatedProducts items={relatedProducts} />
   <Fragment slot="body-end">
   <script is:inline src="/scripts/nav.js" defer></script>
   <script is:inline src="/scripts/form.js" defer></script>

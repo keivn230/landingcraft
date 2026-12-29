@@ -1,154 +1,155 @@
 {
- "id": "14m-landing-craft",
- "title": "14m Landing Craft",
- "slug": "14m-landing-craft",
- "length": "14m/46ft",
- "beam": "5m/16.4ft",
- "payload": "8–10 tons",
- "image": "/uploads/14m-46ft-aluminum-landing-craft-with-flybridge-running-through-breaking-waves.webp",
- "intro": "Best for heavy logistics, vehicle transport and construction supply. This 14 m (46 ft) landing craft carries 8–10 tons, enough for two trucks, on a 5 m beam with a 7 mm 5083 marine aluminum bottom. The flybridge cockpit gives a clear view while leaving the full deck below free for cargo.",
- "info": [
-  {
-   "text": "Length Overall: 14m/46ft"
-  },
-  {
-   "text": "Beam: 5m/16.4ft"
-  },
-  {
-   "text": "Depth: 2.1m/6.9ft"
-  },
-  {
-   "text": "Draft: 0.7m/2.3ft"
-  },
-  {
-   "text": "Bottom Plate: 7mm"
-  },
-  {
-   "text": "Transom Plate: 6mm"
-  },
-  {
-   "text": "Side Plate: 6mm"
-  },
-  {
-   "text": "Outboard Shaft Length: 30 in"
-  },
-  {
-   "text": "Recommended Power: 600–1,200 hp"
-  },
-  {
-   "text": "Payload: 10 tons"
-  },
-  {
-   "text": "Semi-Open Wheelhouse on Flybridge"
-  },
-  {
-   "text": "Control Panel"
-  },
-  {
-   "text": "Front and Rear Windows with Wipers"
-  },
-  {
-   "text": "Hinged Bow Ramp"
-  },
-  {
-   "text": "Manual Ramp Winch"
-  },
-  {
-   "text": "Shallow-V Bottom"
-  },
-  {
-   "text": "Self-Draining Deck"
-  },
-  {
-   "text": "Fuel Tank 1,000L/264gal & Gauge"
-  },
-  {
-   "text": "Anti-Slip Checkered Deck"
-  },
-  {
-   "text": "Sacrificial Anodes"
-  },
-  {
-   "text": "Exhaust Vent Hose"
-  },
-  {
-   "text": "Cleats & Handrails"
-  },
-  {
-   "text": "Navigation & Anchor Lights"
-  },
-  {
-   "text": "Bilge Pump"
-  },
-  {
-   "text": "Hydraulic Steering"
-  },
-  {
-   "text": "Bluetooth Audio System"
-  },
-  {
-   "text": "Deck Wash Pump"
-  },
-  {
-   "text": "Compass"
-  },
-  {
-   "text": "Two-Tone Paint"
-  },
-  {
-   "text": "Remote-Controlled Searchlight"
-  },
-  {
-   "text": "Radar Mount"
-  },
-  {
-   "text": "Side Doors"
-  }
- ],
- "gallery": [
-  {
-   "src": "/uploads/14m-grey-aluminum-landing-craft-with-flybridge-and-open-deck-near-the-shore-scaled.webp",
-   "alt": "14m grey aluminum landing craft with flybridge and open deck near the shore"
-  },
-  {
-   "src": "/uploads/Open-cargo-deck-of-the-14m-landing-craft-looking-aft-to-the-flybridge-scaled.webp",
-   "alt": "Open cargo deck of the 14m landing craft looking aft to the flybridge"
-  },
-  {
-   "src": "/uploads/14m-landing-craft-on-a-multi-axle-trailer-in-the-factory-ready-for-delivery.webp",
-   "alt": "14m landing craft on a multi-axle trailer in the factory, ready for delivery"
-  },
-  {
-   "src": "/uploads/Anti-slip-checker-plate-deck-of-the-14m-landing-craft-with-flybridge-helm.webp",
-   "alt": "Anti-slip checker-plate deck of the 14m landing craft with flybridge helm"
-  }
- ],
- "features": [
-  {
-   "title": "8–10-Ton Payload",
-   "text": "Our 14-meter landing craft carries 8–10 tons, enough for two trucks, making it a strong choice for heavy marine logistics.",
-   "image": "/uploads/Grey-aluminum-landing-craft-with-wheelhouse-at-speed-bow-ramp-raised.webp"
-  },
-  {
-   "title": "Flybridge Cockpit",
-   "text": "The two-level cockpit puts the helm on the flybridge for a panoramic view, while keeping the transport deck below clear.",
-   "image": "/uploads/14m-landing-craft-with-flybridge-cockpit-on-a-trailer-in-the-factory.webp"
-  },
-  {
-   "title": "7 mm Reinforced Bottom",
-   "text": "A 5-meter beam keeps this 14-meter landing craft stable under load, and the 7 mm reinforced bottom and 5083 aluminum hull are built for years of beaching.",
-   "image": "/uploads/14m-grey-landing-craft-with-flybridge-cockpit-at-a-harbor-quay.webp"
-  },
-  {
-   "title": "Built for Extended Operations",
-   "text": "A 1,000-liter (264-gallon) fuel tank and a wide bow ramp make this 14-meter landing craft efficient on long coastal operations with frequent loading.",
-   "image": "/uploads/Aerial-view-of-a-landing-craft-at-speed-with-open-cargo-deck-and-triple-outboards.webp"
-  }
- ],
- "related": [
-  "18m-landing-craft",
-  "7-9m-landing-craft",
-  "9m-landing-craft",
-  "12m-landing-craft"
- ]
+  "id": "14m-landing-craft",
+  "title": "14m Landing Craft",
+  "slug": "14m-landing-craft",
+  "length": "14m/46ft",
+  "beam": "5m/16.4ft",
+  "payload": "8–10 tons",
+  "image": "/uploads/14m-46ft-aluminum-landing-craft-with-flybridge-running-through-breaking-waves.webp",
+  "intro": "Best for heavy logistics, vehicle transport and construction supply. This 14 m (46 ft) landing craft carries 8–10 tons, enough for two trucks, on a 5 m beam with a 7 mm 5083 marine aluminum bottom. The flybridge cockpit gives a clear view while leaving the full deck below free for cargo.",
+  "info": [
+    {
+      "text": "Length Overall: 14m/46ft"
+    },
+    {
+      "text": "Beam: 5m/16.4ft"
+    },
+    {
+      "text": "Depth: 2.1m/6.9ft"
+    },
+    {
+      "text": "Draft: 0.7m/2.3ft"
+    },
+    {
+      "text": "Bottom Plate: 7mm"
+    },
+    {
+      "text": "Transom Plate: 6mm"
+    },
+    {
+      "text": "Side Plate: 6mm"
+    },
+    {
+      "text": "Outboard Shaft Length: 30 in"
+    },
+    {
+      "text": "Recommended Power: 600–1,200 hp"
+    },
+    {
+      "text": "Payload: 10 tons"
+    },
+    {
+      "text": "Semi-Open Wheelhouse on Flybridge"
+    },
+    {
+      "text": "Control Panel"
+    },
+    {
+      "text": "Front and Rear Windows with Wipers"
+    },
+    {
+      "text": "Hinged Bow Ramp"
+    },
+    {
+      "text": "Manual Ramp Winch"
+    },
+    {
+      "text": "Shallow-V Bottom"
+    },
+    {
+      "text": "Self-Draining Deck"
+    },
+    {
+      "text": "Fuel Tank 1,000L/264gal & Gauge"
+    },
+    {
+      "text": "Anti-Slip Checkered Deck"
+    },
+    {
+      "text": "Sacrificial Anodes"
+    },
+    {
+      "text": "Exhaust Vent Hose"
+    },
+    {
+      "text": "Cleats & Handrails"
+    },
+    {
+      "text": "Navigation & Anchor Lights"
+    },
+    {
+      "text": "Bilge Pump"
+    },
+    {
+      "text": "Hydraulic Steering"
+    },
+    {
+      "text": "Bluetooth Audio System"
+    },
+    {
+      "text": "Deck Wash Pump"
+    },
+    {
+      "text": "Compass"
+    },
+    {
+      "text": "Two-Tone Paint"
+    },
+    {
+      "text": "Remote-Controlled Searchlight"
+    },
+    {
+      "text": "Radar Mount"
+    },
+    {
+      "text": "Side Doors"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/uploads/14m-grey-aluminum-landing-craft-with-flybridge-and-open-deck-near-the-shore-scaled.webp",
+      "alt": "14m grey aluminum landing craft with flybridge and open deck near the shore"
+    },
+    {
+      "src": "/uploads/Open-cargo-deck-of-the-14m-landing-craft-looking-aft-to-the-flybridge-scaled.webp",
+      "alt": "Open cargo deck of the 14m landing craft looking aft to the flybridge"
+    },
+    {
+      "src": "/uploads/14m-landing-craft-on-a-multi-axle-trailer-in-the-factory-ready-for-delivery.webp",
+      "alt": "14m landing craft on a multi-axle trailer in the factory, ready for delivery"
+    },
+    {
+      "src": "/uploads/Anti-slip-checker-plate-deck-of-the-14m-landing-craft-with-flybridge-helm.webp",
+      "alt": "Anti-slip checker-plate deck of the 14m landing craft with flybridge helm"
+    }
+  ],
+  "features": [
+    {
+      "title": "8–10-Ton Payload",
+      "text": "Our 14-meter landing craft carries 8–10 tons, enough for two trucks, making it a strong choice for heavy marine logistics.",
+      "image": "/uploads/Grey-aluminum-landing-craft-with-wheelhouse-at-speed-bow-ramp-raised.webp"
+    },
+    {
+      "title": "Flybridge Cockpit",
+      "text": "The two-level cockpit puts the helm on the flybridge for a panoramic view, while keeping the transport deck below clear.",
+      "image": "/uploads/14m-landing-craft-with-flybridge-cockpit-on-a-trailer-in-the-factory.webp"
+    },
+    {
+      "title": "7 mm Reinforced Bottom",
+      "text": "A 5-meter beam keeps this 14-meter landing craft stable under load, and the 7 mm reinforced bottom and 5083 aluminum hull are built for years of beaching.",
+      "image": "/uploads/14m-grey-landing-craft-with-flybridge-cockpit-at-a-harbor-quay.webp"
+    },
+    {
+      "title": "Built for Extended Operations",
+      "text": "A 1,000-liter (264-gallon) fuel tank and a wide bow ramp make this 14-meter landing craft efficient on long coastal operations with frequent loading.",
+      "image": "/uploads/Aerial-view-of-a-landing-craft-at-speed-with-open-cargo-deck-and-triple-outboards.webp"
+    }
+  ],
+  "related": [
+    "18m-landing-craft",
+    "7-9m-landing-craft",
+    "9m-landing-craft",
+    "12m-landing-craft"
+  ],
+  "order": 4000
 }

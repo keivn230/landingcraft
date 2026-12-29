@@ -1,33 +1,34 @@
 {
- "id": "passenger-and-crew-transfer-landing-craft",
- "title": "Passenger & Crew Transfer Landing Craft | Poseidon Boat",
- "slug": "passenger-and-crew-transfer-landing-craft",
- "h1": "passenger and crew transfer landing craft",
- "image": "/uploads/21-meter-approx.-69-foot-landing-craft.webp",
- "descriptionTitle": "Landing Craft for Passenger and Crew Transfer",
- "description": "Our passenger and crew transfer landing craft put the safety and comfort of offshore personnel first. A fully enclosed, climate-controlled cabin and ergonomic seating provide a smooth, comfortable ride in choppy conditions. With a fast hull and a shallow draft, they are well suited to inter-island commuting and crew changes for offshore platforms. For crew transfers we recommend the 11 m and 12 m models with enclosed wheelhouses; for ferry services, the 21 m model seats 100 passengers.",
- "features": [
-  {
-   "title": "Enclosed Safety Cabin",
-   "text": "A climate-controlled cabin and shock-absorbing seats keep offshore personnel safe and comfortable."
-  },
-  {
-   "title": "Twin-Engine Speed",
-   "text": "Twin engines and an efficient hull deliver high speeds, cutting transit times between stations."
-  },
-  {
-   "title": "Side and Bow Boarding",
-   "text": "Secure side boarding doors and a wide bow ramp give passengers more than one way to board, so they can get on and off easily at most shorelines."
-  },
-  {
-   "title": "Radar and AIS Navigation",
-   "text": "Radar and AIS systems support safe navigation at night and in poor visibility."
-  }
- ],
- "related": [
-  "21m-cargo-landing-craft",
-  "9m-landing-craft",
-  "11m-landing-craft",
-  "7-9m-landing-craft"
- ]
+  "id": "passenger-and-crew-transfer-landing-craft",
+  "title": "Passenger & Crew Transfer Landing Craft | Poseidon Boat",
+  "slug": "passenger-and-crew-transfer-landing-craft",
+  "h1": "passenger and crew transfer landing craft",
+  "image": "/uploads/21-meter-approx.-69-foot-landing-craft.webp",
+  "descriptiontitle": "Landing Craft for Passenger and Crew Transfer",
+  "description": "Our passenger and crew transfer landing craft put the safety and comfort of offshore personnel first. A fully enclosed, climate-controlled cabin and ergonomic seating provide a smooth, comfortable ride in choppy conditions. With a fast hull and a shallow draft, they are well suited to inter-island commuting and crew changes for offshore platforms. For crew transfers we recommend the 11 m and 12 m models with enclosed wheelhouses; for ferry services, the 21 m model seats 100 passengers.",
+  "features": [
+    {
+      "title": "Enclosed Safety Cabin",
+      "text": "A climate-controlled cabin and shock-absorbing seats keep offshore personnel safe and comfortable."
+    },
+    {
+      "title": "Twin-Engine Speed",
+      "text": "Twin engines and an efficient hull deliver high speeds, cutting transit times between stations."
+    },
+    {
+      "title": "Side and Bow Boarding",
+      "text": "Secure side boarding doors and a wide bow ramp give passengers more than one way to board, so they can get on and off easily at most shorelines."
+    },
+    {
+      "title": "Radar and AIS Navigation",
+      "text": "Radar and AIS systems support safe navigation at night and in poor visibility."
+    }
+  ],
+  "related": [
+    "21m-cargo-landing-craft",
+    "9m-landing-craft",
+    "11m-landing-craft",
+    "7-9m-landing-craft"
+  ],
+  "order": 6000
 }

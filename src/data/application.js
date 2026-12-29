@@ -6,7 +6,7 @@
    an entry page read them as they read any collection. Written from the type's
    fields; a hand edit here is kept, and sitereal asks before writing over it. */
 const FILES = import.meta.glob(["../entries/application/*.md", "../entries/application/*.json"], { eager: true, query: '?raw', import: 'default' });
-const SCHEMA = {"dates":{"keys":["created"],"locale":"en-us","style":"long"},"label":"Application","fields":[{"key":"title","type":"text"},{"key":"slug","type":"text"},{"key":"h1","type":"text"},{"key":"image","type":"image"},{"key":"descriptionTitle","type":"text"},{"key":"description","type":"text"},{"key":"features","type":"repeater","fields":[{"key":"title","type":"text"},{"key":"text","type":"text"}]},{"key":"related","type":"relation","many":true}],"body":null,"title":"title","slug":"slug","taxonomies":[],"prefix":"application/"};
+const SCHEMA = {"dates":{"keys":["created"],"locale":"en-us","style":"long"},"label":"Application","fields":[{"key":"title","type":"text"},{"key":"slug","type":"text"},{"key":"h1","type":"text"},{"key":"image","type":"image"},{"key":"descriptiontitle","type":"text"},{"key":"description","type":"text"},{"key":"features","type":"repeater","fields":[{"key":"title","type":"text"},{"key":"text","type":"text"}]},{"key":"related","type":"relation","many":true}],"body":null,"title":"title","slug":"slug","taxonomies":[],"prefix":"application/"};
 
 const entrySlugify = (s) => String(s).toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 /** The row's slug as the site spells it: the one it was given, else its title, else its id. */

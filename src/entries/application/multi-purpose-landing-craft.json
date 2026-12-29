@@ -1,33 +1,34 @@
 {
- "id": "multi-purpose-landing-craft",
- "title": "Custom Multi-Purpose Landing Craft | Poseidon Boat",
- "slug": "multi-purpose-landing-craft",
- "h1": "multi purpose landing craft",
- "image": "/uploads/Multi-purpose-aluminum-landing-craft-with-flybridge-cabin-underway.webp",
- "descriptionTitle": "One Landing Craft for Many Jobs",
- "description": "This multi-purpose landing craft offers a flexible deck for a wide range of commercial work. Its modular design converts quickly between cargo, mobile workstation and passenger modes. Built for a strong return on investment, it gives charter companies a single, rugged landing craft that adapts to many different jobs. Our 18 m model already works in cargo transport, personnel transfer and diving support, and any model can be configured for your mix of work.",
- "features": [
-  {
-   "title": "Modular Task Deck",
-   "text": "Modular fixtures let you switch quickly between cargo, cabin and workstation layouts."
-  },
-  {
-   "title": "Low Cost of Ownership",
-   "text": "The 5083 aluminum hull needs little maintenance, lasts for many years and keeps fuel costs down, so the landing craft pays its way across many different jobs."
-  },
-  {
-   "title": "No Port Required",
-   "text": "Reach remote coastlines that conventional boats cannot, and expand the areas you can serve."
-  },
-  {
-   "title": "Twin-Engine Options",
-   "text": "To keep your business running, twin-engine options are available for added redundancy and less downtime."
-  }
- ],
- "related": [
-  "21m-passenger-landing-craft",
-  "9m-landing-craft",
-  "11m-landing-craft",
-  "7-9m-landing-craft"
- ]
+  "id": "multi-purpose-landing-craft",
+  "title": "Custom Multi-Purpose Landing Craft | Poseidon Boat",
+  "slug": "multi-purpose-landing-craft",
+  "h1": "multi purpose landing craft",
+  "image": "/uploads/Multi-purpose-aluminum-landing-craft-with-flybridge-cabin-underway.webp",
+  "descriptiontitle": "One Landing Craft for Many Jobs",
+  "description": "This multi-purpose landing craft offers a flexible deck for a wide range of commercial work. Its modular design converts quickly between cargo, mobile workstation and passenger modes. Built for a strong return on investment, it gives charter companies a single, rugged landing craft that adapts to many different jobs. Our 18 m model already works in cargo transport, personnel transfer and diving support, and any model can be configured for your mix of work.",
+  "features": [
+    {
+      "title": "Modular Task Deck",
+      "text": "Modular fixtures let you switch quickly between cargo, cabin and workstation layouts."
+    },
+    {
+      "title": "Low Cost of Ownership",
+      "text": "The 5083 aluminum hull needs little maintenance, lasts for many years and keeps fuel costs down, so the landing craft pays its way across many different jobs."
+    },
+    {
+      "title": "No Port Required",
+      "text": "Reach remote coastlines that conventional boats cannot, and expand the areas you can serve."
+    },
+    {
+      "title": "Twin-Engine Options",
+      "text": "To keep your business running, twin-engine options are available for added redundancy and less downtime."
+    }
+  ],
+  "related": [
+    "21m-passenger-landing-craft",
+    "9m-landing-craft",
+    "11m-landing-craft",
+    "7-9m-landing-craft"
+  ],
+  "order": 5000
 }

@@ -1,154 +1,155 @@
 {
- "id": "18m-landing-craft",
- "title": "18m Landing Craft",
- "slug": "18m-landing-craft",
- "length": "18m/59ft",
- "beam": "5m/16.4ft",
- "payload": "15 tons",
- "image": "/uploads/18m-59ft-white-aluminum-landing-craft-with-flybridge-cabin-underway.webp",
- "intro": "Best for operators who need one landing craft for cargo, crew transfer and diving support. This 18 m (59 ft) landing craft combines a large open deck, a wide-body bow, generous storage and a comfortable cabin, with a 7 mm 5083 marine aluminum bottom and a 5 m beam. It is already used for cargo transport, personnel transfer and diving operations.",
- "info": [
-  {
-   "text": "Length Overall: 18m/59ft"
-  },
-  {
-   "text": "Beam: 5m/16.4ft"
-  },
-  {
-   "text": "Bottom Plate: 7mm"
-  },
-  {
-   "text": "Side Plate: 6mm"
-  },
-  {
-   "text": "Recommended Power: 600–1,200 hp"
-  },
-  {
-   "text": "Warranty: 3 Years"
-  },
-  {
-   "text": "Handrails"
-  },
-  {
-   "text": "Acrylic Windscreen"
-  },
-  {
-   "text": "Bollard"
-  },
-  {
-   "text": "Fuel Tank Inspection Hatch"
-  },
-  {
-   "text": "Sealed Storage Hatch"
-  },
-  {
-   "text": "Fuel Tank"
-  },
-  {
-   "text": "Safety Door Hinges"
-  },
-  {
-   "text": "Control Panel"
-  },
-  {
-   "text": "Self-Draining Deck Scuppers"
-  },
-  {
-   "text": "Wheelhouse on Flybridge"
-  },
-  {
-   "text": "Fuel Filler Hose"
-  },
-  {
-   "text": "Fuel Hose"
-  },
-  {
-   "text": "Exhaust Vent Hose"
-  },
-  {
-   "text": "Fuel Tank Gauge"
-  },
-  {
-   "text": "Zinc Anodes"
-  },
-  {
-   "text": "Navigation Light"
-  },
-  {
-   "text": "Anchor Light"
-  },
-  {
-   "text": "Bilge Pump"
-  },
-  {
-   "text": "Cushioned Side Seating"
-  },
-  {
-   "text": "Deck Wash Pump"
-  },
-  {
-   "text": "Marine Seats ×2"
-  },
-  {
-   "text": "SeaStar Steering System"
-  },
-  {
-   "text": "Hardtop Roof"
-  },
-  {
-   "text": "Side Door"
-  },
-  {
-   "text": "Rubber Fenders"
-  },
-  {
-   "text": "Toilet and Sink"
-  }
- ],
- "gallery": [
-  {
-   "src": "/uploads/18m-59ft-aluminum-landing-craft-with-flybridge-cabin-cruising-in-open-water-scaled.webp",
-   "alt": "18m (59ft) aluminum landing craft with flybridge cabin cruising in open water"
-  },
-  {
-   "src": "/uploads/18m-landing-craft-beached-with-its-wide-bow-ramp-lowered-onto-the-sand-scaled.webp",
-   "alt": "18m landing craft beached with its wide bow ramp lowered onto the sand"
-  },
-  {
-   "src": "/uploads/Stern-of-the-18m-landing-craft-with-twin-outboard-engines-and-flybridge-cabin-scaled.webp",
-   "alt": "Stern of the 18m landing craft with twin outboard engines and flybridge cabin"
-  },
-  {
-   "src": "/uploads/Deck-level-restroom-and-stairs-to-the-flybridge-on-the-18m-landing-craft-scaled.webp",
-   "alt": "Deck-level restroom and stairs to the flybridge on the 18m landing craft"
-  }
- ],
- "features": [
-  {
-   "title": "Comfortable Flybridge Cockpit",
-   "text": "A spacious flybridge cockpit offers an elevated helm position and comfortable seating, useful for crew transfers, charters and hosted trips.",
-   "image": "/uploads/18m-landing-craft-with-full-length-hardtop-frame-ready-for-launch.webp"
-  },
-  {
-   "title": "Multi-Functional Design",
-   "text": "This 18-meter landing craft combines a spacious open deck, a wide-body bow and a comfortable cabin, so a single craft can handle cargo transport, personnel transfer and diving support. The deck layout can be configured to suit each mission.",
-   "image": "/uploads/18m-multi-purpose-landing-craft-with-open-deck-and-flybridge-underway.webp"
-  },
-  {
-   "title": "Reinforced Hull",
-   "text": "A 7 mm reinforced bottom and a 5 m beam give the 18 m model excellent stability, and the 5083 aluminum hull is built for long service in coastal conditions.",
-   "image": "/uploads/18m-landing-craft-with-long-hardtop-moored-at-a-floating-pontoon.webp"
-  },
-  {
-   "title": "Safety and Facilities",
-   "text": "This 18-meter landing craft has a self-draining deck and can be fitted with a private restroom. With up to 1,200 hp of recommended power, it is a dependable heavy-duty transport craft.",
-   "image": "/uploads/Anti-slip-open-deck-of-the-18m-landing-craft-under-the-hardtop-frame.webp"
-  }
- ],
- "related": [
-  "21m-cargo-landing-craft",
-  "12m-landing-craft",
-  "10m-landing-craft",
-  "7-9m-landing-craft"
- ]
+  "id": "18m-landing-craft",
+  "title": "18m Landing Craft",
+  "slug": "18m-landing-craft",
+  "length": "18m/59ft",
+  "beam": "5m/16.4ft",
+  "payload": "15 tons",
+  "image": "/uploads/18m-59ft-white-aluminum-landing-craft-with-flybridge-cabin-underway.webp",
+  "intro": "Best for operators who need one landing craft for cargo, crew transfer and diving support. This 18 m (59 ft) landing craft combines a large open deck, a wide-body bow, generous storage and a comfortable cabin, with a 7 mm 5083 marine aluminum bottom and a 5 m beam. It is already used for cargo transport, personnel transfer and diving operations.",
+  "info": [
+    {
+      "text": "Length Overall: 18m/59ft"
+    },
+    {
+      "text": "Beam: 5m/16.4ft"
+    },
+    {
+      "text": "Bottom Plate: 7mm"
+    },
+    {
+      "text": "Side Plate: 6mm"
+    },
+    {
+      "text": "Recommended Power: 600–1,200 hp"
+    },
+    {
+      "text": "Warranty: 3 Years"
+    },
+    {
+      "text": "Handrails"
+    },
+    {
+      "text": "Acrylic Windscreen"
+    },
+    {
+      "text": "Bollard"
+    },
+    {
+      "text": "Fuel Tank Inspection Hatch"
+    },
+    {
+      "text": "Sealed Storage Hatch"
+    },
+    {
+      "text": "Fuel Tank"
+    },
+    {
+      "text": "Safety Door Hinges"
+    },
+    {
+      "text": "Control Panel"
+    },
+    {
+      "text": "Self-Draining Deck Scuppers"
+    },
+    {
+      "text": "Wheelhouse on Flybridge"
+    },
+    {
+      "text": "Fuel Filler Hose"
+    },
+    {
+      "text": "Fuel Hose"
+    },
+    {
+      "text": "Exhaust Vent Hose"
+    },
+    {
+      "text": "Fuel Tank Gauge"
+    },
+    {
+      "text": "Zinc Anodes"
+    },
+    {
+      "text": "Navigation Light"
+    },
+    {
+      "text": "Anchor Light"
+    },
+    {
+      "text": "Bilge Pump"
+    },
+    {
+      "text": "Cushioned Side Seating"
+    },
+    {
+      "text": "Deck Wash Pump"
+    },
+    {
+      "text": "Marine Seats ×2"
+    },
+    {
+      "text": "SeaStar Steering System"
+    },
+    {
+      "text": "Hardtop Roof"
+    },
+    {
+      "text": "Side Door"
+    },
+    {
+      "text": "Rubber Fenders"
+    },
+    {
+      "text": "Toilet and Sink"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/uploads/18m-59ft-aluminum-landing-craft-with-flybridge-cabin-cruising-in-open-water-scaled.webp",
+      "alt": "18m (59ft) aluminum landing craft with flybridge cabin cruising in open water"
+    },
+    {
+      "src": "/uploads/18m-landing-craft-beached-with-its-wide-bow-ramp-lowered-onto-the-sand-scaled.webp",
+      "alt": "18m landing craft beached with its wide bow ramp lowered onto the sand"
+    },
+    {
+      "src": "/uploads/Stern-of-the-18m-landing-craft-with-twin-outboard-engines-and-flybridge-cabin-scaled.webp",
+      "alt": "Stern of the 18m landing craft with twin outboard engines and flybridge cabin"
+    },
+    {
+      "src": "/uploads/Deck-level-restroom-and-stairs-to-the-flybridge-on-the-18m-landing-craft-scaled.webp",
+      "alt": "Deck-level restroom and stairs to the flybridge on the 18m landing craft"
+    }
+  ],
+  "features": [
+    {
+      "title": "Comfortable Flybridge Cockpit",
+      "text": "A spacious flybridge cockpit offers an elevated helm position and comfortable seating, useful for crew transfers, charters and hosted trips.",
+      "image": "/uploads/18m-landing-craft-with-full-length-hardtop-frame-ready-for-launch.webp"
+    },
+    {
+      "title": "Multi-Functional Design",
+      "text": "This 18-meter landing craft combines a spacious open deck, a wide-body bow and a comfortable cabin, so a single craft can handle cargo transport, personnel transfer and diving support. The deck layout can be configured to suit each mission.",
+      "image": "/uploads/18m-multi-purpose-landing-craft-with-open-deck-and-flybridge-underway.webp"
+    },
+    {
+      "title": "Reinforced Hull",
+      "text": "A 7 mm reinforced bottom and a 5 m beam give the 18 m model excellent stability, and the 5083 aluminum hull is built for long service in coastal conditions.",
+      "image": "/uploads/18m-landing-craft-with-long-hardtop-moored-at-a-floating-pontoon.webp"
+    },
+    {
+      "title": "Safety and Facilities",
+      "text": "This 18-meter landing craft has a self-draining deck and can be fitted with a private restroom. With up to 1,200 hp of recommended power, it is a dependable heavy-duty transport craft.",
+      "image": "/uploads/Anti-slip-open-deck-of-the-18m-landing-craft-under-the-hardtop-frame.webp"
+    }
+  ],
+  "related": [
+    "21m-cargo-landing-craft",
+    "12m-landing-craft",
+    "10m-landing-craft",
+    "7-9m-landing-craft"
+  ],
+  "order": 6000
 }

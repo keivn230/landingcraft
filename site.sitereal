@@ -4890,7 +4890,7 @@
         ]
       },
       "code": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://poseidonlandingcraft.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Applications\",\"item\":\"https://poseidonlandingcraft.com/application/\"}]}</script>",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "ldjson-blogs-index",
@@ -4903,7 +4903,7 @@
         ]
       },
       "code": "<script type=\"application/ld+json\">[{\"@context\":\"https://schema.org\",\"@type\":\"Blog\",\"name\":\"Landing Craft Guides & News\",\"url\":\"https://poseidonlandingcraft.com/blogs/\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Poseidon Boat\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://poseidonlandingcraft.com/uploads/Plogo.webp\"}}},{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://poseidonlandingcraft.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blogs\",\"item\":\"https://poseidonlandingcraft.com/blogs/\"}]}]</script>",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "ldjson-contact-us",
@@ -4916,7 +4916,7 @@
         ]
       },
       "code": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://poseidonlandingcraft.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Contact Us\",\"item\":\"https://poseidonlandingcraft.com/contact-us/\"}]}</script>",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "ldjson-privacy-policy",
@@ -4929,7 +4929,7 @@
         ]
       },
       "code": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://poseidonlandingcraft.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://poseidonlandingcraft.com/privacy-policy/\"}]}</script>",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "ldjson-products-index",
@@ -4942,7 +4942,7 @@
         ]
       },
       "code": "<script type=\"application/ld+json\">[{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://poseidonlandingcraft.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Products\",\"item\":\"https://poseidonlandingcraft.com/products/\"}]},{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How are the landing craft packed for shipping?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Each landing craft is wrapped in protective plastic film for shipping. Crating or other packing to your specifications is available on request.\"}},{\"@type\":\"Question\",\"name\":\"What are your payment terms?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Payment is by T/T: 30% deposit, 40% once the hull is completed and turned over, and the remaining 30% before delivery. We send you photos of the finished landing craft and its packing before you pay the balance.\"}},{\"@type\":\"Question\",\"name\":\"Which shipping terms do you offer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We can quote on EXW, FOB, CFR or CIF terms.\"}},{\"@type\":\"Question\",\"name\":\"How are the landing craft shipped?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on the size of the landing craft and your destination port. Depending on the model, landing craft travel on flat-rack containers, as break-bulk cargo or on RoRo ships. We recommend the most cost-effective option and can include the freight in a CFR or CIF quote.\"}},{\"@type\":\"Question\",\"name\":\"What is the lead time?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Delivery normally takes about 120 days after we receive your advance payment. The exact lead time depends on the model, its specification and the number of units ordered.\"}},{\"@type\":\"Question\",\"name\":\"Do you test every landing craft before delivery?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Every landing craft passes a leak test before delivery, and all of our models are CE certified. We carry out quality checks at each stage of production and a full final inspection before shipment.\"}},{\"@type\":\"Question\",\"name\":\"What warranty do you offer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every hull comes with a 3-year structural warranty covering material and workmanship defects in the hull structure. Outboard engines, electronics, hydraulic systems and other purchased components are covered by their original manufacturer’s warranty, and we help you with any claims. Full terms are set out in the sales contract.\"}},{\"@type\":\"Question\",\"name\":\"Can you supply and install outboard engines?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We can supply and pre-install Yamaha or other outboard brands of your choice.\"}},{\"@type\":\"Question\",\"name\":\"Can you supply a boat trailer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We offer trailers designed to fit our aluminum hulls.\"}},{\"@type\":\"Question\",\"name\":\"Why work with Poseidon Landing Craft?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We combine consistent build quality with factory-direct pricing, and we treat every customer as a long-term partner, wherever they are. Our design team develops new models every year and can engineer a landing craft around your specific requirements.\"}}]}]</script>",
-      "enabled": true
+      "enabled": false
     }
   ],
   "files": "astro",
@@ -5237,7 +5237,7 @@
           {
             "id": "descriptionTitle",
             "name": "Description title",
-            "key": "descriptionTitle",
+            "key": "descriptiontitle",
             "type": "text"
           },
           {
@@ -6075,10 +6075,526 @@
         "noindex": true
       }
     },
+    "_entry-application": {
+      "route": "_entry-application",
+      "title": "{entry.title}",
+      "root": [
+        {
+          "tag": "section",
+          "classes": [
+            "page-hero"
+          ],
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "classes": [
+                "container",
+                "page-hero__inner"
+              ],
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "tag": "nav",
+                  "classes": [
+                    "breadcrumb"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "nav",
+                    "aria-label": "Breadcrumb"
+                  },
+                  "children": [
+                    {
+                      "tag": "a",
+                      "classes": [
+                        "breadcrumb__link"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "/"
+                      },
+                      "text": "Home",
+                      "id": "a-my82p6lc-1160"
+                    },
+                    {
+                      "tag": "span",
+                      "classes": [
+                        "breadcrumb__sep"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "text",
+                        "aria-hidden": "true"
+                      },
+                      "text": "›",
+                      "id": "span-my82p6lc-1161"
+                    },
+                    {
+                      "tag": "a",
+                      "classes": [
+                        "breadcrumb__link-2"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "/application/"
+                      },
+                      "text": "Applications",
+                      "id": "a-my82p6lc-1162"
+                    },
+                    {
+                      "tag": "span",
+                      "classes": [
+                        "breadcrumb__sep"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "text",
+                        "aria-hidden": "true"
+                      },
+                      "text": "›",
+                      "id": "span-my82p6lc-1163"
+                    },
+                    {
+                      "tag": "h1",
+                      "classes": [
+                        "breadcrumb__title"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "heading"
+                      },
+                      "text": "{entry.h1}",
+                      "id": "h1-my82p6lc-1164"
+                    }
+                  ],
+                  "id": "nav-my82p6lc-1159"
+                }
+              ],
+              "id": "div-my82p6lc-1158"
+            }
+          ],
+          "id": "section-my82p6lc-1157"
+        },
+        {
+          "tag": "section",
+          "classes": [
+            "section"
+          ],
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "classes": [
+                "container",
+                "about__grid",
+                "about__grid--even"
+              ],
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "classes": [
+                    "about__media"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "classes": [
+                        "about__image"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "image",
+                        "src": "{entry.image}",
+                        "alt": "{entry.image_alt}",
+                        "loading": "eager"
+                      },
+                      "id": "img-my82p6lc-1168"
+                    }
+                  ],
+                  "id": "div-my82p6lc-1167"
+                },
+                {
+                  "tag": "div",
+                  "classes": [
+                    "about__body"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "classes": [
+                        "about__title"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "heading"
+                      },
+                      "text": "{entry.descriptiontitle}",
+                      "id": "h2-my82p6lc-1170"
+                    },
+                    {
+                      "tag": "p",
+                      "classes": [
+                        "about__desc"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "{entry.description}",
+                      "id": "p-my82p6lc-1171"
+                    }
+                  ],
+                  "id": "div-my82p6lc-1169"
+                }
+              ],
+              "id": "div-my82p6lc-1166"
+            }
+          ],
+          "id": "section-my82p6lc-1165"
+        },
+        {
+          "tag": "section",
+          "classes": [
+            "section"
+          ],
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "classes": [
+                "container",
+                "products-layout"
+              ],
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "tag": "aside",
+                  "classes": [
+                    "products-aside"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "classes": [
+                        "group-heading"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "heading"
+                      },
+                      "text": "Applications",
+                      "id": "h2-my82p6lc-1175"
+                    },
+                    {
+                      "tag": "ul",
+                      "classes": [
+                        "products-aside__list"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "list"
+                      },
+                      "children": [
+                        {
+                          "tag": "loop",
+                          "attrs": {
+                            "builder-data-element": "loop"
+                          },
+                          "loop": {
+                            "source": "custom",
+                            "custom": "applicationLinks",
+                            "itemName": "a"
+                          },
+                          "children": [
+                            {
+                              "tag": "li",
+                              "classes": [
+                                "products-aside__item"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "text"
+                              },
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "classes": [
+                                    "products-aside__link"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "link",
+                                    "href": "{a.href}"
+                                  },
+                                  "text": "{a.label}",
+                                  "id": "a-my82p6lc-1179"
+                                }
+                              ],
+                              "id": "li-my82p6lc-1178"
+                            }
+                          ],
+                          "id": "loop-my82p6lc-1177"
+                        }
+                      ],
+                      "id": "ul-my82p6lc-1176"
+                    }
+                  ],
+                  "id": "aside-my82p6lc-1174"
+                },
+                {
+                  "tag": "div",
+                  "classes": [
+                    "models__grid",
+                    "models__grid--3col"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "loop": {
+                        "source": "custom",
+                        "custom": "allModelCards",
+                        "itemName": "m"
+                      },
+                      "children": [
+                        {
+                          "tag": "div",
+                          "component": "model-card",
+                          "props": {
+                            "title": "{m.name}",
+                            "image": "{m.image}",
+                            "length": "{m.length}",
+                            "beam": "{m.beam}",
+                            "payload": "{m.payload}",
+                            "href": "/product/{m.slug}/"
+                          },
+                          "id": "div-my82p6lc-1182"
+                        }
+                      ],
+                      "id": "loop-my82p6lc-1181"
+                    }
+                  ],
+                  "id": "div-my82p6lc-1180"
+                }
+              ],
+              "id": "div-my82p6lc-1173"
+            }
+          ],
+          "id": "section-my82p6lc-1172"
+        },
+        {
+          "tag": "section",
+          "classes": [
+            "section"
+          ],
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "classes": [
+                "container"
+              ],
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "tag": "h2",
+                  "classes": [
+                    "section__title"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Product Features",
+                  "id": "h2-my82p6lc-1185"
+                },
+                {
+                  "tag": "div",
+                  "classes": [
+                    "feature-list"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "loop": {
+                        "source": "custom",
+                        "custom": "entry.features",
+                        "itemName": "f"
+                      },
+                      "children": [
+                        {
+                          "tag": "article",
+                          "classes": [
+                            "feature-list__item"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "children": [
+                            {
+                              "tag": "h3",
+                              "classes": [
+                                "feature-list__title"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "heading"
+                              },
+                              "text": "{f.title}",
+                              "id": "h3-my82p6lc-1189"
+                            },
+                            {
+                              "tag": "p",
+                              "classes": [
+                                "feature-list__text"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "text"
+                              },
+                              "text": "{f.text}",
+                              "id": "p-my82p6lc-1190"
+                            }
+                          ],
+                          "id": "article-my82p6lc-1188"
+                        }
+                      ],
+                      "id": "loop-my82p6lc-1187"
+                    }
+                  ],
+                  "id": "div-my82p6lc-1186"
+                }
+              ],
+              "id": "div-my82p6lc-1184"
+            }
+          ],
+          "id": "section-my82p6lc-1183"
+        },
+        {
+          "tag": "div",
+          "component": "related-products",
+          "props": {
+            "title": "Related Products",
+            "items": "{relatedProducts}"
+          },
+          "id": "div-my82p6lc-1191"
+        }
+      ],
+      "stylesheets": [],
+      "frontmatter": "import { models } from '../../data/site';\nimport { applicationMenu } from '../../data/appDetails';\nimport { metaDescriptions } from '../../data/old-meta';\n\nconst allModelCards = models.map((m) => ({ ...m, image: '/uploads/' + m.image }));\nconst applicationLinks = applicationMenu.map((a) => ({ label: a.label, href: '/application/' + a.slug + '/' }));\nconst seoDescription = metaDescriptions[entry.id] || entry.title;\nconst relatedProducts = (entry.related || []).map((id: string) => models.find((m) => m.slug === id)).filter((m): m is (typeof models)[number] => Boolean(m)).map((m) => ({ name: m.name, image: '/uploads/' + m.image, href: '/product/' + m.slug + '/' }));",
+      "seo": {
+        "description": "{seoDescription}"
+      }
+    },
     "_entry-blog": {
       "route": "_entry-blog",
       "title": "{entry.title}",
       "root": [
+        {
+          "tag": "section",
+          "classes": [
+            "page-hero",
+            "page-hero--crumb"
+          ],
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "classes": [
+                "container",
+                "page-hero__inner"
+              ],
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "tag": "nav",
+                  "classes": [
+                    "breadcrumb"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "nav",
+                    "aria-label": "Breadcrumb"
+                  },
+                  "children": [
+                    {
+                      "tag": "a",
+                      "classes": [
+                        "breadcrumb__link"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "/"
+                      },
+                      "text": "Home",
+                      "name": "link",
+                      "id": "a-my82ytx0-2652"
+                    },
+                    {
+                      "tag": "span",
+                      "classes": [
+                        "breadcrumb__sep"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "text",
+                        "aria-hidden": "true"
+                      },
+                      "text": "›",
+                      "name": "sep",
+                      "id": "span-my82ytx0-2653"
+                    },
+                    {
+                      "tag": "a",
+                      "classes": [
+                        "breadcrumb__link-2"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "/blogs/"
+                      },
+                      "text": "Blogs",
+                      "name": "link 2",
+                      "id": "a-my82ytx0-2654"
+                    }
+                  ],
+                  "name": "breadcrumb",
+                  "id": "nav-my82ytx0-2651"
+                }
+              ],
+              "name": "container",
+              "id": "div-my82ytx0-2650"
+            }
+          ],
+          "name": "page hero",
+          "id": "section-my82ytx0-2649"
+        },
         {
           "tag": "section",
           "name": "blog post",
@@ -6217,7 +6733,7 @@
                                   "attrs": {
                                     "builder-data-element": "image",
                                     "src": "{r.image}",
-                                    "alt": "{r.title}",
+                                    "alt": "{r.h1}",
                                     "loading": "lazy"
                                   },
                                   "id": "img-my80yc21-924"
@@ -6234,7 +6750,7 @@
                               "attrs": {
                                 "builder-data-element": "heading"
                               },
-                              "text": "{r.title}",
+                              "text": "{r.h1}",
                               "id": "h3-my80yc21-925"
                             }
                           ],
@@ -6253,11 +6769,1159 @@
           "id": "section-my80yc21-917"
         }
       ],
-      "stylesheets": []
+      "stylesheets": [],
+      "frontmatter": "import { metaDescriptions, ogImageOverrides } from '../data/old-meta';\nconst seoDescription = metaDescriptions[entry.id] || entry.title;\nconst seoOgImage = ogImageOverrides[entry.id] || entry.image;",
+      "seo": {
+        "description": "{seoDescription}",
+        "ogImage": "{seoOgImage}"
+      }
+    },
+    "_entry-product": {
+      "route": "_entry-product",
+      "title": "{seoTitle}",
+      "frontmatter": "import { models } from '../../data/site';\nimport { advantages, certificates, faqs, companyIntroGroups, experienceText, videoId } from '../../data/company';\nimport { metaDescriptions, seoTitles } from '../../data/old-meta';\n\nconst advantageCards = advantages.map((a) => ({ ...a, image: '/uploads/' + a.image }));\nconst certificateItems = certificates.map((c) => ({ ...c, src: '/uploads/' + c.src }));\nconst introGroups = companyIntroGroups.map((g) => ({ ...g, images: g.images.map((img) => ({ ...img, src: '/uploads/' + img.src })) }));\nconst relatedProducts = (entry.related || []).map((id: string) => models.find((m) => m.slug === id)).filter((m): m is (typeof models)[number] => Boolean(m)).map((m) => ({ name: m.name, image: '/uploads/' + m.image, href: '/product/' + m.slug + '/' }));\nconst seoDescription = metaDescriptions[entry.id] || entry.title;\nconst seoTitle = seoTitles[entry.id] || entry.title;",
+      "root": [
+        {
+          "tag": "section",
+          "classes": [
+            "page-hero",
+            "page-hero--crumb"
+          ],
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "classes": [
+                "container",
+                "page-hero__inner"
+              ],
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "tag": "nav",
+                  "classes": [
+                    "breadcrumb"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "nav",
+                    "aria-label": "Breadcrumb"
+                  },
+                  "children": [
+                    {
+                      "tag": "a",
+                      "classes": [
+                        "breadcrumb__link"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "/"
+                      },
+                      "text": "Home",
+                      "name": "link",
+                      "id": "a-my83ec11-5306"
+                    },
+                    {
+                      "tag": "span",
+                      "classes": [
+                        "breadcrumb__sep"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "text",
+                        "aria-hidden": "true"
+                      },
+                      "text": "›",
+                      "name": "sep",
+                      "id": "span-my83ec11-5307"
+                    },
+                    {
+                      "tag": "a",
+                      "classes": [
+                        "breadcrumb__link-2"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "/products/"
+                      },
+                      "text": "Products",
+                      "name": "link 2",
+                      "id": "a-my83ec11-5308"
+                    },
+                    {
+                      "tag": "span",
+                      "classes": [
+                        "breadcrumb__sep-2"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "text",
+                        "aria-hidden": "true"
+                      },
+                      "text": "›",
+                      "name": "sep 2",
+                      "id": "span-my83ec11-5309"
+                    },
+                    {
+                      "tag": "a",
+                      "classes": [
+                        "breadcrumb__link-3"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "{entry.url}"
+                      },
+                      "text": "{entry.title}",
+                      "name": "link 3",
+                      "id": "a-my83ec11-5310"
+                    }
+                  ],
+                  "name": "breadcrumb",
+                  "id": "nav-my83ec11-5305"
+                }
+              ],
+              "name": "container",
+              "id": "div-my83ec11-5304"
+            }
+          ],
+          "name": "page hero",
+          "id": "section-my83ec11-5303"
+        },
+        {
+          "tag": "section",
+          "classes": [
+            "section"
+          ],
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "classes": [
+                "container",
+                "about__grid",
+                "about__grid--even"
+              ],
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "classes": [
+                    "about__media"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "classes": [
+                        "about__image"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "image",
+                        "src": "{entry.image}",
+                        "alt": "{entry.image_alt}",
+                        "loading": "eager"
+                      },
+                      "id": "img-my82sncf-1319"
+                    }
+                  ],
+                  "id": "div-my82sncf-1318"
+                },
+                {
+                  "tag": "div",
+                  "classes": [
+                    "about__body"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "tag": "h1",
+                      "classes": [
+                        "about__title"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "heading"
+                      },
+                      "text": "{entry.title}",
+                      "id": "h1-my82sncf-1321"
+                    },
+                    {
+                      "tag": "p",
+                      "classes": [
+                        "about__desc"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "Length: {entry.length}",
+                      "id": "p-my82sncf-1322"
+                    },
+                    {
+                      "tag": "p",
+                      "classes": [
+                        "about__desc"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "Beam: {entry.beam}",
+                      "id": "p-my82sncf-1323"
+                    },
+                    {
+                      "tag": "p",
+                      "classes": [
+                        "about__desc"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "Payload: {entry.payload}",
+                      "id": "p-my82sncf-1324"
+                    },
+                    {
+                      "tag": "p",
+                      "classes": [
+                        "about__desc"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "{entry.intro}",
+                      "id": "p-my82sncf-1325"
+                    },
+                    {
+                      "tag": "div",
+                      "classes": [
+                        "detail-hero__actions"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "tag": "a",
+                          "classes": [
+                            "detail-hero__button",
+                            "btn",
+                            "btn--primary"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "href": "mailto:info@sdposeidon.com"
+                          },
+                          "text": "Email Us",
+                          "id": "a-my82sncf-1327"
+                        }
+                      ],
+                      "id": "div-my82sncf-1326"
+                    }
+                  ],
+                  "id": "div-my82sncf-1320"
+                }
+              ],
+              "id": "div-my82sncf-1317"
+            }
+          ],
+          "id": "section-my82sncf-1316"
+        },
+        {
+          "tag": "section",
+          "classes": [
+            "section"
+          ],
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "classes": [
+                "container"
+              ],
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "tag": "h2",
+                  "classes": [
+                    "section__title"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Product Information",
+                  "id": "h2-my82sncf-1330"
+                },
+                {
+                  "tag": "ul",
+                  "classes": [
+                    "products-intro__list"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "list"
+                  },
+                  "children": [
+                    {
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "loop": {
+                        "source": "custom",
+                        "custom": "entry.info",
+                        "itemName": "i"
+                      },
+                      "children": [
+                        {
+                          "tag": "li",
+                          "classes": [
+                            "products-intro__item"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "text"
+                          },
+                          "text": "{i.text}",
+                          "id": "li-my82sncf-1333"
+                        }
+                      ],
+                      "id": "loop-my82sncf-1332"
+                    }
+                  ],
+                  "id": "ul-my82sncf-1331"
+                }
+              ],
+              "id": "div-my82sncf-1329"
+            }
+          ],
+          "id": "section-my82sncf-1328"
+        },
+        {
+          "tag": "section",
+          "classes": [
+            "section"
+          ],
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "classes": [
+                "container"
+              ],
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "tag": "h2",
+                  "classes": [
+                    "section__title"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Product Gallery",
+                  "id": "h2-my82sncf-1336"
+                },
+                {
+                  "tag": "div",
+                  "classes": [
+                    "company-intro__grid"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "loop": {
+                        "source": "custom",
+                        "custom": "entry.gallery",
+                        "itemName": "g"
+                      },
+                      "children": [
+                        {
+                          "tag": "div",
+                          "classes": [
+                            "company-intro__item"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "children": [
+                            {
+                              "tag": "img",
+                              "classes": [
+                                "company-intro__image"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "image",
+                                "src": "{g.src}",
+                                "alt": "{g.alt}",
+                                "loading": "lazy"
+                              },
+                              "id": "img-my82sncf-1340"
+                            }
+                          ],
+                          "id": "div-my82sncf-1339"
+                        }
+                      ],
+                      "id": "loop-my82sncf-1338"
+                    }
+                  ],
+                  "id": "div-my82sncf-1337"
+                }
+              ],
+              "id": "div-my82sncf-1335"
+            }
+          ],
+          "id": "section-my82sncf-1334"
+        },
+        {
+          "tag": "section",
+          "classes": [
+            "section"
+          ],
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "classes": [
+                "container"
+              ],
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "tag": "h2",
+                  "classes": [
+                    "section__title"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Product Features",
+                  "id": "h2-my82sncf-1343"
+                },
+                {
+                  "tag": "div",
+                  "classes": [
+                    "advantage-rows"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "loop": {
+                        "source": "custom",
+                        "custom": "entry.features",
+                        "itemName": "f"
+                      },
+                      "children": [
+                        {
+                          "tag": "div",
+                          "classes": [
+                            "advantage-row"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "div"
+                          },
+                          "children": [
+                            {
+                              "tag": "div",
+                              "classes": [
+                                "advantage-row__media"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div"
+                              },
+                              "children": [
+                                {
+                                  "tag": "img",
+                                  "classes": [
+                                    "advantage-row__image"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "image",
+                                    "src": "{f.image}",
+                                    "alt": "{f.title}",
+                                    "loading": "lazy"
+                                  },
+                                  "id": "img-my82sncf-1348"
+                                }
+                              ],
+                              "id": "div-my82sncf-1347"
+                            },
+                            {
+                              "tag": "div",
+                              "classes": [
+                                "advantage-row__body"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "div"
+                              },
+                              "children": [
+                                {
+                                  "tag": "h3",
+                                  "classes": [
+                                    "advantage-row__title"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "heading"
+                                  },
+                                  "text": "{f.title}",
+                                  "id": "h3-my82sncf-1350"
+                                },
+                                {
+                                  "tag": "p",
+                                  "classes": [
+                                    "advantage-row__text"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "text"
+                                  },
+                                  "text": "{f.text}",
+                                  "id": "p-my82sncf-1351"
+                                }
+                              ],
+                              "id": "div-my82sncf-1349"
+                            }
+                          ],
+                          "id": "div-my82sncf-1346"
+                        }
+                      ],
+                      "id": "loop-my82sncf-1345"
+                    }
+                  ],
+                  "id": "div-my82sncf-1344"
+                }
+              ],
+              "id": "div-my82sncf-1342"
+            }
+          ],
+          "id": "section-my82sncf-1341"
+        },
+        {
+          "tag": "div",
+          "component": "company-advantages",
+          "props": {
+            "title": "Company Advantages",
+            "items": "{advantageCards}"
+          },
+          "id": "div-my82sncf-1352"
+        },
+        {
+          "tag": "div",
+          "component": "company-intro",
+          "props": {
+            "groups": "{introGroups}"
+          },
+          "id": "div-my82sncf-1353"
+        },
+        {
+          "tag": "div",
+          "component": "certificates",
+          "props": {
+            "title": "Our Certificates",
+            "items": "{certificateItems}"
+          },
+          "id": "div-my82sncf-1354"
+        },
+        {
+          "tag": "section",
+          "classes": [
+            "section"
+          ],
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "classes": [
+                "container",
+                "about__grid",
+                "about__grid--even"
+              ],
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "classes": [
+                    "about__media"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "classes": [
+                        "about__image"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "image",
+                        "src": "/uploads/Aerial-view-of-the-Poseidon-Landing-Craft-factory-in-Qingdao-China.webp",
+                        "alt": "Aerial view of the Poseidon Landing Craft factory in Qingdao, China",
+                        "loading": "lazy"
+                      },
+                      "id": "img-my82sncf-1358"
+                    }
+                  ],
+                  "id": "div-my82sncf-1357"
+                },
+                {
+                  "tag": "div",
+                  "classes": [
+                    "about__body"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "classes": [
+                        "about__title"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "heading"
+                      },
+                      "text": "14 Years of Manufacturing Experience",
+                      "id": "h2-my82sncf-1360"
+                    },
+                    {
+                      "tag": "p",
+                      "classes": [
+                        "about__desc"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "{experienceText}",
+                      "id": "p-my82sncf-1361"
+                    },
+                    {
+                      "tag": "div",
+                      "classes": [
+                        "detail-hero__actions"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "div"
+                      },
+                      "children": [
+                        {
+                          "tag": "a",
+                          "classes": [
+                            "detail-hero__button",
+                            "btn",
+                            "btn--primary"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "button",
+                            "href": "/contact-us/"
+                          },
+                          "text": "CONTACT US",
+                          "id": "a-my82sncf-1363"
+                        }
+                      ],
+                      "id": "div-my82sncf-1362"
+                    }
+                  ],
+                  "id": "div-my82sncf-1359"
+                }
+              ],
+              "id": "div-my82sncf-1356"
+            }
+          ],
+          "id": "section-my82sncf-1355"
+        },
+        {
+          "tag": "div",
+          "component": "video-block",
+          "props": {
+            "title": "Introduction Video",
+            "id": "video",
+            "video": "{videoId}",
+            "videoTitle": "Poseidon Landing Craft Introduction Video",
+            "thumb": "https://i.ytimg.com/vi/2R_AaiJg5Rc/hqdefault.jpg"
+          },
+          "id": "div-my82sncf-1364"
+        },
+        {
+          "tag": "div",
+          "component": "faq",
+          "props": {
+            "items": "{faqs}"
+          },
+          "id": "div-my82sncf-1365"
+        },
+        {
+          "tag": "div",
+          "component": "related-products",
+          "props": {
+            "items": "{relatedProducts}"
+          },
+          "id": "div-my82sncf-1366"
+        }
+      ],
+      "stylesheets": [],
+      "seo": {
+        "description": "{seoDescription}",
+        "ogImage": "{entry.image}"
+      }
+    },
+    "_entry-products": {
+      "route": "_entry-products",
+      "title": "{entry.title}",
+      "frontmatter": "import { models, modelGroups } from '../../data/site';\nimport { faqs, companyIntroGroups, videoId } from '../../data/company';\nimport { metaDescriptions } from '../../data/old-meta';\n\nconst allModelCards = models.map((m) => ({ ...m, image: '/uploads/' + m.image }));\nconst productGroupLinks = [\n  { name: modelGroups[0], href: '/products/small-landing-craft/' },\n  { name: modelGroups[1], href: '/products/civilian-landing-craft/' },\n  { name: modelGroups[2], href: '/products/landing-craft-work-boat/' },\n  { name: modelGroups[3], href: '/products/commercial-landing-craft/' },\n];\nconst introGroups = companyIntroGroups.map((g) => ({ ...g, images: g.images.map((img) => ({ ...img, src: '/uploads/' + img.src })) }));\nconst categoryAdvantages = (entry.advantages || []).map((a: any) => ({ title: a.title, text: a.text, image: '/uploads/' + a.image, alt: a.alt || '' }));\nconst relatedProducts = (entry.related || []).map((id: string) => models.find((m) => m.slug === id)).filter((m): m is (typeof models)[number] => Boolean(m)).map((m) => ({ name: m.name, image: '/uploads/' + m.image, href: '/product/' + m.slug + '/' }));\nconst seoDescription = metaDescriptions[entry.id] || entry.title;",
+      "root": [
+        {
+          "tag": "section",
+          "classes": [
+            "page-hero"
+          ],
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "classes": [
+                "container",
+                "page-hero__inner"
+              ],
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "tag": "nav",
+                  "classes": [
+                    "breadcrumb"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "nav",
+                    "aria-label": "Breadcrumb"
+                  },
+                  "children": [
+                    {
+                      "tag": "a",
+                      "classes": [
+                        "breadcrumb__link"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "/"
+                      },
+                      "text": "Home",
+                      "id": "a-my82q9gp-1246"
+                    },
+                    {
+                      "tag": "span",
+                      "classes": [
+                        "breadcrumb__sep"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "text",
+                        "aria-hidden": "true"
+                      },
+                      "text": "›",
+                      "id": "span-my82q9gp-1247"
+                    },
+                    {
+                      "tag": "a",
+                      "classes": [
+                        "breadcrumb__link-2"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "link",
+                        "href": "/products/"
+                      },
+                      "text": "Products",
+                      "id": "a-my82q9gp-1248"
+                    },
+                    {
+                      "tag": "span",
+                      "classes": [
+                        "breadcrumb__sep"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "text",
+                        "aria-hidden": "true"
+                      },
+                      "text": "›",
+                      "id": "span-my82q9gp-1249"
+                    },
+                    {
+                      "tag": "h1",
+                      "classes": [
+                        "breadcrumb__title"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "heading"
+                      },
+                      "text": "{entry.h1}",
+                      "id": "h1-my82q9gp-1250"
+                    }
+                  ],
+                  "id": "nav-my82q9gp-1245"
+                }
+              ],
+              "id": "div-my82q9gp-1244"
+            }
+          ],
+          "id": "section-my82q9gp-1243"
+        },
+        {
+          "tag": "section",
+          "classes": [
+            "section"
+          ],
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "classes": [
+                "container",
+                "products-layout"
+              ],
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "tag": "aside",
+                  "classes": [
+                    "products-aside"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "classes": [
+                        "group-heading"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "heading"
+                      },
+                      "text": "Browse Models",
+                      "id": "h2-my82q9gp-1254"
+                    },
+                    {
+                      "tag": "ul",
+                      "classes": [
+                        "products-aside__list"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "list"
+                      },
+                      "children": [
+                        {
+                          "tag": "loop",
+                          "attrs": {
+                            "builder-data-element": "loop"
+                          },
+                          "loop": {
+                            "source": "custom",
+                            "custom": "productGroupLinks",
+                            "itemName": "g"
+                          },
+                          "children": [
+                            {
+                              "tag": "li",
+                              "classes": [
+                                "products-aside__item"
+                              ],
+                              "attrs": {
+                                "builder-data-element": "text"
+                              },
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "classes": [
+                                    "products-aside__link"
+                                  ],
+                                  "attrs": {
+                                    "builder-data-element": "link",
+                                    "href": "{g.href}"
+                                  },
+                                  "text": "{g.name}",
+                                  "id": "a-my82q9gp-1258"
+                                }
+                              ],
+                              "id": "li-my82q9gp-1257"
+                            }
+                          ],
+                          "id": "loop-my82q9gp-1256"
+                        }
+                      ],
+                      "id": "ul-my82q9gp-1255"
+                    }
+                  ],
+                  "id": "aside-my82q9gp-1253"
+                },
+                {
+                  "tag": "div",
+                  "classes": [
+                    "models__grid",
+                    "models__grid--3col"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "loop": {
+                        "source": "custom",
+                        "custom": "allModelCards",
+                        "itemName": "m"
+                      },
+                      "children": [
+                        {
+                          "tag": "div",
+                          "component": "model-card",
+                          "props": {
+                            "title": "{m.name}",
+                            "image": "{m.image}",
+                            "length": "{m.length}",
+                            "beam": "{m.beam}",
+                            "payload": "{m.payload}",
+                            "href": "/product/{m.slug}/"
+                          },
+                          "id": "div-my82q9gp-1261"
+                        }
+                      ],
+                      "id": "loop-my82q9gp-1260"
+                    }
+                  ],
+                  "id": "div-my82q9gp-1259"
+                }
+              ],
+              "id": "div-my82q9gp-1252"
+            }
+          ],
+          "id": "section-my82q9gp-1251"
+        },
+        {
+          "tag": "section",
+          "classes": [
+            "section"
+          ],
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "classes": [
+                "container"
+              ],
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "tag": "h2",
+                  "classes": [
+                    "section__title"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Product Introduction",
+                  "id": "h2-my82q9gp-1264"
+                },
+                {
+                  "tag": "ul",
+                  "classes": [
+                    "products-intro__list"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "list"
+                  },
+                  "children": [
+                    {
+                      "tag": "loop",
+                      "attrs": {
+                        "builder-data-element": "loop"
+                      },
+                      "loop": {
+                        "source": "custom",
+                        "custom": "entry.intro",
+                        "itemName": "i"
+                      },
+                      "children": [
+                        {
+                          "tag": "li",
+                          "classes": [
+                            "products-intro__item"
+                          ],
+                          "attrs": {
+                            "builder-data-element": "text"
+                          },
+                          "text": "{i.text}",
+                          "id": "li-my82q9gp-1267"
+                        }
+                      ],
+                      "id": "loop-my82q9gp-1266"
+                    }
+                  ],
+                  "id": "ul-my82q9gp-1265"
+                }
+              ],
+              "id": "div-my82q9gp-1263"
+            }
+          ],
+          "id": "section-my82q9gp-1262"
+        },
+        {
+          "tag": "section",
+          "classes": [
+            "section",
+            "section--tight"
+          ],
+          "attrs": {
+            "builder-data-element": "section"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "classes": [
+                "container"
+              ],
+              "attrs": {
+                "builder-data-element": "container"
+              },
+              "children": [
+                {
+                  "tag": "h2",
+                  "classes": [
+                    "section__title"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "heading"
+                  },
+                  "text": "Built to Your Specification",
+                  "id": "h2-my82q9gp-1270"
+                },
+                {
+                  "tag": "figure",
+                  "classes": [
+                    "spec-figure"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "div"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "classes": [
+                        "spec-figure__image"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "image",
+                        "src": "/uploads/Landing-Craft-Production-Configuration-Diagram.webp",
+                        "alt": "Landing Craft Production Configuration Diagram",
+                        "loading": "lazy"
+                      },
+                      "id": "img-my82q9gp-1272"
+                    }
+                  ],
+                  "id": "figure-my82q9gp-1271"
+                }
+              ],
+              "id": "div-my82q9gp-1269"
+            }
+          ],
+          "id": "section-my82q9gp-1268"
+        },
+        {
+          "tag": "div",
+          "component": "company-advantages",
+          "props": {
+            "title": "Product Advantages",
+            "layout": "rows",
+            "items": "{categoryAdvantages}"
+          },
+          "id": "div-my82q9gp-1273"
+        },
+        {
+          "tag": "div",
+          "component": "company-intro",
+          "props": {
+            "groups": "{introGroups}"
+          },
+          "id": "div-my82q9gp-1274"
+        },
+        {
+          "tag": "div",
+          "component": "faq",
+          "props": {
+            "items": "{faqs}"
+          },
+          "id": "div-my82q9gp-1275"
+        },
+        {
+          "tag": "div",
+          "component": "video-block",
+          "props": {
+            "title": "Product Video",
+            "id": "video",
+            "video": "{videoId}",
+            "videoTitle": "Poseidon Landing Craft Introduction Video",
+            "thumb": "https://i.ytimg.com/vi/2R_AaiJg5Rc/hqdefault.jpg"
+          },
+          "id": "div-my82q9gp-1276"
+        },
+        {
+          "tag": "div",
+          "component": "related-products",
+          "props": {
+            "items": "{relatedProducts}"
+          },
+          "id": "div-my82q9gp-1277"
+        }
+      ],
+      "stylesheets": [],
+      "seo": {
+        "description": "{seoDescription}"
+      }
     },
     "about-us": {
       "route": "about-us",
-      "title": "Aluminum Landing Craft Manufacturer | About Poseidon",
+      "title": "About Us: Aluminum Landing Craft Manufacturer | Poseidon Boat",
       "root": [
         {
           "id": "r-section-ni",
@@ -6913,17 +8577,16 @@
           "rules": []
         }
       ],
-      "frontmatter": "import { aboutAdvantages, aboutReviews, faqs } from '../data/company';\nimport { breadcrumbSchema, faqSchema } from '../data/seo';\n\n\n\n\nconst schema = [\n  breadcrumbSchema([\n    { name: 'Home', path: '/' },\n    { name: 'About Us', path: '/about-us/' },\n  ]),\n  faqSchema(faqs),\n];\nconst aboutAdvantageCards = aboutAdvantages.map((a) => ({ ...a, image: '/uploads/' + a.image }));\n",
+      "frontmatter": "import { aboutAdvantages, aboutReviews, faqs } from '../data/company';\nimport { breadcrumbSchema, faqSchema } from '../data/seo';\n\n\n\n\nconst schema = [\n  breadcrumbSchema([\n    { name: 'Home', path: '/' },\n    { name: 'About Us', path: '/about-us/' },\n  ]),\n  faqSchema(faqs),\n];\nconst aboutAdvantageCards = aboutAdvantages.map((a) => ({ ...a, image: '/uploads/' + a.image }));",
       "seo": {
-        "description": "About Poseidon Landing Craft — 14 years manufacturing aluminum landing craft in China.",
-        "ogImage": "/uploads/aluminum-landing-craft-beached-on-an-island-shore.webp"
+        "description": "Poseidon Landing Craft builds 7.9–21 m aluminum landing craft in Qingdao, China. 14 years’ experience, 100+ certified welders, 200+ delivered to 30+ countries."
       }
     },
     "application": {
       "route": "application",
       "title": "Commercial Landing Craft Applications | Poseidon Boat",
       "seo": {
-        "description": "Built from marine-grade 5083 aluminum, our commercial landing craft are designed for demanding work on the water."
+        "description": "Commercial aluminum landing craft for aquaculture, cargo, construction, passenger and rescue work, with 5083 alloy hulls and modular decks built to order."
       },
       "root": [
         {
@@ -7345,7 +9008,7 @@
       "route": "blogs/index",
       "title": "Landing Craft Guides & News | Poseidon Boat",
       "seo": {
-        "description": "Guides and news about aluminum landing craft: applications, sizing, materials and operations."
+        "description": "Practical guides to choosing, operating and buying aluminum landing craft, covering payload, draft, materials, maintenance and commercial uses."
       },
       "root": [
         {
@@ -7880,7 +9543,8 @@
                             "data-form": "contact-page-form",
                             "id": "contact-form",
                             "method": "post",
-                            "builder-data-element": "form"
+                            "builder-data-element": "form",
+                            "data-form-sent": "Thank you! Thank you for contacting us. We will reply within 12 hours."
                           },
                           "children": [
                             {
@@ -7918,7 +9582,8 @@
                                         "type": "text",
                                         "autocomplete": "name",
                                         "required": "",
-                                        "builder-data-element": "form-input"
+                                        "builder-data-element": "form-input",
+                                        "placeholder": "Your Name"
                                       },
                                       "classes": [
                                         "contact-form__input"
@@ -7957,7 +9622,8 @@
                                         "type": "email",
                                         "autocomplete": "email",
                                         "required": "",
-                                        "builder-data-element": "form-input"
+                                        "builder-data-element": "form-input",
+                                        "placeholder": "Your Email"
                                       },
                                       "classes": [
                                         "contact-form__input-2"
@@ -8000,7 +9666,9 @@
                                     "name": "phone",
                                     "type": "tel",
                                     "autocomplete": "tel",
-                                    "builder-data-element": "form-input"
+                                    "builder-data-element": "form-input",
+                                    "placeholder": "Phone/WhatsApp",
+                                    "required": ""
                                   },
                                   "classes": [
                                     "contact-form__input-3"
@@ -8038,7 +9706,7 @@
                                     "name": "message",
                                     "rows": "6",
                                     "required": "",
-                                    "placeholder": "Landing craft size, payload, engine preference, destination port...",
+                                    "placeholder": "How will you use the landing craft? Size or Payload",
                                     "builder-data-element": "form-textarea"
                                   },
                                   "classes": [
@@ -8149,7 +9817,7 @@
       ],
       "frontmatter": "const mapSrc = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d414014.4078001165!2d119.66432433029911!3d35.83704654815517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x359600b46badcb95%3A0x58c157eb963709e4!2z5Lit5Zu95bGx5Lic55yB6Z2S5bKb5biC6buE5bKb5Yy6!5e0!3m2!1szh-CN!2s!4v1795353292183!5m2!1szh-CN!2s';",
       "seo": {
-        "description": "Tell us how you will use the landing craft and we will prepare a quote. Tel +86 131 5327 5596, info@sdposeidon.com."
+        "description": "Contact Poseidon Landing Craft in Qingdao, China for a quote on aluminum landing craft from 7.9 to 21 m. Call, email or send us your requirements."
       }
     },
     "index": {
@@ -8962,15 +10630,14 @@
       ],
       "frontmatter": "import { models } from '../data/site';\nimport { certificates as companyCertificates } from '../data/company';\n\nconst aboutPoints = [\n  { title: 'Marine-Grade 5083 Aluminum:', text: '5083-H116 alloy gives high strength, excellent corrosion resistance and low maintenance in seawater.' },\n  { title: 'Quality Certifications:', text: 'CE, SGS and ISO certified, with every landing craft tested before delivery.' },\n  { title: 'Built to Order:', text: 'Hull size, deck layout and equipment are tailored to your work, from 7.9 m to 21 m.' },\n  { title: 'Factory-Direct Pricing:', text: 'Competitive factory prices, clear payment milestones and a 3-year hull structural warranty.' },\n];\n\nconst advantages = [\n  { title: 'Precision Engineering', text: 'We design every landing craft in CAD/CAM to CCS standards and ultrasonically test critical welds, because at sea “close enough” is not good enough.', image: 'Poseidon-engineers-working-on-landing-craft-designs-at-their-computers.webp' },\n  { title: 'Master Craftsmanship', text: 'Your landing craft is built by our own team of more than 100 certified welders, each with at least five years of experience, for clean, sound welds that stand up to demanding sea conditions.', image: 'Welding-aluminum-hull-plates-in-the-Poseidon-factory.webp' },\n  { title: 'Proven Quality', text: 'Every landing craft passes strength, stability and electrical safety tests before it leaves the shipyard. We use certified aluminum plate and TIG/MIG welding throughout.', image: 'Company-employees-accompanied-the-client-during-the-sea-trial-testing-of-the-aluminum-landing-craft.webp' },\n  { title: 'Global Customer Support', text: 'We have delivered more than 200 landing craft to over 30 countries, including the United States, Europe and Australia, and we understand local regulatory requirements. Our team supports you from design and shipping through to after-sales service.', image: 'Poseidon-Landing-Craft-team-group-photo.webp' },\n];\n\nconst certificates = [\n  'certificate-issued-by-China-Classification-Society-Certification-Co.webp',\n  'ISO-9001-quality-management-system-certificate-issued-by-China-Classification-Society-Certification-Co.webp',\n  'ISO-9001-quality-management-system-certificate.webp',\n  'quality-management-system-certificate-issued-by-China-Classification-Society-Certification-Co.webp',\n  'quality-management-system-certificate.webp',\n];\n\nconst blogs = [\n  { slug: 'aluminum-landing-craft-for-emergency-response-and-rescue', title: 'Aluminum Landing Craft for Emergency Response and Rescue', image: 'aluminum-landing-craft-with-sunshade-beached-in-shallow-surf-bow-ramp-down.webp' },\n  { slug: 'aluminum-landing-craft-for-passenger-and-crew-transfer', title: 'Aluminum Landing Craft for Passenger and Crew Transfer', image: 'passengers-stepping-ashore-from-a-blue-landing-craft-with-sunshade-onto-the-beach.webp' },\n  { slug: 'aluminum-landing-craft-for-fisheries-and-aquaculture', title: 'Aluminum Landing Craft for Fisheries and Aquaculture', image: 'unpainted-aluminum-landing-craft-with-wheelhouse-running-at-speed-along-a-forested-coast.webp' },\n  { slug: 'aluminum-landing-craft-for-construction-and-work-support', title: 'Aluminum Landing Craft for Construction and Work Support', image: 'grey-landing-craft-with-flybridge-loading-at-a-coastal-construction-site.webp' },\n];\n\nconst advantageCards = advantages.map((a) => ({ ...a, image: '/uploads/' + a.image }));\nconst certificateItems = companyCertificates.map((c) => ({ ...c, src: '/uploads/' + c.src }));\nconst homeModels = models.slice(0, 8).map((m) => ({ ...m, image: '/uploads/' + m.image }));\nconst homeBlogs = blogs.map((b) => ({ ...b, image: '/uploads/' + b.image }));\n",
       "seo": {
-        "description": "Welded aluminum landing craft manufacturer in China: 7.9–21 m (26–69 ft) models built to order in 5083 aluminum. 200+ landing craft delivered to 30+ countries.",
-        "ogImage": "/uploads/poseidon-aluminum-landing-craft.webp"
+        "description": "Welded aluminum landing craft manufacturer in China: 7.9–21 m (26–69 ft) models built to order in 5083 aluminum. 200+ landing craft delivered to 30+ countries."
       }
     },
     "privacy-policy": {
       "route": "privacy-policy",
       "title": "Privacy Policy | Poseidon Boat",
       "seo": {
-        "description": "How Shandong Poseidon Marine Technology Co., Ltd. handles information submitted through this website."
+        "description": "How Poseidon Landing Craft collects, uses and protects the information you share through our website and inquiry forms."
       },
       "root": [
         {
@@ -9959,7 +11626,7 @@
       "route": "products/index",
       "title": "Aluminum Landing Craft for Sale (7.9–21 m) | Poseidon Boat",
       "seo": {
-        "description": "Browse 7.9–21 m aluminum landing craft models built to order. Hull size, layout and equipment can be customized to your requirements."
+        "description": "Aluminum landing craft for sale from 7.9 to 21 m (26–69 ft): console, cabin and flybridge models with 1–30 ton payloads, built to order in our China factory."
       },
       "root": [
         {
@@ -10658,102 +12325,92 @@
     "src/components/SiterealImage.astro": "5a86e99706fa5e59",
     "src/components/SiterealRichText.astro": "a1e82402327e6a95",
     "src/components/snippets/InterFontSnippet.astro": "32bf2e64c2efdc7d",
-    "src/components/snippets/StructuredDataApplicationSnippet.astro": "0d6d95f888323f54",
-    "src/components/snippets/StructuredDataBlogsIndexSnippet.astro": "3c3aa31d1aee6c98",
-    "src/components/snippets/StructuredDataContactUsSnippet.astro": "93ea5e4d8b1ec088",
-    "src/components/snippets/StructuredDataPrivacyPolicySnippet.astro": "385543cc037d314a",
-    "src/components/snippets/StructuredDataProductsIndexSnippet.astro": "fb2c4f821ca54324",
     "src/components/VideoBlock.astro": "130eb827fb14a3fa",
     "src/components/VideoFacade.astro": "da0ea93c7717a73a",
-    "src/data/application.js": "f79cede896eda71e",
+    "src/data/application.js": "e15401c805af622b",
     "src/data/blog.js": "5ce068c147403b6b",
     "src/data/product.js": "ba13e3af41d8c568",
     "src/data/products.js": "ce7b963ab8d3509e",
     "src/data/sources/application-menu.js": "3a83f2777a0c27a5",
     "src/data/sources/product-menu.js": "47f17268e941f50f",
-    "src/entries/application/cargo-and-supply-transport-landing-craft.json": "55c07bac88429684",
-    "src/entries/application/construction-and-work-support-landing-craft.json": "6a2aae9730040cd6",
-    "src/entries/application/emergency-response-and-rescue-landing-craft.json": "56a99de452da345f",
-    "src/entries/application/fisheries-and-aquaculture-landing-craft.json": "aa4a65a87e22bd8a",
-    "src/entries/application/multi-purpose-landing-craft.json": "146e7e60759dd74a",
-    "src/entries/application/passenger-and-crew-transfer-landing-craft.json": "521d2300b1e6c5a3",
-    "src/entries/blog/18-meter-all-purpose-landing-craft.json": "f9e7ed2dc1bc5dca",
-    "src/entries/blog/aluminum-landing-craft-buyers-guide.json": "2186e85644a1ecd6",
-    "src/entries/blog/aluminum-landing-craft-for-cargo-and-supply-transport.json": "61b22c1f5f9277d4",
-    "src/entries/blog/aluminum-landing-craft-for-construction-and-work-support.json": "2781651212583c5e",
-    "src/entries/blog/aluminum-landing-craft-for-emergency-response-and-rescue.json": "84fdf21808cafca8",
-    "src/entries/blog/aluminum-landing-craft-for-fisheries-and-aquaculture.json": "cc408c86b3f6347b",
-    "src/entries/blog/aluminum-landing-craft-for-passenger-and-crew-transfer.json": "4ced1a27cb08ebd6",
-    "src/entries/blog/aluminum-landing-craft-resistant-to-wind-and-waves.json": "142b8dad095fdc7d",
-    "src/entries/blog/characteristics-of-civilian-landing-craft.json": "aad5572e5ff0e814",
-    "src/entries/blog/chinese-made-aluminum-landing-craft.json": "b33c8deeec41a6a3",
-    "src/entries/blog/commercial-value-landing-craft-cargo-capacity.json": "e0c5763656fea6ac",
-    "src/entries/blog/common-use-cases-of-aluminum-landing-craft.json": "5494f7ff902a5f59",
-    "src/entries/blog/customizable-features-of-landing-craft.json": "3859f2883e3f2290",
-    "src/entries/blog/difference-between-inboard-and-outboard-engines-for-landing-craft.json": "3dd46ce12d9b71eb",
-    "src/entries/blog/differences-between-landing-craft-and-workboats.json": "9425807019c6de46",
-    "src/entries/blog/differences-between-transporting-passengers-and-cargo-on-a-landing-craft.json": "328a3fe05c31c76b",
-    "src/entries/blog/efficient-logistics-in-coastal-engineering.json": "5eb8cef027aabdb3",
-    "src/entries/blog/inland-waterway-capabilities-of-landing-craft.json": "b8df99bb2f6512c2",
-    "src/entries/blog/just-how-far-can-an-aluminum-landing-craft-travel.json": "155de1afa9217d6e",
-    "src/entries/blog/landing-craft-at-shallow-water.json": "8452fd2625aac041",
-    "src/entries/blog/landing-craft-for-inter-island-travel.json": "a934750325cc5705",
-    "src/entries/blog/landing-craft-have-a-lower-payload-capacity.json": "d557b02170e88041",
-    "src/entries/blog/landing-craft-hull-sides.json": "f3c2a0d47ca4a866",
-    "src/entries/blog/landing-craft-length-and-payload-capacity.json": "44107c9d5997cdb3",
-    "src/entries/blog/landing-craft-materials.json": "46146b65764e1f72",
-    "src/entries/blog/landing-craft-used-on-rivers.json": "2e3ac726460d6e09",
-    "src/entries/blog/maintenance-guide-for-landing-craft.json": "c3f5bc33dc3931e3",
-    "src/entries/blog/manufacturing-process-for-landing-craft.json": "ba54adb63fb1a741",
-    "src/entries/blog/marine-grade-aluminum-materials.json": "3f5c3031fad6c85f",
-    "src/entries/blog/multi-purpose-heavy-duty-landing-craft.json": "31e9576580e484c4",
-    "src/entries/blog/multiple-uses-of-landing-craft.json": "0a72d8c27c01eb57",
-    "src/entries/blog/passenger-landing-craft.json": "b8f95a1b3ddc2aa1",
-    "src/entries/blog/shallow-draft-landing-craft-deliver-cargo.json": "20ab8681abc70f33",
-    "src/entries/blog/shallow-draft-landing-craft.json": "57bdf3bf53d0cfde",
-    "src/entries/blog/side-doors-on-landing-craft.json": "0d8a7810adaef980",
-    "src/entries/blog/small-landing-craft-for-vehicle-transport.json": "71cf42378ed0490e",
-    "src/entries/blog/speed-data-and-operational-efficiency-of-landing-craft.json": "b0d90ba0fc0a0403",
-    "src/entries/blog/the-evolution-of-civilian-landing-craft.json": "22d378527e946f56",
-    "src/entries/blog/the-role-of-the-flybridge-on-landing-craft.json": "5ca94a71f791a74a",
-    "src/entries/blog/types-of-commercial-landing-craft.json": "97d38a54dae2665d",
-    "src/entries/blog/why-aluminum-landing-craft-are-better-suited-for-commercial-use.json": "b1a679c005daf8e9",
-    "src/entries/blog/why-landing-craft-are-made-of-aluminum.json": "743665b5e65e083e",
-    "src/entries/product/10m-landing-craft.json": "afda3e1f6356fbe0",
-    "src/entries/product/11m-landing-craft.json": "31fde804f3e5d688",
-    "src/entries/product/12m-landing-craft.json": "361ef7ed091ccb90",
-    "src/entries/product/14m-landing-craft.json": "c1940e3c62740c1e",
-    "src/entries/product/15m-landing-craft.json": "38b5707e0e560d1f",
-    "src/entries/product/18m-landing-craft.json": "c0bf18918693603e",
-    "src/entries/product/21m-cargo-landing-craft.json": "cb63e872847e92b6",
-    "src/entries/product/21m-passenger-landing-craft.json": "caa96338f8a28713",
-    "src/entries/product/7-9m-landing-craft.json": "9596c2419f3a5481",
-    "src/entries/product/9m-landing-craft.json": "829a27df5db281ea",
-    "src/entries/products/civilian-landing-craft.json": "061c2f616e177cef",
-    "src/entries/products/commercial-landing-craft.json": "1ad2e61e3f74a045",
-    "src/entries/products/landing-craft-work-boat.json": "dfccc5974b6451e0",
-    "src/entries/products/small-landing-craft.json": "11ddde5b335784c3",
+    "src/entries/application/cargo-and-supply-transport-landing-craft.json": "114175cb294cfe01",
+    "src/entries/application/construction-and-work-support-landing-craft.json": "08e341f758c8fdb5",
+    "src/entries/application/emergency-response-and-rescue-landing-craft.json": "676edaed68c3b5e8",
+    "src/entries/application/fisheries-and-aquaculture-landing-craft.json": "173a2f3bc57b3fc2",
+    "src/entries/application/multi-purpose-landing-craft.json": "fbb7603d74162520",
+    "src/entries/application/passenger-and-crew-transfer-landing-craft.json": "c026c7e787fd84f4",
+    "src/entries/blog/18-meter-all-purpose-landing-craft.md": "d501f302f018dab8",
+    "src/entries/blog/aluminum-landing-craft-buyers-guide.md": "00c495d5d15e2f09",
+    "src/entries/blog/aluminum-landing-craft-for-cargo-and-supply-transport.md": "5b44986e555f8370",
+    "src/entries/blog/aluminum-landing-craft-for-construction-and-work-support.md": "0f66630ba13a512e",
+    "src/entries/blog/aluminum-landing-craft-for-emergency-response-and-rescue.md": "b72392a01a28c344",
+    "src/entries/blog/aluminum-landing-craft-for-fisheries-and-aquaculture.md": "22f4103719109819",
+    "src/entries/blog/aluminum-landing-craft-for-passenger-and-crew-transfer.md": "7a6fcb5972e4aaf1",
+    "src/entries/blog/aluminum-landing-craft-resistant-to-wind-and-waves.md": "f3ac9fc9fe5a295b",
+    "src/entries/blog/characteristics-of-civilian-landing-craft.md": "3131429380c69776",
+    "src/entries/blog/chinese-made-aluminum-landing-craft.md": "37cbfcf69725e7b4",
+    "src/entries/blog/commercial-value-landing-craft-cargo-capacity.md": "3f613ef35453d1c3",
+    "src/entries/blog/common-use-cases-of-aluminum-landing-craft.md": "db58665ac25a8eda",
+    "src/entries/blog/customizable-features-of-landing-craft.md": "c97b12bebcdd6b51",
+    "src/entries/blog/difference-between-inboard-and-outboard-engines-for-landing-craft.md": "3a0a78c25ba28752",
+    "src/entries/blog/differences-between-landing-craft-and-workboats.md": "c55c8e016f1606e6",
+    "src/entries/blog/differences-between-transporting-passengers-and-cargo-on-a-landing-craft.md": "e6e1326e319e000d",
+    "src/entries/blog/efficient-logistics-in-coastal-engineering.md": "e457708ffe91f9e7",
+    "src/entries/blog/inland-waterway-capabilities-of-landing-craft.md": "d493b4e142df7e40",
+    "src/entries/blog/just-how-far-can-an-aluminum-landing-craft-travel.md": "1dd5f08224aadedf",
+    "src/entries/blog/landing-craft-at-shallow-water.md": "fe3341cccdc811a7",
+    "src/entries/blog/landing-craft-for-inter-island-travel.md": "89b1880cf22c0a5c",
+    "src/entries/blog/landing-craft-have-a-lower-payload-capacity.md": "1d8da492f635b7a8",
+    "src/entries/blog/landing-craft-hull-sides.md": "0995cc2a8a19727e",
+    "src/entries/blog/landing-craft-length-and-payload-capacity.md": "51421971316e3565",
+    "src/entries/blog/landing-craft-materials.md": "c01e9cc56b94bf1a",
+    "src/entries/blog/landing-craft-used-on-rivers.md": "c26145fadab8745d",
+    "src/entries/blog/maintenance-guide-for-landing-craft.md": "c8e88178da65715d",
+    "src/entries/blog/manufacturing-process-for-landing-craft.md": "4e7719ff327d651f",
+    "src/entries/blog/marine-grade-aluminum-materials.md": "ea24c7b4015486b8",
+    "src/entries/blog/multi-purpose-heavy-duty-landing-craft.md": "9129ff6cc5e0f549",
+    "src/entries/blog/multiple-uses-of-landing-craft.md": "13385a58d5586830",
+    "src/entries/blog/passenger-landing-craft.md": "297e8ec41798d4ce",
+    "src/entries/blog/shallow-draft-landing-craft-deliver-cargo.md": "41ac3a2d3a642ae4",
+    "src/entries/blog/shallow-draft-landing-craft.md": "cf6d69889fc541bc",
+    "src/entries/blog/side-doors-on-landing-craft.md": "91b352e1025f7ada",
+    "src/entries/blog/small-landing-craft-for-vehicle-transport.md": "1851cdcb6dc756f0",
+    "src/entries/blog/speed-data-and-operational-efficiency-of-landing-craft.md": "1b591862d817fb51",
+    "src/entries/blog/the-evolution-of-civilian-landing-craft.md": "674f09af041f33ce",
+    "src/entries/blog/the-role-of-the-flybridge-on-landing-craft.md": "cffbc32ccb8e0328",
+    "src/entries/blog/types-of-commercial-landing-craft.md": "84eb50ef869baba1",
+    "src/entries/blog/why-aluminum-landing-craft-are-better-suited-for-commercial-use.md": "d584df10c9d977ca",
+    "src/entries/blog/why-landing-craft-are-made-of-aluminum.md": "7a60a8d21d6acd69",
+    "src/entries/product/10m-landing-craft.json": "6819d0cf91b5d1a4",
+    "src/entries/product/11m-landing-craft.json": "1263d8319c12ee71",
+    "src/entries/product/12m-landing-craft.json": "12f23477ae90b736",
+    "src/entries/product/14m-landing-craft.json": "e1e7c5eb2d92f5ba",
+    "src/entries/product/15m-landing-craft.json": "b6cef15c7aa1e460",
+    "src/entries/product/18m-landing-craft.json": "744a2a8d999383dd",
+    "src/entries/product/21m-cargo-landing-craft.json": "e788d75237d50309",
+    "src/entries/product/21m-passenger-landing-craft.json": "2571f6191e36725e",
+    "src/entries/product/7-9m-landing-craft.json": "26c2eadfd9fdc310",
+    "src/entries/product/9m-landing-craft.json": "65bab860f9d74fc9",
+    "src/entries/products/civilian-landing-craft.json": "fd02a0bd37ab4b83",
+    "src/entries/products/commercial-landing-craft.json": "7b2e9d01c3136d21",
+    "src/entries/products/landing-craft-work-boat.json": "511bb9bf2c1a487a",
+    "src/entries/products/small-landing-craft.json": "2299079ed0acb2ba",
     "src/layouts/Base.astro": "963f911c468e6b8d*67f256712d728dea",
     "src/layouts/NotFound.astro": "b5da293840b4c942",
-    "src/pages/[...blogEntry].astro": "a9986486aafc7c7f",
+    "src/pages/[...blogEntry].astro": "04e2b3b9bb61a1df",
     "src/pages/404.astro": "a3b938e4a1cecd0d*3b2a6bae230a6059",
-    "src/pages/about-us.astro": "f9c8420e6b1e6f94*3b102876fd5e8f7f",
-    "src/pages/application.astro": "1f8e28c5108b71f4",
-    "src/pages/application/[...applicationEntry].astro": "bcdee30884fd5c82",
-    "src/pages/blogs/index.astro": "0deec3766b419889",
-    "src/pages/contact-us.astro": "8ddd04a175d76304",
-    "src/pages/index.astro": "df56f05d6ce77458*9d84b07ab4dd9755",
-    "src/pages/privacy-policy.astro": "e45ff38207d5f2f5",
-    "src/pages/product/[...productEntry].astro": "c64f96ee519d86d4",
-    "src/pages/products/[...productsEntry].astro": "f3fbd33f3675c547",
-    "src/pages/products/index.astro": "d64801733ac8e484",
+    "src/pages/about-us.astro": "6d278fff7d309941*e4e2054414314d06",
+    "src/pages/application.astro": "9fdaf3e5cac6723b",
+    "src/pages/application/[...applicationEntry].astro": "7016902457e73bc6",
+    "src/pages/blogs/index.astro": "6b56ddf78d6e1be8",
+    "src/pages/contact-us.astro": "964496b5b2137c20",
+    "src/pages/index.astro": "e03f3a5e8cf2ad9c*0640aafdbd2a9713",
+    "src/pages/privacy-policy.astro": "3ab9f53bdc0dd461",
+    "src/pages/product/[...productEntry].astro": "e813c5f7e38f444e",
+    "src/pages/products/[...productsEntry].astro": "0fb5828b7853415b",
+    "src/pages/products/index.astro": "7e070c944c2e95c3",
     "src/pages/thank-you.astro": "d2dd33b99d508ec2*e3c92b1f095c1fe5",
     "src/snippets/inter-font.html": "8b4c71ec7edb6250",
-    "src/snippets/ldjson-application.html": "cc13942c77ccb8a1",
-    "src/snippets/ldjson-blogs-index.html": "c7d81d5666875976",
-    "src/snippets/ldjson-contact-us.html": "48182b4f4b025a16",
-    "src/snippets/ldjson-privacy-policy.html": "a2f0cc7e0dcc9571",
-    "src/snippets/ldjson-products-index.html": "88bdde4963fac26b",
     "src/styles/generated/framework.css": "33577c1e4a90819d",
     "src/styles/generated/global.css": "baa33cd6b4a5ec87",
     "src/styles/generated/reset.css": "0d701446b73740b0",

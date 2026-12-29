@@ -1,4 +1,8 @@
 # Cloudflare Pages redirects for the old WordPress archive URLs (removed in the new site)
+/wp-content/uploads/18m-landing-craft-beached-with-its-wide-bow-ramp-lowered-onto-the-sand-1024x768.webp /uploads/18m-landing-craft-beached-with-its-wide-bow-ramp-lowered-onto-the-sand-scaled.webp 301
+/wp-content/uploads/10m-black-aluminum-landing-craft-with-wheelhouse-beached-on-a-tropical-sandy-shore-1024x768.webp /uploads/10m-black-aluminum-landing-craft-with-wheelhouse-beached-on-a-tropical-sandy-shore.webp 301
+/wp-content/uploads/12m-white-aluminum-landing-craft-with-two-level-flybridge-wheelhouse-underway-1024x768.webp /uploads/12m-white-aluminum-landing-craft-with-two-level-flybridge-wheelhouse-underway.webp 301
+/wp-content/uploads/* /uploads/:splat 200
 /category/all-blogs/ /blogs/ 301
 /category/uncategorized/ /blogs/ 301
 /product-category/7-9m-26ft-9m-30ft-landing-craft/ /products/ 301

@@ -1,33 +1,34 @@
 {
- "id": "construction-and-work-support-landing-craft",
- "title": "Construction & Work Support Landing Craft | Poseidon Boat",
- "slug": "construction-and-work-support-landing-craft",
- "h1": "construction and work support landing craft",
- "image": "/uploads/Aluminum-landing-craft-with-two-deck-cabin-carrying-a-work-crew.webp",
- "descriptionTitle": "Landing Craft for Construction and Work Support",
- "description": "Built as a heavy-duty work platform for marine engineering, this landing craft combines construction and logistics support in one hull. Its reinforced deck takes heavy machinery such as hydraulic cranes, drilling equipment and excavators, and the 5083 marine-grade aluminum hull provides a stable, low-maintenance base for offshore maintenance and coastal construction projects in demanding conditions. Recommended models are 14 m to 21 m, carrying 5 to 20 tons, with crane-ready decks.",
- "features": [
-  {
-   "title": "Reinforced Deck",
-   "text": "A reinforced deck carries excavators and other heavy, concentrated equipment loads."
-  },
-  {
-   "title": "Crane Base",
-   "text": "A reinforced base for hydraulic cranes and marine winches lets the landing craft double as a construction utility platform."
-  },
-  {
-   "title": "Stable Work Platform",
-   "text": "A wide beam provides the stability needed for precise lifting and offshore construction work."
-  },
-  {
-   "title": "Remote Site Logistics",
-   "text": "As an on-site supply and support platform, the landing craft can be fitted with large fuel and water tanks to support long-term coastal engineering projects."
-  }
- ],
- "related": [
-  "21m-cargo-landing-craft",
-  "9m-landing-craft",
-  "14m-landing-craft",
-  "10m-landing-craft"
- ]
+  "id": "construction-and-work-support-landing-craft",
+  "title": "Construction & Work Support Landing Craft | Poseidon Boat",
+  "slug": "construction-and-work-support-landing-craft",
+  "h1": "construction and work support landing craft",
+  "image": "/uploads/Aluminum-landing-craft-with-two-deck-cabin-carrying-a-work-crew.webp",
+  "descriptiontitle": "Landing Craft for Construction and Work Support",
+  "description": "Built as a heavy-duty work platform for marine engineering, this landing craft combines construction and logistics support in one hull. Its reinforced deck takes heavy machinery such as hydraulic cranes, drilling equipment and excavators, and the 5083 marine-grade aluminum hull provides a stable, low-maintenance base for offshore maintenance and coastal construction projects in demanding conditions. Recommended models are 14 m to 21 m, carrying 5 to 20 tons, with crane-ready decks.",
+  "features": [
+    {
+      "title": "Reinforced Deck",
+      "text": "A reinforced deck carries excavators and other heavy, concentrated equipment loads."
+    },
+    {
+      "title": "Crane Base",
+      "text": "A reinforced base for hydraulic cranes and marine winches lets the landing craft double as a construction utility platform."
+    },
+    {
+      "title": "Stable Work Platform",
+      "text": "A wide beam provides the stability needed for precise lifting and offshore construction work."
+    },
+    {
+      "title": "Remote Site Logistics",
+      "text": "As an on-site supply and support platform, the landing craft can be fitted with large fuel and water tanks to support long-term coastal engineering projects."
+    }
+  ],
+  "related": [
+    "21m-cargo-landing-craft",
+    "9m-landing-craft",
+    "14m-landing-craft",
+    "10m-landing-craft"
+  ],
+  "order": 2000
 }

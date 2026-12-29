@@ -1,49 +1,50 @@
 {
- "id": "landing-craft-work-boat",
- "title": "14–15m (46–49ft) Landing Craft for Heavy Work | Poseidon Boat",
- "slug": "landing-craft-work-boat",
- "label": "14m/46ft – 15m/49ft landing craft",
- "h1": "Landing Craft Work Boat",
- "intro": [
-  {
-   "text": "Deck can be prepared for a crane and other work equipment."
-  },
-  {
-   "text": "Maneuverable hull with versatile deck layouts."
-  },
-  {
-   "text": "Payloads from 5 to 10 tons."
-  },
-  {
-   "text": "7 mm marine-grade aluminum bottom for heavy-duty work."
-  }
- ],
- "advantages": [
-  {
-   "title": "Crane and Ramp Combination",
-   "text": "A deck crane and a hydraulic bow ramp can be fitted on the same hull, so one landing craft can lift, load and land equipment on site.",
-   "image": "/uploads/Landing-craft-carrying-an-excavator-on-its-open-deck.webp"
-  },
-  {
-   "title": "Custom Engineering",
-   "text": "For industrial layouts, we add extra deck beams and reinforcement to suit the machinery you need to carry.",
-   "image": "/uploads/Landing-craft-carrying-an-excavator-on-its-open-deck.webp"
-  },
-  {
-   "title": "5–10-Ton Payload",
-   "text": "With 5 to 10 tons of payload, these workboats carry excavators, oversized cargo and bulk materials to sites without a dock.",
-   "image": "/uploads/Landing-craft-carrying-a-pickup-truck-and-crew-at-speed.webp"
-  },
-  {
-   "title": "7 mm Reinforced Bottom",
-   "text": "A 7 mm reinforced bottom and an all-welded 5083 aluminum hull give these landing craft the durability for repeated beaching and heavy-duty work.",
-   "image": "/uploads/Landing-craft-carrying-a-pickup-truck-and-crew-at-speed.webp"
-  }
- ],
- "related": [
-  "7-9m-landing-craft",
-  "21m-passenger-landing-craft",
-  "12m-landing-craft",
-  "14m-landing-craft"
- ]
+  "id": "landing-craft-work-boat",
+  "title": "14–15m (46–49ft) Landing Craft for Heavy Work | Poseidon Boat",
+  "slug": "landing-craft-work-boat",
+  "label": "14m/46ft – 15m/49ft landing craft",
+  "h1": "Landing Craft Work Boat",
+  "intro": [
+    {
+      "text": "Deck can be prepared for a crane and other work equipment."
+    },
+    {
+      "text": "Maneuverable hull with versatile deck layouts."
+    },
+    {
+      "text": "Payloads from 5 to 10 tons."
+    },
+    {
+      "text": "7 mm marine-grade aluminum bottom for heavy-duty work."
+    }
+  ],
+  "advantages": [
+    {
+      "title": "Crane and Ramp Combination",
+      "text": "A deck crane and a hydraulic bow ramp can be fitted on the same hull, so one landing craft can lift, load and land equipment on site.",
+      "image": "/uploads/Landing-craft-carrying-an-excavator-on-its-open-deck.webp"
+    },
+    {
+      "title": "Custom Engineering",
+      "text": "For industrial layouts, we add extra deck beams and reinforcement to suit the machinery you need to carry.",
+      "image": "/uploads/Aluminum-workboat-with-forward-cabin-and-outboard-engines-underway.webp"
+    },
+    {
+      "title": "5–10-Ton Payload",
+      "text": "With 5 to 10 tons of payload, these workboats carry excavators, oversized cargo and bulk materials to sites without a dock.",
+      "image": "/uploads/Landing-craft-carrying-a-pickup-truck-and-crew-at-speed.webp"
+    },
+    {
+      "title": "7 mm Reinforced Bottom",
+      "text": "A 7 mm reinforced bottom and an all-welded 5083 aluminum hull give these landing craft the durability for repeated beaching and heavy-duty work.",
+      "image": "/uploads/Unpainted-aluminum-landing-craft-with-bow-ramp-lowered-in-a-harbor.webp"
+    }
+  ],
+  "related": [
+    "7-9m-landing-craft",
+    "21m-passenger-landing-craft",
+    "12m-landing-craft",
+    "14m-landing-craft"
+  ],
+  "order": 3000
 }

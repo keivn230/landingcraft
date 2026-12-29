@@ -6,17 +6,15 @@ import '../../styles/generated/framework.css';
 import '../../styles/generated/global.css';
 import '../../styles/generated/templates/tpl-mxsecpq5-1.css';
 import InterFontSnippet from '../../components/snippets/InterFontSnippet.astro';
-import StructuredDataBlogsIndexSnippet from '../../components/snippets/StructuredDataBlogsIndexSnippet.astro';
 import { articles } from '../../data/content';
 const blogCards = articles.map((b) => ({ title: b.title, image: b.image, slug: b.slug }));
 ---
-<Base title="Landing Craft Guides & News | Poseidon Boat" description="Guides and news about aluminum landing craft: applications, sizing, materials and operations." siteName="Poseidon Boat" canonical="https://poseidonlandingcraft.com/blogs" lang="en-us">
+<Base title="Landing Craft Guides & News | Poseidon Boat" description="Practical guides to choosing, operating and buying aluminum landing craft, covering payload, draft, materials, maintenance and commercial uses." siteName="Poseidon Boat" canonical="https://poseidonlandingcraft.com/blogs" lang="en-us">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:locale" content="en_US" />
     <meta name="author" content="Poseidon Boat" />
     <InterFontSnippet />
-    <StructuredDataBlogsIndexSnippet />
   </Fragment>
   <section class="page-hero page-hero--crumb" builder-data-element="section">
     <div class="container page-hero__inner" builder-data-element="container">
