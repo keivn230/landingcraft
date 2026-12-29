@@ -30,7 +30,60 @@
         "css": "src/styles/starwind.css"
       }
     },
-    "url": "https://poseidonlandingcraft.com"
+    "url": "https://poseidonlandingcraft.com",
+    "headers": {
+      "enabled": true,
+      "rules": [
+        {
+          "id": "hdr-nosniff",
+          "path": "/*",
+          "name": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "id": "hdr-frame",
+          "path": "/*",
+          "name": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "id": "hdr-referrer",
+          "path": "/*",
+          "name": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "id": "hdr-permissions",
+          "path": "/*",
+          "name": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "id": "hdr-uploads-cache",
+          "path": "/uploads/*",
+          "name": "Cache-Control",
+          "value": "public, max-age=2592000"
+        },
+        {
+          "id": "hdr-fonts-cache",
+          "path": "/fonts/*",
+          "name": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        },
+        {
+          "id": "hdr-astro-cache",
+          "path": "/_astro/*",
+          "name": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        },
+        {
+          "id": "hdr-scripts-cache",
+          "path": "/scripts/*",
+          "name": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    }
   },
   "addons": {},
   "framework": {
@@ -866,34 +919,6 @@
           "css": "color: var(--link-color); text-decoration: underline;"
         },
         {
-          "selector": ".content-blocks",
-          "css": "max-inline-size: var(--content-width); margin-inline: auto;"
-        },
-        {
-          "selector": ".content-blocks h2",
-          "css": "margin-block: var(--space-xxl) 0;\ncolor: var(--heading-color);\nfont-size: var(--text-xl);\n\n\ntext-align: start;"
-        },
-        {
-          "selector": ".content-blocks h3",
-          "css": "margin-block: var(--space-xl) 0;\ncolor: var(--heading-color);\nfont-size: var(--text-xl);"
-        },
-        {
-          "selector": ".content-blocks h4",
-          "css": "margin-block: var(--space-l) 0;\ncolor: var(--heading-color);\nfont-size: var(--h6);"
-        },
-        {
-          "selector": ".content-blocks__item",
-          "css": "position: static;\npadding-inline-start: var(--space-m);\ncolor: var(--text-color);\nfont-size: var(--text-m);\n\n\n&::before { content: none; }"
-        },
-        {
-          "selector": ".content-blocks__figure",
-          "css": "margin: var(--space-m) 0;\noverflow: hidden;\nborder-radius: var(--radius-m);"
-        },
-        {
-          "selector": ".content-blocks__figure img",
-          "css": "display: block;\ninline-size: 100%;\nblock-size: auto;\nborder-radius: var(--radius-m);"
-        },
-        {
           "selector": ".faq",
           "css": "display: grid;\ngap: var(--space-l);\nmax-inline-size: var(--content-width);\nmargin-inline: auto;\nborder-block-start: 0;"
         },
@@ -1499,7 +1524,9 @@
                     "builder-data-element": "image",
                     "src": "{props.image}",
                     "alt": "{props.title}",
-                    "loading": "lazy"
+                    "loading": "lazy",
+                    "data-image-widths": "auto",
+                    "sizes": "(max-width: 767px) 100vw, (max-width: 1079px) 50vw, 25vw"
                   },
                   "id": "img-my1a0ocf-279"
                 }
@@ -1743,7 +1770,9 @@
                     "builder-data-element": "image",
                     "src": "{props.image}",
                     "alt": "{props.title}",
-                    "loading": "lazy"
+                    "loading": "lazy",
+                    "data-image-widths": "auto",
+                    "sizes": "(max-width: 767px) 100vw, (max-width: 1079px) 50vw, 25vw"
                   },
                   "id": "img-my1a6pi6-381"
                 }
@@ -1888,7 +1917,9 @@
                                 "builder-data-element": "image",
                                 "src": "{c.src}",
                                 "alt": "{c.alt}",
-                                "loading": "lazy"
+                                "loading": "lazy",
+                                "data-image-widths": "auto",
+                                "sizes": "(max-width: 767px) 50vw, 20vw"
                               },
                               "id": "img-my7z2wgj-134"
                             }
@@ -2191,7 +2222,9 @@
                                             "builder-data-element": "image",
                                             "src": "{img.src}",
                                             "alt": "{img.alt}",
-                                            "loading": "lazy"
+                                            "loading": "lazy",
+                                            "data-image-widths": "auto",
+                                            "sizes": "(max-width: 767px) 50vw, 33vw"
                                           },
                                           "id": "img-my7z2wo1-154"
                                         }
@@ -2417,7 +2450,9 @@
                                     "builder-data-element": "image",
                                     "src": "{m.image}",
                                     "alt": "{m.name}",
-                                    "loading": "lazy"
+                                    "loading": "lazy",
+                                    "data-image-widths": "auto",
+                                    "sizes": "(max-width: 767px) 100vw, (max-width: 1079px) 50vw, 25vw"
                                   },
                                   "id": "img-my7z2ww2-167"
                                 }
@@ -2540,9 +2575,8 @@
                       "attrs": {
                         "builder-data-element": "icon",
                         "viewBox": "0 0 68 48",
-                        "width": "68",
-                        "height": "48",
-                        "focusable": "false"
+                        "focusable": "false",
+                        "aria-hidden": "true"
                       },
                       "html": "<path d=\"M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z\" fill=\"#f00\"/><path d=\"M45 24 27 14v20\" fill=\"#fff\"/>",
                       "id": "svg-my7z2x00-173"
@@ -2770,7 +2804,9 @@
                                     "builder-data-element": "image",
                                     "src": "{a.image}",
                                     "alt": "{a.alt}",
-                                    "loading": "lazy"
+                                    "loading": "lazy",
+                                    "data-image-widths": "auto",
+                                    "sizes": "(max-width: 1079px) 100vw, 50vw"
                                   },
                                   "id": "img-my7z2x9p-185"
                                 }
@@ -2871,7 +2907,9 @@
                                     "builder-data-element": "image",
                                     "src": "{a.image}",
                                     "alt": "{a.alt}",
-                                    "loading": "lazy"
+                                    "loading": "lazy",
+                                    "data-image-widths": "auto",
+                                    "sizes": "(max-width: 767px) 50vw, 25vw"
                                   },
                                   "id": "img-my7z2x9p-193"
                                 }
@@ -3032,7 +3070,9 @@
                                     "builder-data-element": "image",
                                     "src": "{a.image}",
                                     "alt": "{a.alt}",
-                                    "loading": "lazy"
+                                    "loading": "lazy",
+                                    "data-image-widths": "auto",
+                                    "sizes": "(max-width: 767px) 50vw, 25vw"
                                   },
                                   "id": "img-my7z2xeq-203"
                                 }
@@ -3542,7 +3582,8 @@
                                         "site-header__caret"
                                       ],
                                       "attrs": {
-                                        "aria-hidden": "true"
+                                        "aria-hidden": "true",
+                                        "builder-data-element": "icon"
                                       }
                                     }
                                   ]
@@ -3554,7 +3595,8 @@
                                     "site-header__submenu"
                                   ],
                                   "attrs": {
-                                    "role": "list"
+                                    "role": "list",
+                                    "builder-data-element": "nav-list"
                                   },
                                   "children": [
                                     {
@@ -3601,7 +3643,8 @@
                                         "site-header__caret"
                                       ],
                                       "attrs": {
-                                        "aria-hidden": "true"
+                                        "aria-hidden": "true",
+                                        "builder-data-element": "icon"
                                       }
                                     }
                                   ]
@@ -3613,7 +3656,8 @@
                                     "site-header__submenu"
                                   ],
                                   "attrs": {
-                                    "role": "list"
+                                    "role": "list",
+                                    "builder-data-element": "nav-list"
                                   },
                                   "children": [
                                     {
@@ -3724,7 +3768,7 @@
                   "id": "nav-mxzorv9m-3652"
                 },
                 {
-                  "tag": "a",
+                  "tag": "button",
                   "classes": [
                     "site-header__button",
                     "btn",
@@ -3732,7 +3776,10 @@
                   ],
                   "attrs": {
                     "builder-data-element": "button",
-                    "href": "/contact-us/"
+                    "type": "button",
+                    "popovertarget": "inquiry-modal",
+                    "aria-haspopup": "dialog",
+                    "aria-expanded": "false"
                   },
                   "text": "Inquiry",
                   "name": "button",
@@ -4248,323 +4295,6 @@
                   "id": "div-mxzorv9m-3705"
                 },
                 {
-                  "id": "form-mxzowpmx-3754",
-                  "tag": "form",
-                  "attrs": {
-                    "builder-data-element": "form",
-                    "method": "post",
-                    "data-form": "form-g7x8u5",
-                    "id": "inquiry"
-                  },
-                  "children": [
-                    {
-                      "tag": "h3",
-                      "classes": [
-                        "site-footer__inquiry-title"
-                      ],
-                      "attrs": {
-                        "builder-data-element": "heading"
-                      },
-                      "text": "Leave a Message",
-                      "name": "inquiry title",
-                      "id": "h3-mxzox08i-3781"
-                    },
-                    {
-                      "tag": "p",
-                      "classes": [
-                        "site-footer__inquiry-lead"
-                      ],
-                      "attrs": {
-                        "builder-data-element": "text"
-                      },
-                      "text": "Tell us how you will use the landing craft, the size or payload you need, and we will prepare a quote for you.",
-                      "name": "inquiry lead",
-                      "id": "p-mxzox08i-3782"
-                    },
-                    {
-                      "id": "div-mxzowpmx-3755",
-                      "tag": "div",
-                      "attrs": {
-                        "builder-data-element": "form-field",
-                        "data-form-part": "field"
-                      },
-                      "children": [
-                        {
-                          "id": "label-mxzowpmx-3759",
-                          "tag": "label",
-                          "attrs": {
-                            "builder-data-element": "form-label",
-                            "for": "f-name-mxzowpmxr"
-                          },
-                          "text": "Name",
-                          "classes": [
-                            "site-footer__field-label"
-                          ]
-                        },
-                        {
-                          "id": "input-mxzowpmx-3760",
-                          "tag": "input",
-                          "attrs": {
-                            "builder-data-element": "form-input",
-                            "type": "text",
-                            "name": "name",
-                            "required": "",
-                            "id": "f-name-mxzowpmxr",
-                            "aria-describedby": "f-name-mxzowpmxr-error"
-                          },
-                          "classes": [
-                            "site-footer__field-input"
-                          ]
-                        },
-                        {
-                          "id": "span-mxzowpmx-3761",
-                          "tag": "span",
-                          "attrs": {
-                            "builder-data-element": "form-error",
-                            "data-form-part": "error",
-                            "id": "f-name-mxzowpmxr-error"
-                          },
-                          "classes": [
-                            "site-footer__error"
-                          ]
-                        }
-                      ],
-                      "classes": [
-                        "site-footer__field"
-                      ]
-                    },
-                    {
-                      "id": "div-mxzowpmx-3762",
-                      "tag": "div",
-                      "attrs": {
-                        "builder-data-element": "form-field",
-                        "data-form-part": "field"
-                      },
-                      "children": [
-                        {
-                          "id": "label-mxzowpmx-3766",
-                          "tag": "label",
-                          "attrs": {
-                            "builder-data-element": "form-label",
-                            "for": "f-email-mxzowpmxs"
-                          },
-                          "text": "Email",
-                          "classes": [
-                            "site-footer__field-label"
-                          ]
-                        },
-                        {
-                          "id": "input-mxzowpmx-3767",
-                          "tag": "input",
-                          "attrs": {
-                            "builder-data-element": "form-input",
-                            "type": "email",
-                            "name": "email",
-                            "autocomplete": "email",
-                            "required": "",
-                            "id": "f-email-mxzowpmxs",
-                            "aria-describedby": "f-email-mxzowpmxs-error"
-                          },
-                          "classes": [
-                            "site-footer__field-input"
-                          ]
-                        },
-                        {
-                          "id": "span-mxzowpmx-3768",
-                          "tag": "span",
-                          "attrs": {
-                            "builder-data-element": "form-error",
-                            "data-form-part": "error",
-                            "id": "f-email-mxzowpmxs-error"
-                          },
-                          "classes": [
-                            "site-footer__error"
-                          ]
-                        }
-                      ],
-                      "classes": [
-                        "site-footer__field"
-                      ]
-                    },
-                    {
-                      "tag": "div",
-                      "classes": [
-                        "site-footer__field"
-                      ],
-                      "attrs": {
-                        "builder-data-element": "form-field",
-                        "data-form-part": "field"
-                      },
-                      "children": [
-                        {
-                          "tag": "label",
-                          "classes": [
-                            "site-footer__field-label"
-                          ],
-                          "attrs": {
-                            "builder-data-element": "form-label",
-                            "for": "f-phone-inquiry"
-                          },
-                          "text": "Phone",
-                          "name": "field label",
-                          "id": "label-mxzox08i-3784"
-                        },
-                        {
-                          "tag": "input",
-                          "classes": [
-                            "site-footer__field-input"
-                          ],
-                          "attrs": {
-                            "builder-data-element": "form-tel",
-                            "id": "f-phone-inquiry",
-                            "type": "tel",
-                            "name": "phone",
-                            "autocomplete": "tel",
-                            "aria-describedby": "f-phone-inquiry-error"
-                          },
-                          "name": "field input",
-                          "id": "input-mxzox08i-3785"
-                        },
-                        {
-                          "tag": "span",
-                          "classes": [
-                            "site-footer__error"
-                          ],
-                          "attrs": {
-                            "builder-data-element": "form-error",
-                            "id": "f-phone-inquiry-error",
-                            "data-form-part": "error"
-                          },
-                          "name": "error",
-                          "id": "span-mxzox08i-3786"
-                        }
-                      ],
-                      "name": "field",
-                      "id": "div-mxzox08i-3783"
-                    },
-                    {
-                      "id": "div-mxzowpmx-3769",
-                      "tag": "div",
-                      "attrs": {
-                        "builder-data-element": "form-field",
-                        "data-form-part": "field"
-                      },
-                      "children": [
-                        {
-                          "id": "label-mxzowpmx-3773",
-                          "tag": "label",
-                          "attrs": {
-                            "builder-data-element": "form-label",
-                            "for": "f-message-mxzowpmxt"
-                          },
-                          "text": "Message",
-                          "classes": [
-                            "site-footer__field-label"
-                          ]
-                        },
-                        {
-                          "id": "textarea-mxzowpmx-3774",
-                          "tag": "textarea",
-                          "attrs": {
-                            "builder-data-element": "form-textarea",
-                            "name": "message",
-                            "rows": "5",
-                            "required": "",
-                            "id": "f-message-mxzowpmxt",
-                            "aria-describedby": "f-message-mxzowpmxt-error"
-                          },
-                          "classes": [
-                            "site-footer__textarea"
-                          ]
-                        },
-                        {
-                          "id": "span-mxzowpmx-3775",
-                          "tag": "span",
-                          "attrs": {
-                            "builder-data-element": "form-error",
-                            "data-form-part": "error",
-                            "id": "f-message-mxzowpmxt-error"
-                          },
-                          "classes": [
-                            "site-footer__error"
-                          ]
-                        }
-                      ],
-                      "classes": [
-                        "site-footer__field"
-                      ]
-                    },
-                    {
-                      "id": "div-mxzowpmx-3776",
-                      "tag": "div",
-                      "attrs": {
-                        "builder-data-element": "form-trap",
-                        "data-form-part": "trap",
-                        "aria-hidden": "true"
-                      },
-                      "children": [
-                        {
-                          "id": "label-mxzowpmx-3777",
-                          "tag": "label",
-                          "attrs": {
-                            "builder-data-element": "form-label"
-                          },
-                          "text": "Company",
-                          "classes": [
-                            "site-footer__trap-label"
-                          ]
-                        },
-                        {
-                          "id": "input-mxzowpmx-3778",
-                          "tag": "input",
-                          "attrs": {
-                            "builder-data-element": "form-input",
-                            "type": "text",
-                            "name": "company",
-                            "tabindex": "-1",
-                            "autocomplete": "off"
-                          },
-                          "classes": [
-                            "site-footer__trap-input"
-                          ]
-                        }
-                      ],
-                      "classes": [
-                        "site-footer__trap"
-                      ]
-                    },
-                    {
-                      "id": "div-mxzowpmx-3779",
-                      "tag": "div",
-                      "attrs": {
-                        "builder-data-element": "form-note",
-                        "data-form-part": "note",
-                        "role": "status",
-                        "aria-live": "polite"
-                      },
-                      "classes": [
-                        "site-footer__note"
-                      ]
-                    },
-                    {
-                      "id": "button-mxzowpmx-3780",
-                      "tag": "button",
-                      "classes": [
-                        "site-footer__submit",
-                        "btn--primary"
-                      ],
-                      "attrs": {
-                        "builder-data-element": "button",
-                        "type": "submit"
-                      },
-                      "text": "Send Inquiry"
-                    }
-                  ],
-                  "classes": [
-                    "site-footer__form"
-                  ]
-                },
-                {
                   "tag": "div",
                   "classes": [
                     "site-footer__bottom"
@@ -4596,6 +4326,15 @@
           ],
           "name": "site footer",
           "id": "footer-mxzorv9m-3703"
+        },
+        {
+          "id": "r-code-454",
+          "tag": "astro-code",
+          "attrs": {
+            "builder-data-element": "code"
+          },
+          "children": [],
+          "html": "<InquiryFormPopup />"
         }
       ],
       "stylesheets": [
@@ -4760,50 +4499,6 @@
               "css": "color: var(--white);\nfont-size: var(--text-m);\ntext-align: center;"
             },
             {
-              "selector": ".site-footer__form",
-              "css": "display: grid;\ngap: var(--space-m);\npadding: var(--space-xl);\nbackground: color-mix(in oklab, var(--white) 6%, var(--black));\nborder-radius: var(--radius-s);"
-            },
-            {
-              "selector": ".site-footer__inquiry-title",
-              "css": "color: var(--white);"
-            },
-            {
-              "selector": ".site-footer__inquiry-lead",
-              "css": "color: var(--white);\nfont-size: var(--text-s);"
-            },
-            {
-              "selector": ".site-footer__field",
-              "css": "display: grid;\ngap: var(--space-xxs);"
-            },
-            {
-              "selector": ".site-footer__field-label",
-              "css": "color: var(--white);\nfont-size: var(--text-s);"
-            },
-            {
-              "selector": ".site-footer__field-input",
-              "css": "inline-size: 100%;\npadding-block: var(--space-xs);\npadding-inline: var(--space-s);\nbackground: color-mix(in oklab, var(--white) 10%, var(--black));\ncolor: var(--white);\nborder: var(--border);\nborder-radius: var(--radius-s);\nfont-size: var(--text-s);"
-            },
-            {
-              "selector": ".site-footer__textarea",
-              "css": "inline-size: 100%;\npadding-block: var(--space-xs);\npadding-inline: var(--space-s);\nbackground: color-mix(in oklab, var(--white) 10%, var(--black));\ncolor: var(--white);\nborder: var(--border);\nborder-radius: var(--radius-s);\nfont-size: var(--text-s);"
-            },
-            {
-              "selector": ".site-footer__error",
-              "css": "color: var(--white);\nfont-size: var(--text-s);"
-            },
-            {
-              "selector": ".site-footer__note",
-              "css": "color: var(--white);\nfont-size: var(--text-s);"
-            },
-            {
-              "selector": ".site-footer__submit",
-              "css": "justify-self: start;"
-            },
-            {
-              "selector": ".site-footer__trap",
-              "css": "position: absolute;\ninset-inline-start: -9999px;\nopacity: 0;"
-            },
-            {
               "selector": ".site-header__item--has-sub > .site-header__submenu",
               "css": "@media (max-width: 1079px) {\ndisplay: none;\n}"
             },
@@ -4848,7 +4543,429 @@
       }
     }
   ],
-  "popups": [],
+  "popups": [
+    {
+      "id": "inquiry-modal",
+      "name": "Inquiry form",
+      "placement": "center",
+      "blocks": true,
+      "open": "click",
+      "showOn": {
+        "all": true
+      },
+      "root": [
+        {
+          "id": "im-panel",
+          "tag": "div",
+          "classes": [
+            "inquiry-modal"
+          ],
+          "attrs": {
+            "builder-data-element": "popup-panel",
+            "aria-labelledby": "inquiry-modal-title"
+          },
+          "children": [
+            {
+              "id": "im-close",
+              "tag": "button",
+              "classes": [
+                "inquiry-modal__close"
+              ],
+              "attrs": {
+                "builder-data-element": "popup-close",
+                "type": "button",
+                "aria-label": "Close",
+                "popovertarget": "inquiry-modal",
+                "popovertargetaction": "hide"
+              },
+              "text": "×"
+            },
+            {
+              "id": "im-title",
+              "tag": "h2",
+              "classes": [
+                "inquiry-modal__title"
+              ],
+              "attrs": {
+                "builder-data-element": "heading",
+                "id": "inquiry-modal-title"
+              },
+              "text": "Leave a Message"
+            },
+            {
+              "id": "im-lead",
+              "tag": "p",
+              "classes": [
+                "inquiry-modal__lead"
+              ],
+              "attrs": {
+                "builder-data-element": "text"
+              },
+              "text": "Tell us how you will use the landing craft, the size or payload you need, and we will prepare a quote for you."
+            },
+            {
+              "id": "im-form",
+              "tag": "form",
+              "classes": [
+                "inquiry-modal__form"
+              ],
+              "attrs": {
+                "builder-data-element": "form",
+                "method": "post",
+                "data-form": "form-g7x8u5",
+                "data-form-sent": "Thank you - your message is on its way.",
+                "data-form-failed": "That did not go through. Please try again."
+              },
+              "children": [
+                {
+                  "id": "im-field-name",
+                  "tag": "div",
+                  "classes": [
+                    "inquiry-modal__field"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "form-field",
+                    "data-form-part": "field"
+                  },
+                  "children": [
+                    {
+                      "id": "im-label-name",
+                      "tag": "label",
+                      "classes": [
+                        "inquiry-modal__field-label"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "form-label",
+                        "for": "im-name"
+                      },
+                      "text": "Name"
+                    },
+                    {
+                      "id": "im-input-name",
+                      "tag": "input",
+                      "classes": [
+                        "inquiry-modal__field-input"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "form-input",
+                        "type": "text",
+                        "name": "name",
+                        "id": "im-name",
+                        "required": "",
+                        "autocomplete": "name",
+                        "placeholder": "Your Name",
+                        "aria-describedby": "im-name-error"
+                      }
+                    },
+                    {
+                      "id": "im-error-name",
+                      "tag": "span",
+                      "classes": [
+                        "inquiry-modal__error"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "form-error",
+                        "data-form-part": "error",
+                        "id": "im-name-error"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "im-field-email",
+                  "tag": "div",
+                  "classes": [
+                    "inquiry-modal__field"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "form-field",
+                    "data-form-part": "field"
+                  },
+                  "children": [
+                    {
+                      "id": "im-label-email",
+                      "tag": "label",
+                      "classes": [
+                        "inquiry-modal__field-label"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "form-label",
+                        "for": "im-email"
+                      },
+                      "text": "Email"
+                    },
+                    {
+                      "id": "im-input-email",
+                      "tag": "input",
+                      "classes": [
+                        "inquiry-modal__field-input"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "form-input",
+                        "type": "email",
+                        "name": "email",
+                        "id": "im-email",
+                        "required": "",
+                        "autocomplete": "email",
+                        "placeholder": "Your Email",
+                        "aria-describedby": "im-email-error"
+                      }
+                    },
+                    {
+                      "id": "im-error-email",
+                      "tag": "span",
+                      "classes": [
+                        "inquiry-modal__error"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "form-error",
+                        "data-form-part": "error",
+                        "id": "im-email-error"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "im-field-phone",
+                  "tag": "div",
+                  "classes": [
+                    "inquiry-modal__field"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "form-field",
+                    "data-form-part": "field"
+                  },
+                  "children": [
+                    {
+                      "id": "im-label-phone",
+                      "tag": "label",
+                      "classes": [
+                        "inquiry-modal__field-label"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "form-label",
+                        "for": "im-phone"
+                      },
+                      "text": "Phone"
+                    },
+                    {
+                      "id": "im-input-phone",
+                      "tag": "input",
+                      "classes": [
+                        "inquiry-modal__field-input"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "form-tel",
+                        "type": "tel",
+                        "name": "phone",
+                        "id": "im-phone",
+                        "required": "",
+                        "autocomplete": "tel",
+                        "inputmode": "tel",
+                        "placeholder": "Phone/WhatsApp",
+                        "aria-describedby": "im-phone-error"
+                      }
+                    },
+                    {
+                      "id": "im-error-phone",
+                      "tag": "span",
+                      "classes": [
+                        "inquiry-modal__error"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "form-error",
+                        "data-form-part": "error",
+                        "id": "im-phone-error"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "im-field-message",
+                  "tag": "div",
+                  "classes": [
+                    "inquiry-modal__field"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "form-field",
+                    "data-form-part": "field"
+                  },
+                  "children": [
+                    {
+                      "id": "im-label-message",
+                      "tag": "label",
+                      "classes": [
+                        "inquiry-modal__field-label"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "form-label",
+                        "for": "im-message"
+                      },
+                      "text": "Message"
+                    },
+                    {
+                      "id": "im-input-message",
+                      "tag": "textarea",
+                      "classes": [
+                        "inquiry-modal__textarea"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "form-textarea",
+                        "name": "message",
+                        "rows": "5",
+                        "id": "im-message",
+                        "required": "",
+                        "placeholder": "How will you use the landing craft? Size or Payload",
+                        "aria-describedby": "im-message-error"
+                      }
+                    },
+                    {
+                      "id": "im-error-message",
+                      "tag": "span",
+                      "classes": [
+                        "inquiry-modal__error"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "form-error",
+                        "data-form-part": "error",
+                        "id": "im-message-error"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "im-trap",
+                  "tag": "div",
+                  "classes": [
+                    "inquiry-modal__trap"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "form-trap",
+                    "data-form-part": "trap",
+                    "aria-hidden": "true"
+                  },
+                  "children": [
+                    {
+                      "id": "im-trap-label",
+                      "tag": "label",
+                      "classes": [
+                        "inquiry-modal__field-label"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "form-label"
+                      },
+                      "text": "Company"
+                    },
+                    {
+                      "id": "im-trap-input",
+                      "tag": "input",
+                      "classes": [
+                        "inquiry-modal__field-input"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "form-input",
+                        "type": "text",
+                        "name": "company",
+                        "tabindex": "-1",
+                        "autocomplete": "off"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "im-note",
+                  "tag": "div",
+                  "classes": [
+                    "inquiry-modal__note"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "form-note",
+                    "data-form-part": "note",
+                    "role": "status",
+                    "aria-live": "polite"
+                  }
+                },
+                {
+                  "id": "im-submit",
+                  "tag": "button",
+                  "classes": [
+                    "inquiry-modal__submit",
+                    "btn",
+                    "btn--primary"
+                  ],
+                  "attrs": {
+                    "builder-data-element": "button",
+                    "type": "submit"
+                  },
+                  "text": "Send Inquiry"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "pop-inquiry-modal-sheet",
+          "name": "Inquiry modal",
+          "rules": [
+            {
+              "selector": ".inquiry-modal",
+              "css": "display: grid;\ngap: var(--space-s);\ninline-size: min(100%, 37rem);\nmax-block-size: calc(100vh - var(--space-xxl));\noverflow: auto;\npadding: var(--space-xl);\nbackground: var(--surface);\ncolor: var(--text-color);\nborder-radius: var(--radius-m);"
+            },
+            {
+              "selector": ".inquiry-modal__close",
+              "css": "justify-self: end;\npadding: var(--space-xxs) var(--space-xs);\nbackground: transparent;\ncolor: var(--text-color);\nborder: var(--border);\nborder-radius: var(--radius-s);\ncursor: pointer;"
+            },
+            {
+              "selector": ".inquiry-modal__title",
+              "css": "color: var(--heading-color);"
+            },
+            {
+              "selector": ".inquiry-modal__lead",
+              "css": "margin: 0;\ncolor: var(--text-color);\nfont-size: var(--text-s);"
+            },
+            {
+              "selector": ".inquiry-modal__form",
+              "css": "display: grid;\ngap: var(--space-s);"
+            },
+            {
+              "selector": ".inquiry-modal__field",
+              "css": "display: grid;\ngap: var(--space-xxs);"
+            },
+            {
+              "selector": ".inquiry-modal__field-label",
+              "css": "color: var(--heading-color);\nfont-size: var(--text-s);"
+            },
+            {
+              "selector": ".inquiry-modal__field-input",
+              "css": "inline-size: 100%;\npadding: var(--space-xs) var(--space-s);\nbackground: var(--white);\ncolor: var(--text-color);\nborder: var(--border);\nborder-radius: var(--radius-s);\nfont-size: var(--text-m);"
+            },
+            {
+              "selector": ".inquiry-modal__textarea",
+              "css": "inline-size: 100%;\npadding: var(--space-xs) var(--space-s);\nbackground: var(--white);\ncolor: var(--text-color);\nborder: var(--border);\nborder-radius: var(--radius-s);\nfont-size: var(--text-m);"
+            },
+            {
+              "selector": ".inquiry-modal__error",
+              "css": "color: var(--text-color);\nfont-size: var(--text-s);"
+            },
+            {
+              "selector": ".inquiry-modal__note",
+              "css": "color: var(--text-color);\nfont-size: var(--text-s);"
+            },
+            {
+              "selector": ".inquiry-modal__trap",
+              "css": "position: absolute;\ninset-inline-start: -9999px;\nopacity: 0;"
+            },
+            {
+              "selector": ".inquiry-modal__submit",
+              "css": "justify-self: start;"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "forms": {
     "enabled": true,
     "forms": [
@@ -4857,12 +4974,44 @@
         "name": "site footer form",
         "on": true,
         "post": "external",
-        "actions": [],
+        "actions": [
+          {
+            "id": "inquiry-endpoint",
+            "kind": "webhook",
+            "url": "/api/inquiry"
+          }
+        ],
         "spam": {
           "trap": "company",
           "minSeconds": 2
         },
-        "after": "clear"
+        "after": "clear",
+        "messages": {
+          "sent": "Thank you - your message is on its way.",
+          "failed": "That did not go through. Please try again."
+        }
+      },
+      {
+        "id": "contact-page-form",
+        "name": "contact page form",
+        "on": true,
+        "post": "external",
+        "actions": [
+          {
+            "id": "inquiry-endpoint-contact",
+            "kind": "webhook",
+            "url": "/api/inquiry"
+          }
+        ],
+        "spam": {
+          "trap": "company",
+          "minSeconds": 2
+        },
+        "after": "clear",
+        "messages": {
+          "sent": "Thank you! Thank you for contacting us. We will reply within 12 hours.",
+          "failed": "That did not go through. Please try again."
+        }
       }
     ],
     "host": "static"
@@ -6214,7 +6363,9 @@
                         "builder-data-element": "image",
                         "src": "{entry.image}",
                         "alt": "{entry.image_alt}",
-                        "loading": "eager"
+                        "loading": "eager",
+                        "data-image-widths": "auto",
+                        "sizes": "(max-width: 1079px) 100vw, 50vw"
                       },
                       "id": "img-my82p6lc-1168"
                     }
@@ -6734,7 +6885,9 @@
                                     "builder-data-element": "image",
                                     "src": "{r.image}",
                                     "alt": "{r.h1}",
-                                    "loading": "lazy"
+                                    "loading": "lazy",
+                                    "data-image-widths": "auto",
+                                    "sizes": "(max-width: 767px) 100vw, (max-width: 1079px) 50vw, 25vw"
                                   },
                                   "id": "img-my80yc21-924"
                                 }
@@ -6926,7 +7079,9 @@
                         "builder-data-element": "image",
                         "src": "{entry.image}",
                         "alt": "{entry.image_alt}",
-                        "loading": "eager"
+                        "loading": "eager",
+                        "data-image-widths": "auto",
+                        "sizes": "(max-width: 1079px) 100vw, 50vw"
                       },
                       "id": "img-my82sncf-1319"
                     }
@@ -7171,7 +7326,9 @@
                                 "builder-data-element": "image",
                                 "src": "{g.src}",
                                 "alt": "{g.alt}",
-                                "loading": "lazy"
+                                "loading": "lazy",
+                                "data-image-widths": "auto",
+                                "sizes": "(max-width: 767px) 50vw, 33vw"
                               },
                               "id": "img-my82sncf-1340"
                             }
@@ -7266,7 +7423,9 @@
                                     "builder-data-element": "image",
                                     "src": "{f.image}",
                                     "alt": "{f.title}",
-                                    "loading": "lazy"
+                                    "loading": "lazy",
+                                    "data-image-widths": "auto",
+                                    "sizes": "(max-width: 1079px) 100vw, 50vw"
                                   },
                                   "id": "img-my82sncf-1348"
                                 }
@@ -7386,7 +7545,9 @@
                         "builder-data-element": "image",
                         "src": "/uploads/Aerial-view-of-the-Poseidon-Landing-Craft-factory-in-Qingdao-China.webp",
                         "alt": "Aerial view of the Poseidon Landing Craft factory in Qingdao, China",
-                        "loading": "lazy"
+                        "loading": "lazy",
+                        "data-image-widths": "auto",
+                        "sizes": "(max-width: 1079px) 100vw, 50vw"
                       },
                       "id": "img-my82sncf-1358"
                     }
@@ -7854,7 +8015,9 @@
                         "builder-data-element": "image",
                         "src": "/uploads/Landing-Craft-Production-Configuration-Diagram.webp",
                         "alt": "Landing Craft Production Configuration Diagram",
-                        "loading": "lazy"
+                        "loading": "lazy",
+                        "data-image-widths": "auto",
+                        "sizes": "(max-width: 767px) 100vw, 50vw"
                       },
                       "id": "img-my82q9gp-1272"
                     }
@@ -8083,7 +8246,9 @@
                             "loading": "eager",
                             "width": "1600",
                             "height": "1200",
-                            "builder-data-element": "image"
+                            "builder-data-element": "image",
+                            "data-image-widths": "auto",
+                            "sizes": "(max-width: 1079px) 100vw, 50vw"
                           }
                         }
                       ],
@@ -8145,7 +8310,9 @@
                             "loading": "lazy",
                             "width": "1917",
                             "height": "2560",
-                            "builder-data-element": "image"
+                            "builder-data-element": "image",
+                            "data-image-widths": "auto",
+                            "sizes": "(max-width: 1079px) 100vw, 50vw"
                           },
                           "classes": [
                             "about__image"
@@ -8256,7 +8423,9 @@
                             "loading": "lazy",
                             "width": "1600",
                             "height": "1600",
-                            "builder-data-element": "image"
+                            "builder-data-element": "image",
+                            "data-image-widths": "auto",
+                            "sizes": "(max-width: 1079px) 100vw, 50vw"
                           }
                         }
                       ],
@@ -8372,7 +8541,9 @@
                             "loading": "lazy",
                             "width": "1600",
                             "height": "933",
-                            "builder-data-element": "image"
+                            "builder-data-element": "image",
+                            "data-image-widths": "auto",
+                            "sizes": "(max-width: 767px) 100vw, 50vw"
                           },
                           "classes": [
                             "certificates__image"
@@ -8577,16 +8748,18 @@
           "rules": []
         }
       ],
-      "frontmatter": "import { aboutAdvantages, aboutReviews, faqs } from '../data/company';\nimport { breadcrumbSchema, faqSchema } from '../data/seo';\n\n\n\n\nconst schema = [\n  breadcrumbSchema([\n    { name: 'Home', path: '/' },\n    { name: 'About Us', path: '/about-us/' },\n  ]),\n  faqSchema(faqs),\n];\nconst aboutAdvantageCards = aboutAdvantages.map((a) => ({ ...a, image: '/uploads/' + a.image }));",
+      "frontmatter": "import { aboutAdvantages, aboutReviews, faqs } from '../data/company';\n\n\n\n\n\n\n\n\nconst aboutAdvantageCards = aboutAdvantages.map((a) => ({ ...a, image: '/uploads/' + a.image }));",
       "seo": {
-        "description": "Poseidon Landing Craft builds 7.9–21 m aluminum landing craft in Qingdao, China. 14 years’ experience, 100+ certified welders, 200+ delivered to 30+ countries."
+        "description": "Poseidon Landing Craft builds 7.9–21 m aluminum landing craft in Qingdao, China. 14 years’ experience, 100+ certified welders, 200+ delivered to 30+ countries.",
+        "ogImage": "/uploads/poseidon-aluminum-landing-craft.webp"
       }
     },
     "application": {
       "route": "application",
       "title": "Commercial Landing Craft Applications | Poseidon Boat",
       "seo": {
-        "description": "Commercial aluminum landing craft for aquaculture, cargo, construction, passenger and rescue work, with 5083 alloy hulls and modular decks built to order."
+        "description": "Commercial aluminum landing craft for aquaculture, cargo, construction, passenger and rescue work, with 5083 alloy hulls and modular decks built to order.",
+        "ogImage": "/uploads/poseidon-aluminum-landing-craft.webp"
       },
       "root": [
         {
@@ -8724,7 +8897,9 @@
                             "loading": "eager",
                             "builder-data-element": "image",
                             "width": "900",
-                            "height": "600"
+                            "height": "600",
+                            "data-image-widths": "auto",
+                            "sizes": "(max-width: 1079px) 100vw, 50vw"
                           },
                           "classes": [
                             "application__image"
@@ -9008,7 +9183,8 @@
       "route": "blogs/index",
       "title": "Landing Craft Guides & News | Poseidon Boat",
       "seo": {
-        "description": "Practical guides to choosing, operating and buying aluminum landing craft, covering payload, draft, materials, maintenance and commercial uses."
+        "description": "Practical guides to choosing, operating and buying aluminum landing craft, covering payload, draft, materials, maintenance and commercial uses.",
+        "ogImage": "/uploads/poseidon-aluminum-landing-craft.webp"
       },
       "root": [
         {
@@ -9212,8 +9388,6 @@
                           "tag": "svg",
                           "attrs": {
                             "xmlns": "http://www.w3.org/2000/svg",
-                            "width": "24",
-                            "height": "24",
                             "fill": "none",
                             "viewBox": "0 0 24 24",
                             "aria-hidden": "true",
@@ -9817,7 +9991,8 @@
       ],
       "frontmatter": "const mapSrc = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d414014.4078001165!2d119.66432433029911!3d35.83704654815517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x359600b46badcb95%3A0x58c157eb963709e4!2z5Lit5Zu95bGx5Lic55yB6Z2S5bKb5biC6buE5bKb5Yy6!5e0!3m2!1szh-CN!2s!4v1795353292183!5m2!1szh-CN!2s';",
       "seo": {
-        "description": "Contact Poseidon Landing Craft in Qingdao, China for a quote on aluminum landing craft from 7.9 to 21 m. Call, email or send us your requirements."
+        "description": "Contact Poseidon Landing Craft in Qingdao, China for a quote on aluminum landing craft from 7.9 to 21 m. Call, email or send us your requirements.",
+        "ogImage": "/uploads/poseidon-aluminum-landing-craft.webp"
       }
     },
     "index": {
@@ -9851,7 +10026,10 @@
                     "alt": "Poseidon aluminum landing craft",
                     "width": "1920",
                     "height": "920",
-                    "loading": "eager"
+                    "loading": "eager",
+                    "data-image-widths": "auto",
+                    "sizes": "100vw",
+                    "fetchpriority": "high"
                   }
                 },
                 {
@@ -10008,7 +10186,9 @@
                         "alt": "Pickup truck driving up the bow ramp of an aluminum landing craft",
                         "loading": "lazy",
                         "width": "1600",
-                        "height": "1756"
+                        "height": "1756",
+                        "data-image-widths": "auto",
+                        "sizes": "(max-width: 1079px) 100vw, 50vw"
                       },
                       "classes": [
                         "about__image"
@@ -10269,7 +10449,9 @@
                         "alt": "Marine engine and equipment brand partners including Yamaha, Volvo Penta, Mercury, Garmin and Jotun",
                         "loading": "lazy",
                         "width": "1600",
-                        "height": "796"
+                        "height": "796",
+                        "data-image-widths": "auto",
+                        "sizes": "100vw"
                       },
                       "classes": [
                         "partners__picture"
@@ -10339,7 +10521,9 @@
                             "alt": "Aerial view of the Poseidon Landing Craft factory in Qingdao, China",
                             "loading": "lazy",
                             "width": "1600",
-                            "height": "1095"
+                            "height": "1095",
+                            "data-image-widths": "auto",
+                            "sizes": "100vw"
                           },
                           "classes": [
                             "experience__image"
@@ -10628,16 +10812,18 @@
           "rules": []
         }
       ],
-      "frontmatter": "import { models } from '../data/site';\nimport { certificates as companyCertificates } from '../data/company';\n\nconst aboutPoints = [\n  { title: 'Marine-Grade 5083 Aluminum:', text: '5083-H116 alloy gives high strength, excellent corrosion resistance and low maintenance in seawater.' },\n  { title: 'Quality Certifications:', text: 'CE, SGS and ISO certified, with every landing craft tested before delivery.' },\n  { title: 'Built to Order:', text: 'Hull size, deck layout and equipment are tailored to your work, from 7.9 m to 21 m.' },\n  { title: 'Factory-Direct Pricing:', text: 'Competitive factory prices, clear payment milestones and a 3-year hull structural warranty.' },\n];\n\nconst advantages = [\n  { title: 'Precision Engineering', text: 'We design every landing craft in CAD/CAM to CCS standards and ultrasonically test critical welds, because at sea “close enough” is not good enough.', image: 'Poseidon-engineers-working-on-landing-craft-designs-at-their-computers.webp' },\n  { title: 'Master Craftsmanship', text: 'Your landing craft is built by our own team of more than 100 certified welders, each with at least five years of experience, for clean, sound welds that stand up to demanding sea conditions.', image: 'Welding-aluminum-hull-plates-in-the-Poseidon-factory.webp' },\n  { title: 'Proven Quality', text: 'Every landing craft passes strength, stability and electrical safety tests before it leaves the shipyard. We use certified aluminum plate and TIG/MIG welding throughout.', image: 'Company-employees-accompanied-the-client-during-the-sea-trial-testing-of-the-aluminum-landing-craft.webp' },\n  { title: 'Global Customer Support', text: 'We have delivered more than 200 landing craft to over 30 countries, including the United States, Europe and Australia, and we understand local regulatory requirements. Our team supports you from design and shipping through to after-sales service.', image: 'Poseidon-Landing-Craft-team-group-photo.webp' },\n];\n\nconst certificates = [\n  'certificate-issued-by-China-Classification-Society-Certification-Co.webp',\n  'ISO-9001-quality-management-system-certificate-issued-by-China-Classification-Society-Certification-Co.webp',\n  'ISO-9001-quality-management-system-certificate.webp',\n  'quality-management-system-certificate-issued-by-China-Classification-Society-Certification-Co.webp',\n  'quality-management-system-certificate.webp',\n];\n\nconst blogs = [\n  { slug: 'aluminum-landing-craft-for-emergency-response-and-rescue', title: 'Aluminum Landing Craft for Emergency Response and Rescue', image: 'aluminum-landing-craft-with-sunshade-beached-in-shallow-surf-bow-ramp-down.webp' },\n  { slug: 'aluminum-landing-craft-for-passenger-and-crew-transfer', title: 'Aluminum Landing Craft for Passenger and Crew Transfer', image: 'passengers-stepping-ashore-from-a-blue-landing-craft-with-sunshade-onto-the-beach.webp' },\n  { slug: 'aluminum-landing-craft-for-fisheries-and-aquaculture', title: 'Aluminum Landing Craft for Fisheries and Aquaculture', image: 'unpainted-aluminum-landing-craft-with-wheelhouse-running-at-speed-along-a-forested-coast.webp' },\n  { slug: 'aluminum-landing-craft-for-construction-and-work-support', title: 'Aluminum Landing Craft for Construction and Work Support', image: 'grey-landing-craft-with-flybridge-loading-at-a-coastal-construction-site.webp' },\n];\n\nconst advantageCards = advantages.map((a) => ({ ...a, image: '/uploads/' + a.image }));\nconst certificateItems = companyCertificates.map((c) => ({ ...c, src: '/uploads/' + c.src }));\nconst homeModels = models.slice(0, 8).map((m) => ({ ...m, image: '/uploads/' + m.image }));\nconst homeBlogs = blogs.map((b) => ({ ...b, image: '/uploads/' + b.image }));\n",
+      "frontmatter": "import { models } from '../data/site';\nimport { certificates as companyCertificates } from '../data/company';\n\nconst aboutPoints = [\n  { title: 'Marine-Grade 5083 Aluminum:', text: '5083-H116 alloy gives high strength, excellent corrosion resistance and low maintenance in seawater.' },\n  { title: 'Quality Certifications:', text: 'CE, SGS and ISO certified, with every landing craft tested before delivery.' },\n  { title: 'Built to Order:', text: 'Hull size, deck layout and equipment are tailored to your work, from 7.9 m to 21 m.' },\n  { title: 'Factory-Direct Pricing:', text: 'Competitive factory prices, clear payment milestones and a 3-year hull structural warranty.' },\n];\n\nconst advantages = [\n  { title: 'Precision Engineering', text: 'We design every landing craft in CAD/CAM to CCS standards and ultrasonically test critical welds, because at sea “close enough” is not good enough.', image: 'Poseidon-engineers-working-on-landing-craft-designs-at-their-computers.webp', alt: 'Poseidon engineers working on landing craft designs at their computers' },\n  { title: 'Master Craftsmanship', text: 'Your landing craft is built by our own team of more than 100 certified welders, each with at least five years of experience, for clean, sound welds that stand up to demanding sea conditions.', image: 'Welding-aluminum-hull-plates-in-the-Poseidon-factory.webp', alt: 'Welding aluminum hull plates in the Poseidon factory' },\n  { title: 'Proven Quality', text: 'Every landing craft passes strength, stability and electrical safety tests before it leaves the shipyard. We use certified aluminum plate and TIG/MIG welding throughout.', image: 'Company-employees-accompanied-the-client-during-the-sea-trial-testing-of-the-aluminum-landing-craft.webp', alt: 'Company employees accompanied the client during the sea trial testing of the aluminum landing craft' },\n  { title: 'Global Customer Support', text: 'We have delivered more than 200 landing craft to over 30 countries, including the United States, Europe and Australia, and we understand local regulatory requirements. Our team supports you from design and shipping through to after-sales service.', image: 'Poseidon-Landing-Craft-team-group-photo.webp', alt: 'Poseidon Landing Craft team group photo' },\n];\n\nconst certificates = [\n  'certificate-issued-by-China-Classification-Society-Certification-Co.webp',\n  'ISO-9001-quality-management-system-certificate-issued-by-China-Classification-Society-Certification-Co.webp',\n  'ISO-9001-quality-management-system-certificate.webp',\n  'quality-management-system-certificate-issued-by-China-Classification-Society-Certification-Co.webp',\n  'quality-management-system-certificate.webp',\n];\n\nconst blogs = [\n  { slug: 'aluminum-landing-craft-for-emergency-response-and-rescue', title: 'Aluminum Landing Craft for Emergency Response and Rescue', image: 'aluminum-landing-craft-with-sunshade-beached-in-shallow-surf-bow-ramp-down.webp' },\n  { slug: 'aluminum-landing-craft-for-passenger-and-crew-transfer', title: 'Aluminum Landing Craft for Passenger and Crew Transfer', image: 'passengers-stepping-ashore-from-a-blue-landing-craft-with-sunshade-onto-the-beach.webp' },\n  { slug: 'aluminum-landing-craft-for-fisheries-and-aquaculture', title: 'Aluminum Landing Craft for Fisheries and Aquaculture', image: 'unpainted-aluminum-landing-craft-with-wheelhouse-running-at-speed-along-a-forested-coast.webp' },\n  { slug: 'aluminum-landing-craft-for-construction-and-work-support', title: 'Aluminum Landing Craft for Construction and Work Support', image: 'grey-landing-craft-with-flybridge-loading-at-a-coastal-construction-site.webp' },\n];\n\nconst advantageCards = advantages.map((a) => ({ ...a, image: '/uploads/' + a.image, alt: a.alt || a.title }));\nconst certificateItems = companyCertificates.map((c) => ({ ...c, src: '/uploads/' + c.src }));\nconst homeModels = models.slice(0, 8).map((m) => ({ ...m, image: '/uploads/' + m.image }));\nconst homeBlogs = blogs.map((b) => ({ ...b, image: '/uploads/' + b.image }));",
       "seo": {
-        "description": "Welded aluminum landing craft manufacturer in China: 7.9–21 m (26–69 ft) models built to order in 5083 aluminum. 200+ landing craft delivered to 30+ countries."
+        "description": "Welded aluminum landing craft manufacturer in China: 7.9–21 m (26–69 ft) models built to order in 5083 aluminum. 200+ landing craft delivered to 30+ countries.",
+        "ogImage": "/uploads/poseidon-aluminum-landing-craft.webp"
       }
     },
     "privacy-policy": {
       "route": "privacy-policy",
       "title": "Privacy Policy | Poseidon Boat",
       "seo": {
-        "description": "How Poseidon Landing Craft collects, uses and protects the information you share through our website and inquiry forms."
+        "description": "How Poseidon Landing Craft collects, uses and protects the information you share through our website and inquiry forms.",
+        "ogImage": "/uploads/poseidon-aluminum-landing-craft.webp"
       },
       "root": [
         {
@@ -11626,7 +11812,8 @@
       "route": "products/index",
       "title": "Aluminum Landing Craft for Sale (7.9–21 m) | Poseidon Boat",
       "seo": {
-        "description": "Aluminum landing craft for sale from 7.9 to 21 m (26–69 ft): console, cabin and flybridge models with 1–30 ton payloads, built to order in our China factory."
+        "description": "Aluminum landing craft for sale from 7.9 to 21 m (26–69 ft): console, cabin and flybridge models with 1–30 ton payloads, built to order in our China factory.",
+        "ogImage": "/uploads/poseidon-aluminum-landing-craft.webp"
       },
       "root": [
         {
@@ -12036,7 +12223,9 @@
                         "loading": "lazy",
                         "builder-data-element": "image",
                         "width": "1600",
-                        "height": "704"
+                        "height": "704",
+                        "data-image-widths": "auto",
+                        "sizes": "(max-width: 767px) 100vw, 50vw"
                       },
                       "classes": [
                         "spec-figure__image"
@@ -12220,7 +12409,8 @@
                         "xmlns": "http://www.w3.org/2000/svg",
                         "viewBox": "0 0 24 24",
                         "fill": "none",
-                        "builder-data-element": "icon"
+                        "builder-data-element": "icon",
+                        "aria-hidden": "true"
                       },
                       "html": "<path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m20 6.5-11 11-5-5\" />",
                       "classes": [
@@ -12309,24 +12499,26 @@
   "emitted": {
     "public/scripts/form.js": "df8388550854fc97",
     "public/scripts/nav.js": "a72c00765ce02ef4",
+    "public/scripts/popup.js": "2379da48cc60077d",
     "src/components/ApplicationsMenu.astro": "8a220f49c6387451",
-    "src/components/BlogCard.astro": "51d5b75af8a3de00",
-    "src/components/Certificates.astro": "c48805c30e4f39ad",
-    "src/components/CompanyAdvantages.astro": "1cac5563ad61b91f",
-    "src/components/CompanyAdvantagesCompact.astro": "f9bc715544d8204d",
-    "src/components/CompanyIntro.astro": "8fb14c1c4d17e634",
+    "src/components/BlogCard.astro": "38a0abec1a33778c",
+    "src/components/Certificates.astro": "094965ccf9153647",
+    "src/components/CompanyAdvantages.astro": "14eda1f7eb73b5b4",
+    "src/components/CompanyAdvantagesCompact.astro": "39f4a547b2585d93",
+    "src/components/CompanyIntro.astro": "9346da507f2a9929",
     "src/components/Faq.astro": "d3d78caf4bd89ad1",
     "src/components/FeatureCard.astro": "dd30ab5f7925c9af",
     "src/components/FooterApplicationsMenu.astro": "471f9f5712beec12",
     "src/components/HeaderApplicationsMenu.astro": "0356b3e476e47684",
     "src/components/HeaderProductsMenu.astro": "7eec71c6e8967932",
-    "src/components/ModelCard.astro": "1f60ae4e83887ca0",
-    "src/components/RelatedProducts.astro": "50730f29209da519",
+    "src/components/ModelCard.astro": "68ab8188c77d9dea",
+    "src/components/popups/InquiryFormPopup.astro": "80bec2184ac6f13f",
+    "src/components/RelatedProducts.astro": "079f6dd76580c9c9",
     "src/components/SiterealImage.astro": "5a86e99706fa5e59",
     "src/components/SiterealRichText.astro": "a1e82402327e6a95",
     "src/components/snippets/InterFontSnippet.astro": "32bf2e64c2efdc7d",
     "src/components/VideoBlock.astro": "130eb827fb14a3fa",
-    "src/components/VideoFacade.astro": "da0ea93c7717a73a",
+    "src/components/VideoFacade.astro": "9d554ae38d167602",
     "src/data/application.js": "e15401c805af622b",
     "src/data/blog.js": "5ce068c147403b6b",
     "src/data/product.js": "ba13e3af41d8c568",
@@ -12395,25 +12587,26 @@
     "src/entries/products/commercial-landing-craft.json": "7b2e9d01c3136d21",
     "src/entries/products/landing-craft-work-boat.json": "511bb9bf2c1a487a",
     "src/entries/products/small-landing-craft.json": "2299079ed0acb2ba",
-    "src/layouts/Base.astro": "963f911c468e6b8d*67f256712d728dea",
+    "src/layouts/Base.astro": "cbe2d9578d88690c*b764e612d91c211d",
     "src/layouts/NotFound.astro": "b5da293840b4c942",
-    "src/pages/[...blogEntry].astro": "04e2b3b9bb61a1df",
-    "src/pages/404.astro": "a3b938e4a1cecd0d*3b2a6bae230a6059",
-    "src/pages/about-us.astro": "6d278fff7d309941*e4e2054414314d06",
-    "src/pages/application.astro": "9fdaf3e5cac6723b",
-    "src/pages/application/[...applicationEntry].astro": "7016902457e73bc6",
-    "src/pages/blogs/index.astro": "6b56ddf78d6e1be8",
-    "src/pages/contact-us.astro": "964496b5b2137c20",
-    "src/pages/index.astro": "e03f3a5e8cf2ad9c*0640aafdbd2a9713",
-    "src/pages/privacy-policy.astro": "3ab9f53bdc0dd461",
-    "src/pages/product/[...productEntry].astro": "e813c5f7e38f444e",
-    "src/pages/products/[...productsEntry].astro": "0fb5828b7853415b",
-    "src/pages/products/index.astro": "7e070c944c2e95c3",
-    "src/pages/thank-you.astro": "d2dd33b99d508ec2*e3c92b1f095c1fe5",
+    "src/pages/[...blogEntry].astro": "015480ef8d6a7c8f",
+    "src/pages/404.astro": "094460e66c7cd074*2fa0a2f924806a5b",
+    "src/pages/about-us.astro": "18b0872741531902*8d5caf4f8adf4a81",
+    "src/pages/application.astro": "03a10de27f3c70e0",
+    "src/pages/application/[...applicationEntry].astro": "c98663b47c5a4157",
+    "src/pages/blogs/index.astro": "76459cd5ed41c409",
+    "src/pages/contact-us.astro": "1174ca024fcb940d",
+    "src/pages/index.astro": "ee9d70c6a34d6840*5f6810e4b0bb19ee",
+    "src/pages/privacy-policy.astro": "9d16ae5ba0abb191",
+    "src/pages/product/[...productEntry].astro": "a8b6c70504d85f8a",
+    "src/pages/products/[...productsEntry].astro": "5ae355a54cc580f8",
+    "src/pages/products/index.astro": "688f78986357ccb9",
+    "src/pages/thank-you.astro": "32f79e368ab64dde*c5ba0021457ccb06",
     "src/snippets/inter-font.html": "8b4c71ec7edb6250",
     "src/styles/generated/framework.css": "33577c1e4a90819d",
-    "src/styles/generated/global.css": "baa33cd6b4a5ec87",
+    "src/styles/generated/global.css": "6d004a819f51779c",
+    "src/styles/generated/popups/inquiry-modal.css": "7f57bd300a9136a9",
     "src/styles/generated/reset.css": "0d701446b73740b0",
-    "src/styles/generated/templates/tpl-mxsecpq5-1.css": "2e5a0985b11c47ac"
+    "src/styles/generated/templates/tpl-mxsecpq5-1.css": "11dcac0766e37a50"
   }
 }

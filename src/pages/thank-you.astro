@@ -3,6 +3,8 @@ import '../styles/generated/reset.css';
 import Base from '../layouts/Base.astro';
 import '../styles/generated/global.css';
 import '../styles/generated/templates/tpl-mxsecpq5-1.css';
+import '../styles/generated/popups/inquiry-modal.css';
+import InquiryFormPopup from '../components/popups/InquiryFormPopup.astro';
 import InterFontSnippet from '../components/snippets/InterFontSnippet.astro';
 ---
 <Base title="Thank You | Poseidon Boat" description="Thank you for contacting Poseidon Boat. We will reply within 12 hours." noindex siteName="Poseidon Boat" canonical="https://poseidonlandingcraft.com/thank-you" lang="en-us">
@@ -24,7 +26,7 @@ import InterFontSnippet from '../components/snippets/InterFontSnippet.astro';
   <section class="section thank-you" builder-data-element="section">
     <div class="container thank-you__inner" builder-data-element="container">
       <div class="thank-you__badge" builder-data-element="div" aria-hidden="true">
-        <svg class="thank-you__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" builder-data-element="icon"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m20 6.5-11 11-5-5" /></svg>
+        <svg class="thank-you__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" builder-data-element="icon" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m20 6.5-11 11-5-5" /></svg>
       </div>
       <div class="thank-you__group" builder-data-element="div">
         <h1 class="thank-you__title" builder-data-element="heading">Thank you!</h1>
@@ -34,7 +36,8 @@ import InterFontSnippet from '../components/snippets/InterFontSnippet.astro';
     </div>
   </section>
   <Fragment slot="body-end">
+  <InquiryFormPopup />
   <script is:inline src="/scripts/nav.js" defer></script>
-  <script is:inline src="/scripts/form.js" defer></script>
+  <script is:inline src="/scripts/popup.js" defer></script>
   </Fragment>
 </Base>

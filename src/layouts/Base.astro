@@ -4,12 +4,11 @@ import HeaderProductsMenu from '../components/HeaderProductsMenu.astro';
 import HeaderApplicationsMenu from '../components/HeaderApplicationsMenu.astro';
 import FooterApplicationsMenu from '../components/FooterApplicationsMenu.astro';
 import BaseHead from '../components/BaseHead.astro';
+import InquiryFormPopup from '../components/popups/InquiryFormPopup.astro';
 import '../styles/generated/reset.css';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
 import '../styles/generated/templates/tpl-mxsecpq5-1.css';
-import { applicationMenu } from '../data/appDetails';
-import { models, modelGroups } from '../data/site';
 ---
 <!doctype html>
 <html lang={Astro.props.lang ?? 'en'} dir={Astro.props.dir}>
@@ -35,14 +34,14 @@ import { models, modelGroups } from '../data/site';
                 <a class="site-header__link" builder-data-element="nav-link" href="/" data-nav-part="link">Home</a>
               </li>
               <li class="site-header__item site-header__item--has-sub" builder-data-element="nav-item" data-nav-part="item">
-                <a class="site-header__link" builder-data-element="nav-link" href="/products/" data-nav-part="link" aria-haspopup="true">Products<span class="site-header__caret" aria-hidden="true"></span></a>
-                <ul class="site-header__submenu" role="list">
+                <a class="site-header__link" builder-data-element="nav-link" href="/products/" data-nav-part="link" aria-haspopup="true">Products<span class="site-header__caret" aria-hidden="true" builder-data-element="icon"></span></a>
+                <ul class="site-header__submenu" role="list" builder-data-element="nav-list">
                   <HeaderProductsMenu />
                 </ul>
               </li>
               <li class="site-header__item site-header__item--has-sub" builder-data-element="nav-item" data-nav-part="item">
-                <a class="site-header__link" builder-data-element="nav-link" href="/application/" data-nav-part="link" aria-haspopup="true">Applications<span class="site-header__caret" aria-hidden="true"></span></a>
-                <ul class="site-header__submenu" role="list">
+                <a class="site-header__link" builder-data-element="nav-link" href="/application/" data-nav-part="link" aria-haspopup="true">Applications<span class="site-header__caret" aria-hidden="true" builder-data-element="icon"></span></a>
+                <ul class="site-header__submenu" role="list" builder-data-element="nav-list">
                   <HeaderApplicationsMenu />
                 </ul>
               </li>
@@ -58,7 +57,7 @@ import { models, modelGroups } from '../data/site';
             </ul>
           </div>
         </nav>
-        <a class="site-header__button btn btn--white" builder-data-element="button" href="/contact-us/">Inquiry</a>
+        <button class="site-header__button btn btn--white" builder-data-element="button" type="button" popovertarget="inquiry-modal" aria-haspopup="dialog" aria-expanded="false">Inquiry</button>
       </div>
     </header>
     <main builder-data-element="site-content" id="main">
@@ -127,41 +126,12 @@ import { models, modelGroups } from '../data/site';
             </div>
           </nav>
         </div>
-        <form class="site-footer__form" builder-data-element="form" method="post" data-form="form-g7x8u5" id="inquiry" data-form-sent="Thank you — your message is on its way." data-form-failed="That did not go through. Please try again.">
-          <h3 class="site-footer__inquiry-title" builder-data-element="heading">Leave a Message</h3>
-          <p class="site-footer__inquiry-lead" builder-data-element="text">Tell us how you will use the landing craft, the size or payload you need, and we will prepare a quote for you.</p>
-          <div class="site-footer__field" builder-data-element="form-field" data-form-part="field">
-            <label class="site-footer__field-label" builder-data-element="form-label" for="f-name-mxzowpmxr">Name</label>
-            <input class="site-footer__field-input" builder-data-element="form-input" type="text" name="name" required="" id="f-name-mxzowpmxr" aria-describedby="f-name-mxzowpmxr-error" />
-            <span class="site-footer__error" builder-data-element="form-error" data-form-part="error" id="f-name-mxzowpmxr-error"></span>
-          </div>
-          <div class="site-footer__field" builder-data-element="form-field" data-form-part="field">
-            <label class="site-footer__field-label" builder-data-element="form-label" for="f-email-mxzowpmxs">Email</label>
-            <input class="site-footer__field-input" builder-data-element="form-input" type="email" name="email" autocomplete="email" required="" id="f-email-mxzowpmxs" aria-describedby="f-email-mxzowpmxs-error" />
-            <span class="site-footer__error" builder-data-element="form-error" data-form-part="error" id="f-email-mxzowpmxs-error"></span>
-          </div>
-          <div class="site-footer__field" builder-data-element="form-field" data-form-part="field">
-            <label class="site-footer__field-label" builder-data-element="form-label" for="f-phone-inquiry">Phone</label>
-            <input class="site-footer__field-input" builder-data-element="form-tel" id="f-phone-inquiry" type="tel" name="phone" autocomplete="tel" aria-describedby="f-phone-inquiry-error" />
-            <span class="site-footer__error" builder-data-element="form-error" id="f-phone-inquiry-error" data-form-part="error"></span>
-          </div>
-          <div class="site-footer__field" builder-data-element="form-field" data-form-part="field">
-            <label class="site-footer__field-label" builder-data-element="form-label" for="f-message-mxzowpmxt">Message</label>
-            <textarea class="site-footer__textarea" builder-data-element="form-textarea" name="message" rows="5" required="" id="f-message-mxzowpmxt" aria-describedby="f-message-mxzowpmxt-error"></textarea>
-            <span class="site-footer__error" builder-data-element="form-error" data-form-part="error" id="f-message-mxzowpmxt-error"></span>
-          </div>
-          <div class="site-footer__trap" builder-data-element="form-trap" data-form-part="trap" aria-hidden="true">
-            <label class="site-footer__trap-label" builder-data-element="form-label">Company</label>
-            <input class="site-footer__trap-input" builder-data-element="form-input" type="text" name="company" tabindex="-1" autocomplete="off" />
-          </div>
-          <div class="site-footer__note" builder-data-element="form-note" data-form-part="note" role="status" aria-live="polite"></div>
-          <button class="site-footer__submit btn--primary" builder-data-element="button" type="submit">Send Inquiry</button>
-        </form>
         <div class="site-footer__bottom" builder-data-element="div">
           <p class="site-footer__copyright" builder-data-element="text">© 2026 Shandong Poseidon Marine Technology Co., Ltd. All rights reserved.</p>
         </div>
       </div>
     </footer>
+    <InquiryFormPopup />
     <slot name="body-end" />
   </body>
 </html>

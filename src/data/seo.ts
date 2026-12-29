@@ -1,6 +1,6 @@
 export const SITE_URL = 'https://poseidonlandingcraft.com';
 export const SITE_NAME = 'Poseidon Boat';
-export const DEFAULT_OG_IMAGE = '';
+export const DEFAULT_OG_IMAGE = '/uploads/poseidon-aluminum-landing-craft.webp';
 
 export function absUrl(path: string): string {
   return new URL(path, SITE_URL).href;

@@ -38,7 +38,6 @@ const {
     ogUrl.pathname = ogUrl.pathname.replace('/uploads/', '/wp-content/uploads/');
   }
   const ogImage = ogUrl ? ogUrl.href : '';
-const gaId = import.meta.env.PUBLIC_GA_ID;
 
 const orgSchema = {
   '@context': 'https://schema.org',
@@ -91,18 +90,6 @@ const websiteSchema = {
 
 <InterFontSnippet />
 <JsonLd data={oldJsonLd[canonicalPath.replace(/\/+$/, '') || '/'] || [orgSchema, websiteSchema]} />
-{gaId && (
-  <>
-    <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}></script>
-    <script is:inline define:vars={{ gaId }}>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', gaId);
-      document.addEventListener('sitereal:sent', function () { gtag('event', 'generate_lead', { form_location: 'inquiry' }); });
-    </script>
-  </>
-)}
 <script is:inline>
   (function () {
     function set() {

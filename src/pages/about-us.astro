@@ -2,22 +2,20 @@
 import Base from '../layouts/Base.astro';
 import CompanyAdvantagesCompact from '../components/CompanyAdvantagesCompact.astro';
 import '../styles/generated/templates/tpl-mxsecpq5-1.css';
+import '../styles/generated/popups/inquiry-modal.css';
+import InquiryFormPopup from '../components/popups/InquiryFormPopup.astro';
 import { aboutAdvantages, aboutReviews, faqs } from '../data/company';
-import { breadcrumbSchema, faqSchema } from '../data/seo';
-import JsonLd from '../components/JsonLd.astro';
 import VideoBlock from '../components/VideoBlock.astro';
 import Faq from '../components/Faq.astro';
+import { Image } from 'astro:assets';
+import _img_Landing_craft_with_sunsh_yr6lgi from '../../public/uploads/Landing-craft-with-sunshade-grounded-in-clear-shallow-water-near-the-shore.webp';
+import _img_Pickup_truck_boarding_an_1gbg9xf from '../../public/uploads/Pickup-truck-boarding-an-aluminum-landing-craft-at-a-boat-ramp.webp';
+import _img_Poseidon_Landing_Craft_c_12k47fb from '../../public/uploads/Poseidon-Landing-Craft-certificates-displayed-on-stands.webp';
+import _img_aluminum_landing_craft_b_qldc2y from '../../public/uploads/aluminum-landing-craft-beached-on-an-island-shore.webp';
 
-const schema = [
-  breadcrumbSchema([
-    { name: 'Home', path: '/' },
-    { name: 'About Us', path: '/about-us/' },
-  ]),
-  faqSchema(faqs),
-];
 const aboutAdvantageCards = aboutAdvantages.map((a) => ({ ...a, image: '/uploads/' + a.image }));
 ---
-<Base title="About Us: Aluminum Landing Craft Manufacturer | Poseidon Boat" description="Poseidon Landing Craft builds 7.9–21 m aluminum landing craft in Qingdao, China. 14 years’ experience, 100+ certified welders, 200+ delivered to 30+ countries." siteName="Poseidon Boat" lang="en-US">
+<Base title="About Us: Aluminum Landing Craft Manufacturer | Poseidon Boat" description="Poseidon Landing Craft builds 7.9–21 m aluminum landing craft in Qingdao, China. 14 years’ experience, 100+ certified welders, 200+ delivered to 30+ countries." siteName="Poseidon Boat" lang="en-US" image="https://poseidonlandingcraft.com/uploads/poseidon-aluminum-landing-craft.webp">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </Fragment>
@@ -37,7 +35,7 @@ const aboutAdvantageCards = aboutAdvantages.map((a) => ({ ...a, image: '/uploads
           <p class="about__desc" builder-data-element="text">Whether you need a single landing craft for shallow-water cargo delivery or are preparing a tender, we build to the structural and payload requirements your project specifies. We offer full OEM/ODM services and adapt each hull design to the job. Contact us to discuss your requirements.</p>
         </div>
         <div class="about__media" builder-data-element="div">
-          <img class="about__image" src="/uploads/aluminum-landing-craft-beached-on-an-island-shore.webp" alt="aluminum landing craft beached on an island shore" loading="eager" width="1600" height="1200" builder-data-element="image" />
+          <Image src={_img_aluminum_landing_craft_b_qldc2y} widths={[480, 768, 1200, 1600, 2000]} class="about__image" alt="aluminum landing craft beached on an island shore" loading="eager" width="1600" height="1200" builder-data-element="image" sizes="(max-width: 1079px) 100vw, 50vw" />
         </div>
       </div>
     </div>
@@ -47,7 +45,7 @@ const aboutAdvantageCards = aboutAdvantages.map((a) => ({ ...a, image: '/uploads
     <div class="container" builder-data-element="container">
       <div class="about__grid about__grid--even" builder-data-element="div">
         <div class="about__media" builder-data-element="div">
-          <img class="about__image" src="/uploads/Landing-craft-with-sunshade-grounded-in-clear-shallow-water-near-the-shore.webp" alt="Landing craft with sunshade grounded in clear shallow water near the shore" loading="lazy" width="1917" height="2560" builder-data-element="image" />
+          <Image src={_img_Landing_craft_with_sunsh_yr6lgi} widths={[480, 768, 1200, 1600, 2000]} class="about__image" alt="Landing craft with sunshade grounded in clear shallow water near the shore" loading="lazy" width="1917" height="2560" builder-data-element="image" sizes="(max-width: 1079px) 100vw, 50vw" />
         </div>
         <div class="about__body" builder-data-element="div">
           <h2 class="about__title" builder-data-element="heading">Hull Engineering &amp; Welding Standards</h2>
@@ -60,7 +58,7 @@ const aboutAdvantageCards = aboutAdvantages.map((a) => ({ ...a, image: '/uploads
           <p class="about__desc" builder-data-element="text">Quality is engineered into every aluminum landing craft through a rigorous verification process. Beyond precision MIG/TIG welding, we carry out ultrasonic testing (UT) on critical stress points to verify weld integrity. Together with a leak test on every hull and sea trials, our QC procedures follow ISO, CE and CCS standards to ensure safety and reliability at sea.</p>
         </div>
         <div class="about__media" builder-data-element="div">
-          <img class="about__image" src="/uploads/Pickup-truck-boarding-an-aluminum-landing-craft-at-a-boat-ramp.webp" alt="Pickup truck boarding an aluminum landing craft at a boat ramp" loading="lazy" width="1600" height="1600" builder-data-element="image" />
+          <Image src={_img_Pickup_truck_boarding_an_1gbg9xf} widths={[480, 768, 1200, 1600, 2000]} class="about__image" alt="Pickup truck boarding an aluminum landing craft at a boat ramp" loading="lazy" width="1600" height="1600" builder-data-element="image" sizes="(max-width: 1079px) 100vw, 50vw" />
         </div>
       </div>
     </div>
@@ -76,7 +74,7 @@ const aboutAdvantageCards = aboutAdvantages.map((a) => ({ ...a, image: '/uploads
           <p class="about__desc" builder-data-element="text">Poseidon landing craft are designed and built to recognized regulatory standards. All CAD/CAM designs and nesting drawings follow CCS standards, ensuring compliance with China MSA rules for coastal survey and stability. Unlike builders who outsource assembly, we manage every stage—design, fabrication and quality control—in-house, so commercial operators worldwide can rely on every landing craft we deliver.</p>
         </div>
         <div class="about__media" builder-data-element="div">
-          <img class="certificates__image" src="/uploads/Poseidon-Landing-Craft-certificates-displayed-on-stands.webp" alt="Poseidon Landing Craft certificates displayed on stands" loading="lazy" width="1600" height="933" builder-data-element="image" />
+          <Image src={_img_Poseidon_Landing_Craft_c_12k47fb} widths={[480, 768, 1200, 1600, 2000]} class="certificates__image" alt="Poseidon Landing Craft certificates displayed on stands" loading="lazy" width="1600" height="933" builder-data-element="image" sizes="(max-width: 767px) 100vw, 50vw" />
         </div>
       </div>
     </div>

@@ -893,54 +893,6 @@
   color: var(--link-color); text-decoration: underline;
 }
 
-.content-blocks {
-  max-inline-size: var(--content-width); margin-inline: auto;
-}
-
-.content-blocks h2 {
-  margin-block: var(--space-xxl) 0;
-  color: var(--heading-color);
-  font-size: var(--text-xl);
-
-
-  text-align: start;
-}
-
-.content-blocks h3 {
-  margin-block: var(--space-xl) 0;
-  color: var(--heading-color);
-  font-size: var(--text-xl);
-}
-
-.content-blocks h4 {
-  margin-block: var(--space-l) 0;
-  color: var(--heading-color);
-  font-size: var(--h6);
-}
-
-.content-blocks__item {
-  position: static;
-  padding-inline-start: var(--space-m);
-  color: var(--text-color);
-  font-size: var(--text-m);
-
-
-  &::before { content: none; }
-}
-
-.content-blocks__figure {
-  margin: var(--space-m) 0;
-  overflow: hidden;
-  border-radius: var(--radius-m);
-}
-
-.content-blocks__figure img {
-  display: block;
-  inline-size: 100%;
-  block-size: auto;
-  border-radius: var(--radius-m);
-}
-
 .faq {
   display: grid;
   gap: var(--space-l);

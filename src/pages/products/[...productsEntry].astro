@@ -30,9 +30,13 @@ import CompanyIntro from '../../components/CompanyIntro.astro';
 import Faq from '../../components/Faq.astro';
 import VideoBlock from '../../components/VideoBlock.astro';
 import RelatedProducts from '../../components/RelatedProducts.astro';
+import { Image } from 'astro:assets';
+import _img_Landing_Craft_Production_1orlxxz from '../../../public/uploads/Landing-Craft-Production-Configuration-Diagram.webp';
 import '../../styles/generated/framework.css';
 import '../../styles/generated/global.css';
 import '../../styles/generated/templates/tpl-mxsecpq5-1.css';
+import '../../styles/generated/popups/inquiry-modal.css';
+import InquiryFormPopup from '../../components/popups/InquiryFormPopup.astro';
 import InterFontSnippet from '../../components/snippets/InterFontSnippet.astro';
 import { models, modelGroups } from '../../data/site';
 import { faqs, companyIntroGroups, videoId } from '../../data/company';
@@ -101,7 +105,7 @@ const seoDescription = metaDescriptions[entry.id] || entry.title;
     <div class="container" builder-data-element="container">
       <h2 class="section__title" builder-data-element="heading">Built to Your Specification</h2>
       <figure class="spec-figure" builder-data-element="div">
-        <img class="spec-figure__image" builder-data-element="image" src="/uploads/Landing-Craft-Production-Configuration-Diagram.webp" alt="Landing Craft Production Configuration Diagram" loading="lazy" />
+        <Image src={_img_Landing_Craft_Production_1orlxxz} widths={[480, 768, 1200, 1600, 2000]} class="spec-figure__image" builder-data-element="image" alt="Landing Craft Production Configuration Diagram" loading="lazy" sizes="(max-width: 767px) 100vw, 50vw" />
       </figure>
     </div>
   </section>
@@ -111,7 +115,8 @@ const seoDescription = metaDescriptions[entry.id] || entry.title;
   <VideoBlock title="Product Video" id="video" video={videoId} videoTitle="Poseidon Landing Craft Introduction Video" thumb="https://i.ytimg.com/vi/2R_AaiJg5Rc/hqdefault.jpg" />
   <RelatedProducts items={relatedProducts} />
   <Fragment slot="body-end">
+  <InquiryFormPopup />
   <script is:inline src="/scripts/nav.js" defer></script>
-  <script is:inline src="/scripts/form.js" defer></script>
+  <script is:inline src="/scripts/popup.js" defer></script>
   </Fragment>
 </Base>

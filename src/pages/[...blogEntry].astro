@@ -21,9 +21,12 @@ const { entry } = Astro.props;
 import '../styles/generated/reset.css';
 import Base from '../layouts/Base.astro';
 import SiterealRichText from '../components/SiterealRichText.astro';
+import SiterealImage from '../components/SiterealImage.astro';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
 import '../styles/generated/templates/tpl-mxsecpq5-1.css';
+import '../styles/generated/popups/inquiry-modal.css';
+import InquiryFormPopup from '../components/popups/InquiryFormPopup.astro';
 import InterFontSnippet from '../components/snippets/InterFontSnippet.astro';
 import { metaDescriptions, ogImageOverrides } from '../data/old-meta';
 const seoDescription = metaDescriptions[entry.id] || entry.title;
@@ -60,7 +63,7 @@ let blogEntries: Record<string, any>[] = blogEntriesData;
         {(([] as any[]).concat(entry.related ?? []).map((id) => blogEntries.find((e) => e.id === id)).filter(Boolean) as any[]).map((r) => (
           <a class="related-card" builder-data-element="link" href={r.url}>
             <div class="related-card__media" builder-data-element="div">
-              <img class="related-card__image" builder-data-element="image" src={r.image} alt={r.h1} loading="lazy" />
+              <SiterealImage src={r.image} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={r?.image_resolution} remoteSrcset={r?.image_srcset || undefined} remoteWidth={r?.image_width || undefined} remoteHeight={r?.image_height || undefined} class="related-card__image" builder-data-element="image" alt={r.h1} loading="lazy" sizes="(max-width: 767px) 100vw, (max-width: 1079px) 50vw, 25vw" style={r?.image_focus ? `object-position: ${r?.image_focus}` : undefined} />
             </div>
             <h3 class="related-card__title" builder-data-element="heading">{r.h1}</h3>
           </a>
@@ -69,7 +72,8 @@ let blogEntries: Record<string, any>[] = blogEntriesData;
     </div>
   </section>
   <Fragment slot="body-end">
+  <InquiryFormPopup />
   <script is:inline src="/scripts/nav.js" defer></script>
-  <script is:inline src="/scripts/form.js" defer></script>
+  <script is:inline src="/scripts/popup.js" defer></script>
   </Fragment>
 </Base>

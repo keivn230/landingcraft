@@ -26,9 +26,12 @@ import '../../styles/generated/reset.css';
 import Base from '../../layouts/Base.astro';
 import ModelCard from '../../components/ModelCard.astro';
 import RelatedProducts from '../../components/RelatedProducts.astro';
+import SiterealImage from '../../components/SiterealImage.astro';
 import '../../styles/generated/framework.css';
 import '../../styles/generated/global.css';
 import '../../styles/generated/templates/tpl-mxsecpq5-1.css';
+import '../../styles/generated/popups/inquiry-modal.css';
+import InquiryFormPopup from '../../components/popups/InquiryFormPopup.astro';
 import InterFontSnippet from '../../components/snippets/InterFontSnippet.astro';
 import { models } from '../../data/site';
 import { applicationMenu } from '../../data/appDetails';
@@ -60,7 +63,7 @@ const relatedProducts = (entry.related || []).map((id: string) => models.find((m
   <section class="section" builder-data-element="section">
     <div class="container about__grid about__grid--even" builder-data-element="container">
       <div class="about__media" builder-data-element="div">
-        <img class="about__image" builder-data-element="image" src={entry.image} alt={entry.image_alt} loading="eager" />
+        <SiterealImage src={entry.image} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} resolution={entry?.image_resolution} remoteSrcset={entry?.image_srcset || undefined} remoteWidth={entry?.image_width || undefined} remoteHeight={entry?.image_height || undefined} class="about__image" builder-data-element="image" alt={entry.image_alt} loading="eager" sizes="(max-width: 1079px) 100vw, 50vw" style={entry?.image_focus ? `object-position: ${entry?.image_focus}` : undefined} />
       </div>
       <div class="about__body" builder-data-element="div">
         <h2 class="about__title" builder-data-element="heading">{entry.descriptiontitle}</h2>
@@ -102,7 +105,8 @@ const relatedProducts = (entry.related || []).map((id: string) => models.find((m
   </section>
   <RelatedProducts title="Related Products" items={relatedProducts} />
   <Fragment slot="body-end">
+  <InquiryFormPopup />
   <script is:inline src="/scripts/nav.js" defer></script>
-  <script is:inline src="/scripts/form.js" defer></script>
+  <script is:inline src="/scripts/popup.js" defer></script>
   </Fragment>
 </Base>

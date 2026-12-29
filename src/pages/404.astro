@@ -2,6 +2,8 @@
 import '../styles/generated/reset.css';
 import Base from '../layouts/NotFound.astro';
 import '../styles/generated/global.css';
+import '../styles/generated/popups/inquiry-modal.css';
+import InquiryFormPopup from '../components/popups/InquiryFormPopup.astro';
 import InterFontSnippet from '../components/snippets/InterFontSnippet.astro';
 ---
 <Base title="Page Not Found | Poseidon Boat" description="The page you are looking for could not be found. Browse our aluminum landing craft models or contact our team." noindex siteName="Poseidon Boat" canonical="https://poseidonlandingcraft.com/404" lang="en-us">
@@ -32,6 +34,8 @@ import InterFontSnippet from '../components/snippets/InterFontSnippet.astro';
     </div>
   </section>
   <Fragment slot="body-end">
+  <InquiryFormPopup />
   <script is:inline src="/scripts/nav.js" defer></script>
+  <script is:inline src="/scripts/popup.js" defer></script>
   </Fragment>
 </Base>

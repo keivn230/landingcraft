@@ -1,4 +1,5 @@
 ---
+import SiterealImage from '../components/SiterealImage.astro';
 interface Props {
   title?: string;
   image?: string;
@@ -11,7 +12,7 @@ const { title = "Landing Craft", image = "/uploads/poseidon-aluminum-landing-cra
 ---
 <article class="model-card clickable-parent" builder-data-element="div">
   <div class="model-card__media" builder-data-element="div">
-    <img class="model-card__image" builder-data-element="image" src={image} alt={title} loading="lazy" />
+    <SiterealImage src={image} sizing={{ widths: [480, 768, 1200, 1600, 2000] }} class="model-card__image" builder-data-element="image" alt={title} loading="lazy" sizes="(max-width: 767px) 100vw, (max-width: 1079px) 50vw, 25vw" />
   </div>
   <div class="model-card__body" builder-data-element="div">
     <h3 class="model-card__title" builder-data-element="heading">

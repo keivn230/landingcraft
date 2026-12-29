@@ -4,9 +4,13 @@ import Base from '../layouts/Base.astro';
 import ApplicationsMenu from '../components/ApplicationsMenu.astro';
 import ModelCard from '../components/ModelCard.astro';
 import RelatedProducts from '../components/RelatedProducts.astro';
+import { Image } from 'astro:assets';
+import _img_Commercial_landing_craft_1mcd4yh from '../../public/uploads/Commercial-landing-craft-carrying-a-pickup-truck-and-crew-across-a-bay.webp';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
 import '../styles/generated/templates/tpl-mxsecpq5-1.css';
+import '../styles/generated/popups/inquiry-modal.css';
+import InquiryFormPopup from '../components/popups/InquiryFormPopup.astro';
 import InterFontSnippet from '../components/snippets/InterFontSnippet.astro';
 import { models } from '../data/site';
 import { applicationFeatures } from '../data/company';
@@ -15,7 +19,7 @@ import { applicationMenu } from '../data/appDetails';
 const applicationModelCards = models.map((m) => ({ ...m, image: '/uploads/' + m.image }));
 const relatedApplicationItems = ['10m-landing-craft', '18m-landing-craft', '14m-landing-craft', '12m-landing-craft'].map((slug) => models.find((m) => m.slug === slug)).filter((m): m is (typeof models)[number] => Boolean(m)).map((m) => ({ name: m.name, image: '/uploads/' + m.image, href: '/product/' + m.slug + '/' }));
 ---
-<Base title="Commercial Landing Craft Applications | Poseidon Boat" description="Commercial aluminum landing craft for aquaculture, cargo, construction, passenger and rescue work, with 5083 alloy hulls and modular decks built to order." siteName="Poseidon Boat" canonical="https://poseidonlandingcraft.com/application" lang="en-us">
+<Base title="Commercial Landing Craft Applications | Poseidon Boat" description="Commercial aluminum landing craft for aquaculture, cargo, construction, passenger and rescue work, with 5083 alloy hulls and modular decks built to order." image="https://poseidonlandingcraft.com/uploads/poseidon-aluminum-landing-craft.webp" siteName="Poseidon Boat" canonical="https://poseidonlandingcraft.com/application" lang="en-us">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:locale" content="en_US" />
@@ -37,7 +41,7 @@ const relatedApplicationItems = ['10m-landing-craft', '18m-landing-craft', '14m-
     <div class="container" builder-data-element="container">
       <div class="about__grid about__grid--even" builder-data-element="div">
         <div class="about__media" builder-data-element="div">
-          <img class="application__image" src="/uploads/Commercial-landing-craft-carrying-a-pickup-truck-and-crew-across-a-bay.webp" alt="Commercial landing craft carrying a pickup truck and crew across a bay" loading="eager" builder-data-element="image" width="900" height="600" />
+          <Image src={_img_Commercial_landing_craft_1mcd4yh} widths={[480, 768, 1200, 1600, 2000]} class="application__image" alt="Commercial landing craft carrying a pickup truck and crew across a bay" loading="eager" builder-data-element="image" width="900" height="600" sizes="(max-width: 1079px) 100vw, 50vw" />
         </div>
         <div class="about__body" builder-data-element="div">
           <h2 class="about__title" builder-data-element="heading">Multi-Purpose Commercial Use</h2>
@@ -75,7 +79,8 @@ const relatedApplicationItems = ['10m-landing-craft', '18m-landing-craft', '14m-
   </section>
   <RelatedProducts items={relatedApplicationItems} />
   <Fragment slot="body-end">
+  <InquiryFormPopup />
   <script is:inline src="/scripts/nav.js" defer></script>
-  <script is:inline src="/scripts/form.js" defer></script>
+  <script is:inline src="/scripts/popup.js" defer></script>
   </Fragment>
 </Base>
