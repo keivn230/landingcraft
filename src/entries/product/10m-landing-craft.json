@@ -1,0 +1,151 @@
+{
+ "id": "10m-landing-craft",
+ "title": "10m Landing Craft",
+ "slug": "10m-landing-craft",
+ "length": "10m/33ft",
+ "beam": "3m/10ft",
+ "payload": "4 tons",
+ "image": "/uploads/10-2.webp",
+ "intro": "Best for island resupply, passenger transfers and small-cargo deliveries. This 10 m (33 ft) landing craft combines an enclosed cabin with a 3 m beam, a 4-ton payload and a 6 mm 5083 marine aluminum bottom. A wide bow ramp door, a 0.4 m draft and twin outboards (2 × 150–200 hp) make it a practical all-round workboat.",
+ "info": [
+  {
+   "text": "Length Overall: 10m/33ft"
+  },
+  {
+   "text": "Beam: 3m/10ft"
+  },
+  {
+   "text": "Depth: 1.4m/4.6ft"
+  },
+  {
+   "text": "Bottom Plate: 6mm"
+  },
+  {
+   "text": "Transom Plate: 6mm"
+  },
+  {
+   "text": "Side Plate: 5mm"
+  },
+  {
+   "text": "Outboard Shaft Length: 25 in"
+  },
+  {
+   "text": "Recommended Power: 2 × 150–200 hp"
+  },
+  {
+   "text": "Payload: 4 tons"
+  },
+  {
+   "text": "Steering Wheelhouse"
+  },
+  {
+   "text": "Control Panel"
+  },
+  {
+   "text": "Cabin Door & Windows"
+  },
+  {
+   "text": "Hinged Bow Ramp"
+  },
+  {
+   "text": "Manual Ramp Winch"
+  },
+  {
+   "text": "Shallow-V Bottom"
+  },
+  {
+   "text": "Self-Draining Deck"
+  },
+  {
+   "text": "Fuel Tank 420L/111gal & Gauge"
+  },
+  {
+   "text": "Anti-Slip Checkered Deck"
+  },
+  {
+   "text": "Sacrificial Anodes"
+  },
+  {
+   "text": "Exhaust Vent Hose"
+  },
+  {
+   "text": "Cleats & Handrails"
+  },
+  {
+   "text": "Navigation & Anchor Lights"
+  },
+  {
+   "text": "Bilge Pump"
+  },
+  {
+   "text": "Hydraulic Steering"
+  },
+  {
+   "text": "Bluetooth Audio System"
+  },
+  {
+   "text": "Deck Wash Pump"
+  },
+  {
+   "text": "Compass"
+  },
+  {
+   "text": "Two-Tone Paint"
+  },
+  {
+   "text": "Remote-Controlled Searchlight"
+  },
+  {
+   "text": "Radar Mount"
+  },
+  {
+   "text": "Side Doors"
+  }
+ ],
+ "gallery": [
+  {
+   "src": "/uploads/10m-33ft-black-aluminum-landing-craft-with-cabin-running-at-sunset-scaled.webp",
+   "alt": "10m (33ft) black aluminum landing craft with cabin running at sunset"
+  },
+  {
+   "src": "/uploads/10m-black-aluminum-landing-craft-with-cabin-at-a-tropical-beach.webp",
+   "alt": "10m black aluminum landing craft with cabin at a tropical beach"
+  },
+  {
+   "src": "/uploads/Bow-ramp-of-the-10m-landing-craft-lowered-onto-the-shore-cabin-aft.webp",
+   "alt": "Bow ramp of the 10m landing craft lowered onto the shore, cabin aft"
+  },
+  {
+   "src": "/uploads/Twin-outboard-engines-on-the-stern-of-the-black-10m-landing-craft.webp",
+   "alt": "Twin outboard engines on the stern of the black 10m landing craft"
+  }
+ ],
+ "features": [
+  {
+   "title": "Robust 5083 Aluminum Hull",
+   "text": "Built from 5083 marine aluminum for strength and durability, this 10-meter landing craft has a 6 mm bottom for repeated beach landings and demanding coastal work.",
+   "image": "/uploads/Pickup-truck-boarding-the-10m-landing-craft-over-its-bow-ramp.webp"
+  },
+  {
+   "title": "4-Ton Payload",
+   "text": "The 10 m model carries up to 4 tons of cargo or a pickup truck, and the wide bow ramp makes loading easy at remote beaches.",
+   "image": "/uploads/10m-landing-craft-carrying-fuel-drums-and-crew-at-speed.webp"
+  },
+  {
+   "title": "Enclosed Safety Cabin",
+   "text": "The enclosed cabin protects the crew from wind and spray, and the 3 m beam gives the landing craft good stability at speed.",
+   "image": "/uploads/White-aluminum-landing-craft-with-long-hardtop-frame-in-the-factory.webp"
+  },
+  {
+   "title": "0.4 m Shallow Draft",
+   "text": "A shallow-V hull with a 0.4 m draft is designed for beach landings, so one landing craft can carry cargo, passengers and support equipment.",
+   "image": "/uploads/10m-landing-craft-with-bow-ramp-lowered-in-shallow-water-at-the-beach.webp"
+  }
+ ],
+ "related": [
+  "12m-landing-craft",
+  "11m-landing-craft",
+  "7-9m-landing-craft",
+  "18m-landing-craft"
+ ]
+}

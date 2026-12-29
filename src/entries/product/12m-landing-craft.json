@@ -1,0 +1,160 @@
+{
+ "id": "12m-landing-craft",
+ "title": "12m Landing Craft",
+ "slug": "12m-landing-craft",
+ "length": "12m/39ft",
+ "beam": "4m/13ft",
+ "payload": "6 tons",
+ "image": "/uploads/12m-39ft-white-aluminum-landing-craft-with-flybridge-on-a-transport-trailer.webp",
+ "intro": "Best for fast cargo runs, island ferry work and coastal support. This 12 m (39 ft) landing craft carries 6 tons on a 4 m beam and reaches up to 25 knots with three 200 hp outboards. A flybridge wheelhouse, a private bathroom, a 7 mm bottom and a 1,200-liter (317-gallon) fuel tank suit long working days, and the deck can be fitted with seating for passenger service.",
+ "info": [
+  {
+   "text": "Length Overall: 12m/39ft"
+  },
+  {
+   "text": "Beam: 4m/13ft"
+  },
+  {
+   "text": "Depth: 2.08m/6.8ft"
+  },
+  {
+   "text": "Draft: 0.7m/2.3ft"
+  },
+  {
+   "text": "Bottom Plate: 7mm"
+  },
+  {
+   "text": "Transom Plate: 6mm"
+  },
+  {
+   "text": "Side Plate: 6mm"
+  },
+  {
+   "text": "Outboard Shaft Length: 30 in"
+  },
+  {
+   "text": "Recommended Power: 600–1,000 hp"
+  },
+  {
+   "text": "Payload: 6 tons"
+  },
+  {
+   "text": "Enclosed Wheelhouse on Flybridge"
+  },
+  {
+   "text": "Control Panel"
+  },
+  {
+   "text": "Front and Rear Windows with Wipers"
+  },
+  {
+   "text": "Separate Bathroom with Toilet & Sink"
+  },
+  {
+   "text": "Hinged Bow Ramp"
+  },
+  {
+   "text": "Shallow-V Bottom"
+  },
+  {
+   "text": "Manual Ramp Winch"
+  },
+  {
+   "text": "Self-Draining Deck"
+  },
+  {
+   "text": "Fuel Tank 1,200L/317gal & Gauge"
+  },
+  {
+   "text": "Anti-Slip Checkered Deck"
+  },
+  {
+   "text": "Sacrificial Anodes"
+  },
+  {
+   "text": "Exhaust Vent Hose"
+  },
+  {
+   "text": "Cleats & Handrails"
+  },
+  {
+   "text": "Navigation & Anchor Lights"
+  },
+  {
+   "text": "Bilge Pumps"
+  },
+  {
+   "text": "Hydraulic Steering"
+  },
+  {
+   "text": "Fender"
+  },
+  {
+   "text": "Deck Wash Pump"
+  },
+  {
+   "text": "Compass"
+  },
+  {
+   "text": "Two-Tone Paint"
+  },
+  {
+   "text": "Remote-Controlled Searchlight"
+  },
+  {
+   "text": "Aluminum Deck Hatches"
+  },
+  {
+   "text": "Radar Mount"
+  },
+  {
+   "text": "Horn"
+  }
+ ],
+ "gallery": [
+  {
+   "src": "/uploads/12m-39ft-white-landing-craft-with-flybridge-helm-and-open-deck-at-the-quay.webp",
+   "alt": "12m (39ft) white landing craft with flybridge helm and open deck at the quay"
+  },
+  {
+   "src": "/uploads/12m-landing-craft-with-flybridge-loaded-on-a-low-bed-truck-by-crane.webp",
+   "alt": "12m landing craft with flybridge loaded on a low-bed truck by crane"
+  },
+  {
+   "src": "/uploads/Open-deck-and-flybridge-wheelhouse-of-the-12m-landing-craft.webp",
+   "alt": "Open deck and flybridge wheelhouse of the 12m landing craft"
+  },
+  {
+   "src": "/uploads/Three-outboard-engines-on-the-stern-of-the-12m-landing-craft.webp",
+   "alt": "Three outboard engines on the stern of the 12m landing craft"
+  }
+ ],
+ "features": [
+  {
+   "title": "6-Ton Payload",
+   "text": "The 12 m model carries up to 6 tons, and its 4 m beam keeps it stable when carrying light trucks, small machinery and mixed cargo.",
+   "image": "/uploads/12m-aluminum-landing-craft-with-flybridge-running-at-speed.webp"
+  },
+  {
+   "title": "Flybridge Wheelhouse",
+   "text": "The two-level layout puts the helm on an enclosed flybridge for a clear, elevated view, and includes a private, enclosed bathroom.",
+   "image": "/uploads/12m-flybridge-landing-craft-cruising-in-turquoise-island-waters.webp"
+  },
+  {
+   "title": "High-Speed Transport",
+   "text": "With three 200 hp outboards, this 12-meter landing craft reaches up to 25 knots, and its reinforced 7 mm bottom stands up to frequent beaching and coastal work.",
+   "image": "/uploads/12m-landing-craft-with-flybridge-on-a-long-coastal-run.webp"
+  },
+  {
+   "title": "Long-Range Capability",
+   "text": "With a 1,200-liter (317-gallon) fuel tank and a bow ramp with manual winch, this 12-meter landing craft is well suited to long coastal runs.",
+   "image": "/uploads/Operator-at-the-flybridge-helm-of-a-12m-landing-craft-underway.webp"
+  }
+ ],
+ "related": [
+  "21m-passenger-landing-craft",
+  "11m-landing-craft",
+  "7-9m-landing-craft",
+  "15m-landing-craft"
+ ]
+}

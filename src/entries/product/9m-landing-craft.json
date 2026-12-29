@@ -1,0 +1,133 @@
+{
+ "id": "9m-landing-craft",
+ "title": "9m Landing Craft",
+ "slug": "9m-landing-craft",
+ "length": "9m/30ft",
+ "beam": "2.45m/8ft",
+ "payload": "3 tons",
+ "image": "/uploads/9m-30ft-turquoise-center-console-landing-craft-with-T-top-bow-ramp-down-on-the-beach.webp",
+ "intro": "Best for fast supply runs, island deliveries and crew transport. This 9 m (30 ft) center-console landing craft carries up to 3 tons on a 2.45 m beam, with a 6 mm 5083 marine aluminum bottom and a wide bow ramp door for loading cargo, small vehicles or passengers. Recommended power is 300–500 hp.",
+ "info": [
+  {
+   "text": "Length Overall: 9m/30ft"
+  },
+  {
+   "text": "Beam: 2.45m/8ft"
+  },
+  {
+   "text": "Bottom Plate: 6mm"
+  },
+  {
+   "text": "Outboard Shaft Length: 25 in"
+  },
+  {
+   "text": "Recommended Power: 300–500 hp"
+  },
+  {
+   "text": "Payload: 3 tons"
+  },
+  {
+   "text": "Center Console"
+  },
+  {
+   "text": "Control Panel"
+  },
+  {
+   "text": "Acrylic Windscreen"
+  },
+  {
+   "text": "Hinged Bow Ramp"
+  },
+  {
+   "text": "Manual Ramp Winch"
+  },
+  {
+   "text": "Shallow-V Bottom"
+  },
+  {
+   "text": "Self-Draining Deck Scuppers"
+  },
+  {
+   "text": "Fuel Tank & Gauge"
+  },
+  {
+   "text": "Anti-Slip Checkered Deck"
+  },
+  {
+   "text": "Sacrificial Anodes"
+  },
+  {
+   "text": "Exhaust Vent Hose"
+  },
+  {
+   "text": "Cleats & Handrails"
+  },
+  {
+   "text": "Hydraulic Steering"
+  },
+  {
+   "text": "Canvas Sun Canopy"
+  },
+  {
+   "text": "Bluetooth Audio System"
+  },
+  {
+   "text": "Deck Wash Pump"
+  },
+  {
+   "text": "Compass"
+  },
+  {
+   "text": "Two-Tone Paint"
+  },
+  {
+   "text": "EVA Faux-Teak Bulwark Padding"
+  }
+ ],
+ "gallery": [
+  {
+   "src": "/uploads/9m-turquoise-landing-craft-with-bow-ramp-lowered-onto-the-beach.webp",
+   "alt": "9m turquoise landing craft with bow ramp lowered onto the beach"
+  },
+  {
+   "src": "/uploads/9m-30ft-center-console-landing-craft-with-T-top-moored-at-a-floating-dock-scaled.webp",
+   "alt": "9m (30ft) center-console landing craft with T-top moored at a floating dock"
+  },
+  {
+   "src": "/uploads/Center-console-and-passenger-seating-on-the-9m-landing-craft.webp",
+   "alt": "Center console and passenger seating on the 9m landing craft"
+  },
+  {
+   "src": "/uploads/Suzuki-outboard-on-the-transom-of-the-9m-center-console-landing-craft.webp",
+   "alt": "Suzuki outboard on the transom of the 9m center-console landing craft"
+  }
+ ],
+ "features": [
+  {
+   "title": "Rugged 5083 Aluminum Hull",
+   "text": "A 6 mm 5083 marine aluminum bottom gives the hull the strength for repeated beach landings and daily commercial work.",
+   "image": "/uploads/Unpainted-9m-aluminum-landing-craft-with-T-top-and-bow-ramp-down-at-the-beach.webp"
+  },
+  {
+   "title": "3-Ton Payload",
+   "text": "The 9 m model carries up to 3 tons, and its wide bow ramp makes it easy to load general cargo, ATVs and other small vehicles for remote sites.",
+   "image": "/uploads/9m-landing-craft-with-enclosed-cabin-in-the-factory.webp"
+  },
+  {
+   "title": "Center Console Layout",
+   "text": "The center console gives the operator clear all-round visibility and keeps the deck open for cargo. With 300–500 hp, the landing craft suits fast logistics runs.",
+   "image": "/uploads/9m-aluminum-landing-craft-with-wheelhouse-running-at-speed-along-a-wooded-coast.webp"
+  },
+  {
+   "title": "Easy Beach Landings",
+   "text": "A shallow-V hull lets the craft land on beaches easily, for both supply runs and personnel transport.",
+   "image": "/uploads/9m-aluminum-landing-craft-with-T-top-alongside-a-pier-in-clear-shallow-water.webp"
+  }
+ ],
+ "related": [
+  "10m-landing-craft",
+  "21m-cargo-landing-craft",
+  "14m-landing-craft",
+  "7-9m-landing-craft"
+ ]
+}

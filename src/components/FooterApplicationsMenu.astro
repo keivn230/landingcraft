@@ -8,6 +8,6 @@ let applicationmenuEntries: Record<string, any>[] = [...(await applicationMenu()
 ---
 {applicationmenuEntries.map((a) => (
   <li class="site-footer__item" builder-data-element="div">
-    <a class="site-footer__link" builder-data-element="link" href="/application/">{a.label}</a>
+    <a class="site-footer__link" builder-data-element="link" href={a.href}>{a.label}</a>
   </li>
 ))}

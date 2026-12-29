@@ -2,14 +2,22 @@
 interface Props {
   title?: string;
   image?: string;
-  excerpt?: string;
+  href?: string;
 }
-const { title = "Landing Craft Guide", image = "/uploads/poseidon-aluminum-landing-craft.webp", excerpt = "" } = Astro.props;
+const { title = "Article", image = "/uploads/poseidon-aluminum-landing-craft.webp", href = "" } = Astro.props;
 ---
-<article class="blog-card" builder-data-element="div">
+<article class="blog-card clickable-parent" builder-data-element="div">
   <div class="blog-card__media" builder-data-element="div">
     <img class="blog-card__image" builder-data-element="image" src={image} alt={title} loading="lazy" />
   </div>
-  <h3 class="blog-card__title" builder-data-element="heading">{title}</h3>
-  <p class="blog-card__excerpt" builder-data-element="text">{excerpt}</p>
+  <h3 class="blog-card__title" builder-data-element="heading">
+    <a class="blog-card__link clickable-link" builder-data-element="link" href={href}>{title}</a>
+  </h3>
 </article>
+<style>
+  /* BlogCard */
+  .blog-card__link {
+    color: inherit;
+    text-decoration: none;
+  }
+</style>

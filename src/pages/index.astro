@@ -90,7 +90,7 @@ const homeBlogs = blogs.map((b) => ({ ...b, image: '/uploads/' + b.image }));
       <h2 class="section__title" builder-data-element="heading">Our Landing Craft Models</h2>
       <div class="models__grid" builder-data-element="div">
         {((homeModels ?? []) as any[]).map((m) => (
-          <ModelCard title={m.name} image={m.image} length={m.length} beam={m.beam} payload={m.payload} />
+          <ModelCard title={m.name} image={m.image} length={m.length} beam={m.beam} payload={m.payload} href={`/product/${m.slug}/`} />
         ))}
       </div>
     </div>
@@ -146,7 +146,7 @@ const homeBlogs = blogs.map((b) => ({ ...b, image: '/uploads/' + b.image }));
       <h2 class="section__title" builder-data-element="heading">Recent Blogs</h2>
       <div class="blogs__grid" builder-data-element="div">
         {((homeBlogs ?? []) as any[]).map((b) => (
-          <BlogCard title={b.title} image={b.image} />
+          <BlogCard title={b.title} image={b.image} href={`/${b.slug}/`} />
         ))}
       </div>
     </div>

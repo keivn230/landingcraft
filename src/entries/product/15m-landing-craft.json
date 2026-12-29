@@ -1,0 +1,154 @@
+{
+ "id": "15m-landing-craft",
+ "title": "15m Landing Craft",
+ "slug": "15m-landing-craft",
+ "length": "15m/49ft",
+ "beam": "5m/16.4ft",
+ "payload": "5–10 tons",
+ "image": "/uploads/15m-49ft-aluminum-landing-craft-with-cabin-under-construction-in-the-factory.webp",
+ "intro": "Best for oversized equipment, vehicles and heavy cargo. This 15 m (49 ft) landing craft carries 5–10 tons on a 5 m beam, with an open bow and a 4 m wide ramp for loading large machinery. With a 1 m draft, it stays stable on longer commercial transport runs.",
+ "info": [
+  {
+   "text": "Length Overall: 15m/49ft"
+  },
+  {
+   "text": "Beam: 5m/16.4ft"
+  },
+  {
+   "text": "Depth: 2.1m/6.9ft"
+  },
+  {
+   "text": "Draft: 1m/3.3ft"
+  },
+  {
+   "text": "Bottom Plate: 7mm"
+  },
+  {
+   "text": "Transom Plate: 6mm"
+  },
+  {
+   "text": "Side Plate: 6mm"
+  },
+  {
+   "text": "Outboard Shaft Length: 30 in"
+  },
+  {
+   "text": "Recommended Power: 600–1,200 hp"
+  },
+  {
+   "text": "Payload: 10 tons"
+  },
+  {
+   "text": "Semi-Open Wheelhouse on Flybridge"
+  },
+  {
+   "text": "Control Panel"
+  },
+  {
+   "text": "Front and Rear Windows with Wipers"
+  },
+  {
+   "text": "Hinged Bow Ramp"
+  },
+  {
+   "text": "Manual Ramp Winch"
+  },
+  {
+   "text": "Shallow-V Bottom"
+  },
+  {
+   "text": "Self-Draining Deck"
+  },
+  {
+   "text": "Fuel Tank 1,000L/264gal & Gauge"
+  },
+  {
+   "text": "Anti-Slip Checkered Deck"
+  },
+  {
+   "text": "Sacrificial Anodes"
+  },
+  {
+   "text": "Exhaust Vent Hose"
+  },
+  {
+   "text": "Cleats & Handrails"
+  },
+  {
+   "text": "Navigation & Anchor Lights"
+  },
+  {
+   "text": "Bilge Pump"
+  },
+  {
+   "text": "Hydraulic Steering"
+  },
+  {
+   "text": "Bluetooth Audio System"
+  },
+  {
+   "text": "Deck Wash Pump"
+  },
+  {
+   "text": "Compass"
+  },
+  {
+   "text": "Two-Tone Paint"
+  },
+  {
+   "text": "Remote-Controlled Searchlight"
+  },
+  {
+   "text": "Radar Mount"
+  },
+  {
+   "text": "Side Doors"
+  }
+ ],
+ "gallery": [
+  {
+   "src": "/uploads/15m-aluminum-landing-craft-with-full-cabin-nearing-completion-in-the-factory-scaled.webp",
+   "alt": "Open bow and wide deck of the 15m landing craft, viewed from the front"
+  },
+  {
+   "src": "/uploads/Side-view-of-the-15m-landing-craft-hull-and-cabin-in-the-factory-scaled.webp",
+   "alt": "Side view of the 15m landing craft hull and cabin in the factory"
+  },
+  {
+   "src": "/uploads/15m-aluminum-landing-craft-with-red-trimmed-cabin-in-the-factory-scaled.webp",
+   "alt": "Open bow and wide deck of the 15m landing craft, viewed from the front"
+  },
+  {
+   "src": "/uploads/Open-bow-and-wide-deck-of-the-15m-landing-craft-viewed-from-the-front.webp",
+   "alt": "Open bow and wide deck of the 15m landing craft, viewed from the front"
+  }
+ ],
+ "features": [
+  {
+   "title": "5–10-Ton Payload",
+   "text": "The 15 m model carries 5–10 tons, making it a strong choice for large vehicles and heavy cargo.",
+   "image": "/uploads/Landing-craft-with-an-excavator-on-its-open-bow-deck.webp"
+  },
+  {
+   "title": "Open Bow and Wide Deck",
+   "text": "A 5 m beam and an open bow make loading and unloading quick, and the large open deck is laid out for commercial logistics.",
+   "image": "/uploads/Landing-craft-carrying-a-pickup-truck-on-its-wide-open-deck.webp"
+  },
+  {
+   "title": "Stable Under Load",
+   "text": "The 15 m model stays stable while carrying 5–10 tons, and twin 250 hp engines provide the power for demanding coastal work.",
+   "image": "/uploads/Unpainted-aluminum-landing-craft-with-raised-wheelhouse-running-at-speed.webp"
+  },
+  {
+   "title": "Safety and Endurance",
+   "text": "A non-slip deck, heavy rubber fenders and a 1,000-liter (264-gallon) fuel tank support safe operation on long missions.",
+   "image": "/uploads/Aluminum-workboat-with-cabin-and-grab-rails-underway.webp"
+  }
+ ],
+ "related": [
+  "18m-landing-craft",
+  "21m-cargo-landing-craft",
+  "7-9m-landing-craft",
+  "10m-landing-craft"
+ ]
+}

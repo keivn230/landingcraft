@@ -8,22 +8,28 @@
 
 const DATA = [
   {
-    "label": "Fisheries and Aquaculture"
+    "label": "Fisheries and Aquaculture",
+    "href": "/application/fisheries-and-aquaculture-landing-craft/"
   },
   {
-    "label": "Cargo & Supply Transport"
+    "label": "Cargo & Supply Transport",
+    "href": "/application/cargo-and-supply-transport-landing-craft/"
   },
   {
-    "label": "Construction & Work Support"
+    "label": "Construction & Work Support",
+    "href": "/application/construction-and-work-support-landing-craft/"
   },
   {
-    "label": "Passenger & Crew Transfer"
+    "label": "Passenger & Crew Transfer",
+    "href": "/application/passenger-and-crew-transfer-landing-craft/"
   },
   {
-    "label": "Emergency Response & Rescue"
+    "label": "Emergency Response & Rescue",
+    "href": "/application/emergency-response-and-rescue-landing-craft/"
   },
   {
-    "label": "Multi-Purpose Commercial Use"
+    "label": "Multi-Purpose Commercial Use",
+    "href": "/application/multi-purpose-landing-craft/"
   }
 ];
 

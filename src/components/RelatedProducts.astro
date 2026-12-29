@@ -12,7 +12,7 @@ const props = { title, id, items };
     <h2 class="section__title" builder-data-element="heading">{title}</h2>
     <div class="related__grid" builder-data-element="div">
       {((props.items ?? []) as any[]).map((m) => (
-        <a class="related-card" builder-data-element="link" href="/products/">
+        <a class="related-card" builder-data-element="link" href={m.href}>
           <div class="related-card__media" builder-data-element="div">
             <img class="related-card__image" builder-data-element="image" src={m.image} alt={m.name} loading="lazy" />
           </div>

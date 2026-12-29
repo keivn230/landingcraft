@@ -9,51 +9,65 @@
 const DATA = [
   {
     "name": "7.9m/26ft – 9m/30ft landing craft",
+    "href": "/products/small-landing-craft/",
     "models": [
       {
-        "name": "7.9m Landing Craft"
+        "name": "7.9m Landing Craft",
+        "href": "/product/7-9m-landing-craft/"
       },
       {
-        "name": "9m Landing Craft"
+        "name": "9m Landing Craft",
+        "href": "/product/9m-landing-craft/"
       }
     ]
   },
   {
     "name": "10m/33ft – 12m/39ft landing craft",
+    "href": "/products/civilian-landing-craft/",
     "models": [
       {
-        "name": "10m Landing Craft"
+        "name": "10m Landing Craft",
+        "href": "/product/10m-landing-craft/"
       },
       {
-        "name": "11m Landing Craft"
+        "name": "11m Landing Craft",
+        "href": "/product/11m-landing-craft/"
       },
       {
-        "name": "12m Landing Craft"
+        "name": "12m Landing Craft",
+        "href": "/product/12m-landing-craft/"
       }
     ]
   },
   {
     "name": "14m/46ft – 15m/49ft landing craft",
+    "href": "/products/landing-craft-work-boat/",
     "models": [
       {
-        "name": "14m Landing Craft"
+        "name": "14m Landing Craft",
+        "href": "/product/14m-landing-craft/"
       },
       {
-        "name": "15m Landing Craft"
+        "name": "15m Landing Craft",
+        "href": "/product/15m-landing-craft/"
       }
     ]
   },
   {
     "name": "18m/59ft – 21m/69ft landing craft",
+    "href": "/products/commercial-landing-craft/",
     "models": [
       {
-        "name": "18m Landing Craft"
+        "name": "18m Landing Craft",
+        "href": "/product/18m-landing-craft/"
       },
       {
-        "name": "21m Cargo Landing Craft"
+        "name": "21m Cargo Landing Craft",
+        "href": "/product/21m-cargo-landing-craft/"
       },
       {
-        "name": "21m Passenger Landing Craft"
+        "name": "21m Passenger Landing Craft",
+        "href": "/product/21m-passenger-landing-craft/"
       }
     ]
   }

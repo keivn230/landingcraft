@@ -18,7 +18,13 @@ import { productIntroText, productIntroPoints, productAdvantages, faqs, companyI
 const productModelCards = models.map((m) => ({ ...m, image: '/uploads/' + m.image }));
 const productAdvantageRows = productAdvantages.map((a) => ({ ...a, image: '/uploads/' + a.image }));
 const introGroups = companyIntroGroups.map((g) => ({ ...g, images: g.images.map((img) => ({ ...img, src: '/uploads/' + img.src })) }));
-const relatedProductItems = ['10m-landing-craft', '18m-landing-craft', '11m-landing-craft', '12m-landing-craft'].map((slug) => models.find((m) => m.slug === slug)).filter((m): m is (typeof models)[number] => Boolean(m)).map((m) => ({ name: m.name, image: '/uploads/' + m.image }));
+const relatedProductItems = ['10m-landing-craft', '18m-landing-craft', '11m-landing-craft', '12m-landing-craft'].map((slug) => models.find((m) => m.slug === slug)).filter((m): m is (typeof models)[number] => Boolean(m)).map((m) => ({ name: m.name, image: '/uploads/' + m.image, href: '/product/' + m.slug + '/' }));
+const productGroupLinks = [
+  { name: modelGroups[0], href: '/products/small-landing-craft/' },
+  { name: modelGroups[1], href: '/products/civilian-landing-craft/' },
+  { name: modelGroups[2], href: '/products/landing-craft-work-boat/' },
+  { name: modelGroups[3], href: '/products/commercial-landing-craft/' },
+];
 ---
 <Base title="Aluminum Landing Craft for Sale (7.9–21 m) | Poseidon Boat" description="Browse 7.9–21 m aluminum landing craft models built to order. Hull size, layout and equipment can be customized to your requirements." siteName="Poseidon Boat" canonical="https://poseidonlandingcraft.com/products" lang="en-us">
   <Fragment slot="head">
@@ -45,16 +51,16 @@ const relatedProductItems = ['10m-landing-craft', '18m-landing-craft', '11m-land
         <h2 class="group-heading" builder-data-element="heading">Browse Models</h2>
         <p class="products-aside__desc" builder-data-element="text">Hull size, layout and equipment can be customized to your requirements.</p>
         <ul class="products-aside__list" builder-data-element="list">
-          {((modelGroups ?? []) as any[]).map((group) => (
+          {((productGroupLinks ?? []) as any[]).map((g) => (
             <li class="products-aside__item" builder-data-element="text">
-              <span class="products-aside__link" builder-data-element="text">{group}</span>
+              <a class="products-aside__link" builder-data-element="link" href={g.href}>{g.name}</a>
             </li>
           ))}
         </ul>
       </aside>
       <div class="models__grid models__grid--3col" builder-data-element="div">
         {((productModelCards ?? []) as any[]).map((m) => (
-          <ModelCard title={m.name} image={m.image} length={m.length} beam={m.beam} payload={m.payload} />
+          <ModelCard title={m.name} image={m.image} length={m.length} beam={m.beam} payload={m.payload} href={`/product/${m.slug}/`} />
         ))}
       </div>
     </div>

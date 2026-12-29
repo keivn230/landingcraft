@@ -8,7 +8,7 @@ const { items = {} } = Astro.props;
   <ul class="app-menu__list" builder-data-element="list">
     {((items ?? []) as any[]).map((a) => (
       <li class="app-menu__item" builder-data-element="text">
-        <span class="app-menu__link" builder-data-element="text">{a.label}</span>
+        <a class="app-menu__link" builder-data-element="link" href={`/application/${a.slug}/`}>{a.label}</a>
       </li>
     ))}
   </ul>
