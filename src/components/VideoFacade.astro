@@ -1,15 +1,17 @@
 ---
 interface Props {
-  video: string;
+  video?: string;
   title?: string;
+  thumb?: string;
 }
-const { video, title = 'Poseidon Landing Craft video' } = Astro.props;
+const { video = "2R_AaiJg5Rc", title = "Poseidon Landing Craft video", thumb = "https://i.ytimg.com/vi/2R_AaiJg5Rc/hqdefault.jpg" } = Astro.props;
+const props = { video, title, thumb };
 ---
 <div class="video-facade" builder-data-element="div" data-video-id={video} data-video-title={title}>
-  <button class="video-facade__button" type="button" aria-label={`Play video: ${title}`}>
-    <img class="video-facade__thumb" src={`https://i.ytimg.com/vi/${video}/hqdefault.jpg`} alt="" width="480" height="360" loading="lazy" decoding="async" />
-    <span class="video-facade__play" aria-hidden="true">
-      <svg viewBox="0 0 68 48" width="68" height="48" focusable="false"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+  <button class="video-facade__button" builder-data-element="button" type="button" aria-label={`Play video: ${title}`}>
+    <img class="video-facade__thumb" builder-data-element="image" src={thumb} alt="" width="480" height="360" loading="lazy" decoding="async" />
+    <span class="video-facade__play" builder-data-element="div" aria-hidden="true">
+      <svg class="video-facade__play-icon" builder-data-element="icon" viewBox="0 0 68 48" width="68" height="48" focusable="false"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
     </span>
   </button>
 </div>

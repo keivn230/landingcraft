@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import CompanyAdvantages from '../components/CompanyAdvantages.astro';
+import CompanyAdvantagesCompact from '../components/CompanyAdvantagesCompact.astro';
 import '../styles/generated/templates/tpl-mxsecpq5-1.css';
 import { aboutAdvantages, aboutReviews, faqs } from '../data/company';
 import { breadcrumbSchema, faqSchema } from '../data/seo';
@@ -15,6 +15,7 @@ const schema = [
   ]),
   faqSchema(faqs),
 ];
+const aboutAdvantageCards = aboutAdvantages.map((a) => ({ ...a, image: '/uploads/' + a.image }));
 ---
 <Base title="Aluminum Landing Craft Manufacturer | About Poseidon" description="About Poseidon Landing Craft — 14 years manufacturing aluminum landing craft in China." siteName="Poseidon Boat" lang="en-US" image="https://poseidonlandingcraft.com/uploads/aluminum-landing-craft-beached-on-an-island-shore.webp">
   <Fragment slot="head">
@@ -65,9 +66,8 @@ const schema = [
       </div>
     </div>
   </section>
-
-  <CompanyAdvantages items={aboutAdvantages} variant="compact" />
-  <VideoBlock title="Factory Video" id="factory-video" />
+  <CompanyAdvantagesCompact items={aboutAdvantageCards} />
+  <VideoBlock title="Factory Video" id="factory-video" video="2R_AaiJg5Rc" videoTitle="Poseidon Landing Craft Factory Video" thumb="https://i.ytimg.com/vi/2R_AaiJg5Rc/hqdefault.jpg" />
 
   <section class="section" builder-data-element="section">
     <div class="container" builder-data-element="container">
@@ -104,7 +104,7 @@ const schema = [
     </div>
   </section>
 
-  <Faq />
+  <Faq items={faqs} />
 </Base>
 
 <script>

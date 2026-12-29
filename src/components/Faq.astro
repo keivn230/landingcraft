@@ -1,21 +1,22 @@
 ---
-import { faqs } from '../data/company';
-
 interface Props {
   title?: string;
   id?: string;
+  items?: Record<string, any>;
 }
-
-const { title = 'Frequently Asked Questions', id } = Astro.props;
+const { title = "Frequently Asked Questions", id = "", items = {} } = Astro.props;
+const props = { title, id, items };
 ---
 <section class="section" builder-data-element="section" id={id}>
   <div class="container" builder-data-element="container">
     <h2 class="section__title" builder-data-element="heading">{title}</h2>
-    <div class="faq">
-      {faqs.map((f, i) => (
-        <details class="faq__item" open={i === 0}>
-          <summary class="faq__q">{f.q}</summary>
-          <div class="faq__a"><p>{f.a}</p></div>
+    <div class="faq" builder-data-element="div">
+      {((props.items ?? []) as any[]).map((f) => (
+        <details class="faq__item" builder-data-element="div">
+          <summary class="faq__q" builder-data-element="text">{f.q}</summary>
+          <div class="faq__a" builder-data-element="div">
+            <p class="faq__a-text" builder-data-element="text">{f.a}</p>
+          </div>
         </details>
       ))}
     </div>

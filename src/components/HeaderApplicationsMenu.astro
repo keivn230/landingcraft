@@ -1,0 +1,13 @@
+---
+interface Props {
+  items?: Record<string, any>;
+}
+const { items = {} } = Astro.props;
+import { applicationMenu } from "../data/sources/application-menu.js";
+let applicationmenuEntries: Record<string, any>[] = [...(await applicationMenu())];
+---
+{applicationmenuEntries.map((a) => (
+  <li class="site-header__subitem" builder-data-element="text">
+    <a class="site-header__sublink" builder-data-element="link" href="/application/">{a.label}</a>
+  </li>
+))}

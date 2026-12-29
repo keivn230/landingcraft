@@ -1,25 +1,20 @@
 ---
-import { models } from '../data/site';
-
 interface Props {
-  slugs: string[];
   title?: string;
   id?: string;
+  items?: Record<string, any>;
 }
-
-const { slugs, title = 'Related Products', id } = Astro.props;
-const items = slugs
-  .map((slug) => models.find((m) => m.slug === slug))
-  .filter((m): m is (typeof models)[number] => Boolean(m));
+const { title = "Related Products", id = "", items = {} } = Astro.props;
+const props = { title, id, items };
 ---
 <section class="section" builder-data-element="section" id={id}>
   <div class="container" builder-data-element="container">
     <h2 class="section__title" builder-data-element="heading">{title}</h2>
     <div class="related__grid" builder-data-element="div">
-      {items.map((m) => (
-        <a class="related-card" builder-data-element="div" href="/products/">
+      {((props.items ?? []) as any[]).map((m) => (
+        <a class="related-card" builder-data-element="link" href="/products/">
           <div class="related-card__media" builder-data-element="div">
-            <img class="related-card__image" builder-data-element="image" src={`/uploads/${m.image}`} alt={m.name} loading="lazy" />
+            <img class="related-card__image" builder-data-element="image" src={m.image} alt={m.name} loading="lazy" />
           </div>
           <h3 class="related-card__title" builder-data-element="heading">{m.name}</h3>
         </a>

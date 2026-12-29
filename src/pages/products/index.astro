@@ -3,17 +3,22 @@ import '../../styles/generated/reset.css';
 import Base from '../../layouts/Base.astro';
 import ModelCard from '../../components/ModelCard.astro';
 import CompanyAdvantages from '../../components/CompanyAdvantages.astro';
+import CompanyIntro from '../../components/CompanyIntro.astro';
+import Faq from '../../components/Faq.astro';
+import VideoBlock from '../../components/VideoBlock.astro';
+import RelatedProducts from '../../components/RelatedProducts.astro';
 import '../../styles/generated/framework.css';
 import '../../styles/generated/global.css';
 import '../../styles/generated/templates/tpl-mxsecpq5-1.css';
 import InterFontSnippet from '../../components/snippets/InterFontSnippet.astro';
 import StructuredDataProductsIndexSnippet from '../../components/snippets/StructuredDataProductsIndexSnippet.astro';
-import CompanyIntro from '../../components/CompanyIntro.astro';
-import Faq from '../../components/Faq.astro';
-import RelatedProducts from '../../components/RelatedProducts.astro';
-import VideoBlock from '../../components/VideoBlock.astro';
 import { models, modelGroups } from '../../data/site';
-import { productIntroText, productIntroPoints, productAdvantages, faqs } from '../../data/company';
+import { productIntroText, productIntroPoints, productAdvantages, faqs, companyIntroGroups } from '../../data/company';
+
+const productModelCards = models.map((m) => ({ ...m, image: '/uploads/' + m.image }));
+const productAdvantageRows = productAdvantages.map((a) => ({ ...a, image: '/uploads/' + a.image }));
+const introGroups = companyIntroGroups.map((g) => ({ ...g, images: g.images.map((img) => ({ ...img, src: '/uploads/' + img.src })) }));
+const relatedProductItems = ['10m-landing-craft', '18m-landing-craft', '11m-landing-craft', '12m-landing-craft'].map((slug) => models.find((m) => m.slug === slug)).filter((m): m is (typeof models)[number] => Boolean(m)).map((m) => ({ name: m.name, image: '/uploads/' + m.image }));
 ---
 <Base title="Aluminum Landing Craft for Sale (7.9–21 m) | Poseidon Boat" description="Browse 7.9–21 m aluminum landing craft models built to order. Hull size, layout and equipment can be customized to your requirements." siteName="Poseidon Boat" canonical="https://poseidonlandingcraft.com/products" lang="en-us">
   <Fragment slot="head">
@@ -48,8 +53,8 @@ import { productIntroText, productIntroPoints, productAdvantages, faqs } from '.
         </ul>
       </aside>
       <div class="models__grid models__grid--3col" builder-data-element="div">
-        {models.map((m) => (
-          <ModelCard title={m.name} image={`/uploads/${m.image}`} length={m.length} beam={m.beam} payload={m.payload} />
+        {((productModelCards ?? []) as any[]).map((m) => (
+          <ModelCard title={m.name} image={m.image} length={m.length} beam={m.beam} payload={m.payload} />
         ))}
       </div>
     </div>
@@ -78,11 +83,11 @@ import { productIntroText, productIntroPoints, productAdvantages, faqs } from '.
       </figure>
     </div>
   </section>
-  <CompanyAdvantages items={productAdvantages} title="Product Advantages" layout="rows" />
-  <CompanyIntro />
-  <Faq />
-  <VideoBlock title="Introduction Video" />
-  <RelatedProducts slugs={['10m-landing-craft', '18m-landing-craft', '11m-landing-craft', '12m-landing-craft']} />
+  <CompanyAdvantages items={productAdvantageRows} title="Product Advantages" layout="rows" />
+  <CompanyIntro groups={introGroups} />
+  <Faq items={faqs} />
+  <VideoBlock title="Introduction Video" id="video" video="2R_AaiJg5Rc" videoTitle="Poseidon Landing Craft Introduction Video" thumb="https://i.ytimg.com/vi/2R_AaiJg5Rc/hqdefault.jpg" />
+  <RelatedProducts items={relatedProductItems} />
   <Fragment slot="body-end">
   <script is:inline src="/scripts/nav.js" defer></script>
   <script is:inline src="/scripts/form.js" defer></script>

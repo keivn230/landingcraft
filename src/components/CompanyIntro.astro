@@ -1,24 +1,23 @@
 ---
-import { companyIntroGroups } from '../data/company';
-
 interface Props {
   title?: string;
   id?: string;
+  groups?: Record<string, any>;
 }
-
-const { title = 'Company Introduction', id } = Astro.props;
+const { title = "Company Introduction", id = "", groups = {} } = Astro.props;
+const props = { title, id, groups };
 ---
 <section class="section" builder-data-element="section" id={id}>
   <div class="container" builder-data-element="container">
     <h2 class="section__title" builder-data-element="heading">{title}</h2>
     <div class="company-intro__groups" builder-data-element="div">
-      {companyIntroGroups.map((group) => (
+      {((props.groups ?? []) as any[]).map((group) => (
         <div class="company-intro__group" builder-data-element="div">
           <h3 class="company-intro__title" builder-data-element="heading">{group.title}</h3>
           <div class="company-intro__grid" builder-data-element="div">
-            {group.images.map((img) => (
+            {((group.images ?? []) as any[]).map((img) => (
               <div class="company-intro__item" builder-data-element="div">
-                <img src={`/uploads/${img.src}`} alt={img.alt} loading="lazy" builder-data-element="image" />
+                <img class="company-intro__image" builder-data-element="image" src={img.src} alt={img.alt} loading="lazy" />
               </div>
             ))}
           </div>

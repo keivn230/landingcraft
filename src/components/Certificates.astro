@@ -1,21 +1,19 @@
 ---
-import '../styles/generated/framework.css';
-import { certificates } from '../data/company';
-
 interface Props {
   title?: string;
   id?: string;
+  items?: Record<string, any>;
 }
-
-const { title = 'Our Certificates', id } = Astro.props;
+const { title = "Our Certificates", id = "", items = {} } = Astro.props;
+const props = { title, id, items };
 ---
 <section class="section section--tight" builder-data-element="section" id={id}>
   <div class="container" builder-data-element="container">
     <h2 class="section__title" builder-data-element="heading">{title}</h2>
     <div class="certificates__grid" builder-data-element="div">
-      {certificates.map((c) => (
-        <div class="certificate">
-          <img src={`/uploads/${c.src}`} alt={c.alt} loading="lazy" />
+      {((props.items ?? []) as any[]).map((c) => (
+        <div class="certificate" builder-data-element="div">
+          <img class="certificate__image" builder-data-element="image" src={c.src} alt={c.alt} loading="lazy" />
         </div>
       ))}
     </div>

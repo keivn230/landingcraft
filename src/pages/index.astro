@@ -7,6 +7,7 @@ import BlogCard from '../components/BlogCard.astro';
 import '../styles/generated/templates/tpl-mxsecpq5-1.css';
 import VideoFacade from '../components/VideoFacade.astro';
 import { models } from '../data/site';
+import { certificates as companyCertificates } from '../data/company';
 
 const aboutPoints = [
   { title: 'Marine-Grade 5083 Aluminum:', text: '5083-H116 alloy gives high strength, excellent corrosion resistance and low maintenance in seawater.' },
@@ -36,6 +37,11 @@ const blogs = [
   { slug: 'aluminum-landing-craft-for-fisheries-and-aquaculture', title: 'Aluminum Landing Craft for Fisheries and Aquaculture', image: 'unpainted-aluminum-landing-craft-with-wheelhouse-running-at-speed-along-a-forested-coast.webp' },
   { slug: 'aluminum-landing-craft-for-construction-and-work-support', title: 'Aluminum Landing Craft for Construction and Work Support', image: 'grey-landing-craft-with-flybridge-loading-at-a-coastal-construction-site.webp' },
 ];
+
+const advantageCards = advantages.map((a) => ({ ...a, image: '/uploads/' + a.image }));
+const certificateItems = companyCertificates.map((c) => ({ ...c, src: '/uploads/' + c.src }));
+const homeModels = models.slice(0, 8).map((m) => ({ ...m, image: '/uploads/' + m.image }));
+const homeBlogs = blogs.map((b) => ({ ...b, image: '/uploads/' + b.image }));
 ---
 <Base
   title="Aluminum Landing Craft Manufacturer in China | Poseidon Boat"
@@ -83,16 +89,14 @@ const blogs = [
     <div class="container" builder-data-element="container">
       <h2 class="section__title" builder-data-element="heading">Our Landing Craft Models</h2>
       <div class="models__grid" builder-data-element="div">
-        {models.slice(0, 8).map((m) => (
-          <ModelCard title={m.name} image={`/uploads/${m.image}`} length={m.length} beam={m.beam} payload={m.payload} />
+        {((homeModels ?? []) as any[]).map((m) => (
+          <ModelCard title={m.name} image={m.image} length={m.length} beam={m.beam} payload={m.payload} />
         ))}
       </div>
     </div>
   </section>
-
-  <CompanyAdvantages items={advantages} id="advantages" />
-
-  <Certificates id="certificates" />
+  <CompanyAdvantages items={advantageCards} id="advantages" />
+  <Certificates id="certificates" items={certificateItems} />
 
   <section class="section section--tight" builder-data-element="section" id="partners">
     <div class="container" builder-data-element="container">
@@ -133,7 +137,7 @@ const blogs = [
   <section class="section section--tight" builder-data-element="section" id="video">
     <div class="container" builder-data-element="container">
       <h2 class="section__title" builder-data-element="heading">Factory Video</h2>
-      <VideoFacade video="2R_AaiJg5Rc" title="Poseidon Landing Craft Factory Video" />
+      <VideoFacade video="2R_AaiJg5Rc" title="Poseidon Landing Craft Factory Video" thumb="https://i.ytimg.com/vi/2R_AaiJg5Rc/hqdefault.jpg" />
     </div>
   </section>
 
@@ -141,8 +145,8 @@ const blogs = [
     <div class="container" builder-data-element="container">
       <h2 class="section__title" builder-data-element="heading">Recent Blogs</h2>
       <div class="blogs__grid" builder-data-element="div">
-        {blogs.map((b) => (
-          <BlogCard title={b.title} image={`/uploads/${b.image}`} />
+        {((homeBlogs ?? []) as any[]).map((b) => (
+          <BlogCard title={b.title} image={b.image} />
         ))}
       </div>
     </div>

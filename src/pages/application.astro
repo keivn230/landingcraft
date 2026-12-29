@@ -1,16 +1,20 @@
 ---
 import '../styles/generated/reset.css';
 import Base from '../layouts/Base.astro';
+import ApplicationsMenu from '../components/ApplicationsMenu.astro';
 import ModelCard from '../components/ModelCard.astro';
+import RelatedProducts from '../components/RelatedProducts.astro';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
 import '../styles/generated/templates/tpl-mxsecpq5-1.css';
 import InterFontSnippet from '../components/snippets/InterFontSnippet.astro';
 import StructuredDataApplicationSnippet from '../components/snippets/StructuredDataApplicationSnippet.astro';
-import ApplicationsMenu from '../components/ApplicationsMenu.astro';
-import RelatedProducts from '../components/RelatedProducts.astro';
 import { models } from '../data/site';
 import { applicationFeatures } from '../data/company';
+import { applicationMenu } from '../data/appDetails';
+
+const applicationModelCards = models.map((m) => ({ ...m, image: '/uploads/' + m.image }));
+const relatedApplicationItems = ['10m-landing-craft', '18m-landing-craft', '14m-landing-craft', '12m-landing-craft'].map((slug) => models.find((m) => m.slug === slug)).filter((m): m is (typeof models)[number] => Boolean(m)).map((m) => ({ name: m.name, image: '/uploads/' + m.image }));
 ---
 <Base title="Commercial Landing Craft Applications | Poseidon Boat" description="Built from marine-grade 5083 aluminum, our commercial landing craft are designed for demanding work on the water." siteName="Poseidon Boat" canonical="https://poseidonlandingcraft.com/application" lang="en-us">
   <Fragment slot="head">
@@ -49,11 +53,11 @@ import { applicationFeatures } from '../data/company';
       <aside class="products-aside" builder-data-element="div">
         <h2 class="group-heading" builder-data-element="heading">Applications</h2>
         <p class="products-aside__desc" builder-data-element="text">Hull size, layout and equipment can be customized to your requirements.</p>
-        <ApplicationsMenu />
+        <ApplicationsMenu items={applicationMenu} />
       </aside>
       <div class="models__grid models__grid--3col" builder-data-element="div">
-        {models.map((m) => (
-          <ModelCard title={m.name} image={`/uploads/${m.image}`} length={m.length} beam={m.beam} payload={m.payload} />
+        {((applicationModelCards ?? []) as any[]).map((m) => (
+          <ModelCard title={m.name} image={m.image} length={m.length} beam={m.beam} payload={m.payload} />
         ))}
       </div>
     </div>
@@ -71,7 +75,7 @@ import { applicationFeatures } from '../data/company';
       </div>
     </div>
   </section>
-  <RelatedProducts slugs={['10m-landing-craft', '18m-landing-craft', '14m-landing-craft', '12m-landing-craft']} />
+  <RelatedProducts items={relatedApplicationItems} />
   <Fragment slot="body-end">
   <script is:inline src="/scripts/nav.js" defer></script>
   <script is:inline src="/scripts/form.js" defer></script>

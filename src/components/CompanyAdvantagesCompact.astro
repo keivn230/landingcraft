@@ -1,0 +1,25 @@
+---
+interface Props {
+  items?: Record<string, any>;
+  title?: string;
+  id?: string;
+}
+const { items = {}, title = "Company Advantages", id = "" } = Astro.props;
+const props = { items, title, id };
+---
+<section class="section advantage--compact" builder-data-element="section" id={id}>
+  <div class="container" builder-data-element="container">
+    <h2 class="section__title" builder-data-element="heading">{title}</h2>
+    <div class="advantages__grid" builder-data-element="div" cond="{&quot;mode&quot;:&quot;custom&quot;,&quot;expr&quot;:&quot;props.layout !== 'rows'&quot;}">
+      {((props.items ?? []) as any[]).map((a) => (
+        <article class="advantage" builder-data-element="div">
+          <div class="advantage__media" builder-data-element="div">
+            <img class="advantage__image" builder-data-element="image" src={a.image} alt={a.alt} loading="lazy" />
+          </div>
+          <h3 class="advantage__title" builder-data-element="heading">{a.title}</h3>
+          <p class="advantage__text" builder-data-element="text">{a.text}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

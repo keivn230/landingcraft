@@ -1,25 +1,22 @@
 ---
-import type { Advantage } from '../data/company';
-
 interface Props {
-  items: Advantage[];
+  items?: Record<string, any>;
   title?: string;
   id?: string;
-  layout?: 'cards' | 'rows';
-  variant?: 'default' | 'compact';
+  layout?: string;
 }
-
-const { items, title = 'Company Advantages', id, layout = 'cards', variant = 'default' } = Astro.props;
+const { items = {}, title = "Company Advantages", id = "", layout = "cards" } = Astro.props;
+const props = { items, title, id, layout };
 ---
-<section class:list={['section', { 'advantage--compact': variant === 'compact' }]} builder-data-element="section" id={id}>
+<section class="section" builder-data-element="section" id={id}>
   <div class="container" builder-data-element="container">
     <h2 class="section__title" builder-data-element="heading">{title}</h2>
-    {layout === 'rows' ? (
+    {(props.layout === 'rows') && (
       <div class="advantage-rows" builder-data-element="div">
-        {items.map((a) => (
+        {((props.items ?? []) as any[]).map((a) => (
           <div class="advantage-row" builder-data-element="div">
             <div class="advantage-row__media" builder-data-element="div">
-              <img src={`/uploads/${a.image}`} alt={a.alt} loading="lazy" builder-data-element="image" />
+              <img class="advantage-row__image" builder-data-element="image" src={a.image} alt={a.alt} loading="lazy" />
             </div>
             <div class="advantage-row__body" builder-data-element="div">
               <h3 class="advantage-row__title" builder-data-element="heading">{a.title}</h3>
@@ -28,15 +25,16 @@ const { items, title = 'Company Advantages', id, layout = 'cards', variant = 'de
           </div>
         ))}
       </div>
-    ) : (
-      <div class="advantages__grid">
-        {items.map((a) => (
-          <article class="advantage">
-            <div class="advantage__media">
-              <img src={`/uploads/${a.image}`} alt={a.alt} loading="lazy" />
+    )}
+    {(props.layout !== 'rows') && (
+      <div class="advantages__grid" builder-data-element="div">
+        {((props.items ?? []) as any[]).map((a) => (
+          <article class="advantage" builder-data-element="div">
+            <div class="advantage__media" builder-data-element="div">
+              <img class="advantage__image" builder-data-element="image" src={a.image} alt={a.alt} loading="lazy" />
             </div>
-            <h3 class="advantage__title">{a.title}</h3>
-            <p class="advantage__text">{a.text}</p>
+            <h3 class="advantage__title" builder-data-element="heading">{a.title}</h3>
+            <p class="advantage__text" builder-data-element="text">{a.text}</p>
           </article>
         ))}
       </div>
