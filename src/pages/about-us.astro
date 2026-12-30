@@ -15,7 +15,7 @@ import _img_aluminum_landing_craft_b_qldc2y from '../../public/uploads/aluminum-
 
 const aboutAdvantageCards = aboutAdvantages.map((a) => ({ ...a, image: '/uploads/' + a.image }));
 ---
-<Base title="About Us: Aluminum Landing Craft Manufacturer | Poseidon Boat" description="Poseidon Landing Craft builds 7.9–21 m aluminum landing craft in Qingdao, China. 14 years’ experience, 100+ certified welders, 200+ delivered to 30+ countries." siteName="Poseidon Boat" lang="en-US" image="https://poseidonlandingcraft.com/uploads/poseidon-aluminum-landing-craft.webp">
+<Base title="About Poseidon Boat: Aluminum Landing Craft Manufacturer" description="Poseidon Landing Craft builds 7.9–21 m aluminum landing craft in Qingdao, China. 14 years’ experience, 100+ certified welders, 200+ delivered to 30+ countries." siteName="Poseidon Boat" lang="en-US" image="https://poseidonlandingcraft.com/uploads/poseidon-aluminum-landing-craft.webp">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </Fragment>
@@ -102,6 +102,10 @@ const aboutAdvantageCards = aboutAdvantages.map((a) => ({ ...a, image: '/uploads
   </section>
 
   <Faq items={faqs} />
+  <Fragment slot="body-end">
+  <InquiryFormPopup />
+  <script is:inline src="/scripts/popup.js" defer></script>
+  </Fragment>
 </Base>
 
 <script>

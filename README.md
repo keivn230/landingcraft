@@ -19,11 +19,17 @@ version to keep.
 it and `npm run build` still produces the same output — you would just lose
 visual editing. Keep it in version control.
 
-## Deployment (Cloudflare Pages)
+## Deployment (Cloudflare Workers)
 
-- Build command: `npm run build` · Output directory: `dist`
-- `functions/api/inquiry.js` handles the inquiry forms (`POST /api/inquiry`).
-  Set these environment variables in Cloudflare Pages (Settings → Environment variables):
+- `wrangler.jsonc` serves `./dist` with `not_found_handling: "404-page"` and
+  `html_handling: "force-trailing-slash"` — every canonical URL, internal link
+  and old WordPress URL ends in a slash, so no page answers its own address
+  with a redirect.
+- Build command: `npm run build` · Deploy command: `npx wrangler deploy`
+- Both inquiry forms — the site-wide `inquiry-modal` popup (`form-g7x8u5`) and
+  the `/contact-us` inline form (`contact-page-form`) — are registered in
+  `site.sitereal` forms (`post: external`) and post to `/api/inquiry`, handled
+  by `functions/api/inquiry.js`. Set these environment variables in Cloudflare:
   - `RESEND_API_KEY` — Resend API key for email delivery
   - `INQUIRY_TO` — destination inbox (default `info@sdposeidon.com`)
   - `INQUIRY_FROM` — verified sender, e.g. `Poseidon Website <website@poseidonlandingcraft.com>`

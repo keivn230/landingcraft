@@ -4326,15 +4326,6 @@
           ],
           "name": "site footer",
           "id": "footer-mxzorv9m-3703"
-        },
-        {
-          "id": "r-code-454",
-          "tag": "astro-code",
-          "attrs": {
-            "builder-data-element": "code"
-          },
-          "children": [],
-          "html": "<InquiryFormPopup />"
         }
       ],
       "stylesheets": [
@@ -4971,7 +4962,7 @@
     "forms": [
       {
         "id": "form-g7x8u5",
-        "name": "site footer form",
+        "name": "inquiry modal form",
         "on": true,
         "post": "external",
         "actions": [
@@ -8084,7 +8075,7 @@
     },
     "about-us": {
       "route": "about-us",
-      "title": "About Us: Aluminum Landing Craft Manufacturer | Poseidon Boat",
+      "title": "About Poseidon Boat: Aluminum Landing Craft Manufacturer",
       "root": [
         {
           "id": "r-section-ni",
@@ -12587,16 +12578,16 @@
     "src/entries/products/commercial-landing-craft.json": "7b2e9d01c3136d21",
     "src/entries/products/landing-craft-work-boat.json": "511bb9bf2c1a487a",
     "src/entries/products/small-landing-craft.json": "2299079ed0acb2ba",
-    "src/layouts/Base.astro": "cbe2d9578d88690c*b764e612d91c211d",
+    "src/layouts/Base.astro": "bed105c44a2e8c5d*614115462bbafe30",
     "src/layouts/NotFound.astro": "b5da293840b4c942",
     "src/pages/[...blogEntry].astro": "015480ef8d6a7c8f",
     "src/pages/404.astro": "094460e66c7cd074*2fa0a2f924806a5b",
-    "src/pages/about-us.astro": "18b0872741531902*8d5caf4f8adf4a81",
+    "src/pages/about-us.astro": "a0fc72f243927e9b*0dce081ca5f6d026",
     "src/pages/application.astro": "03a10de27f3c70e0",
     "src/pages/application/[...applicationEntry].astro": "c98663b47c5a4157",
     "src/pages/blogs/index.astro": "76459cd5ed41c409",
     "src/pages/contact-us.astro": "1174ca024fcb940d",
-    "src/pages/index.astro": "ee9d70c6a34d6840*5f6810e4b0bb19ee",
+    "src/pages/index.astro": "332bfc4d911442b4*5f6810e4b0bb19ee",
     "src/pages/privacy-policy.astro": "9d16ae5ba0abb191",
     "src/pages/product/[...productEntry].astro": "a8b6c70504d85f8a",
     "src/pages/products/[...productsEntry].astro": "5ae355a54cc580f8",

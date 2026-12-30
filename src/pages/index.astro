@@ -158,4 +158,8 @@ const homeBlogs = blogs.map((b) => ({ ...b, image: '/uploads/' + b.image }));
       </div>
     </div>
   </section>
+  <Fragment slot="body-end">
+  <InquiryFormPopup />
+  <script is:inline src="/scripts/popup.js" defer></script>
+  </Fragment>
 </Base>
