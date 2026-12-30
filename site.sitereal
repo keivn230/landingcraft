@@ -9801,7 +9801,7 @@
                     {
                       "id": "h1-mxsevdlq-9131",
                       "tag": "h1",
-                      "text": "Aluminum Landing Craft Manufacturer — Built to Order from 7.9 to 21 m",
+                      "text": "Aluminum Landing Craft Manufacturer ",
                       "classes": [
                         "hero__title"
                       ],
@@ -12356,7 +12356,7 @@
     "src/pages/application/[...applicationEntry].astro": "aceabc44f494d1db",
     "src/pages/blogs/index.astro": "8e38c43facdcc633",
     "src/pages/contact-us.astro": "24a606558d4d2b2f",
-    "src/pages/index.astro": "332bfc4d911442b4*bf1a7b82a4028091",
+    "src/pages/index.astro": "6bdcb3fb29882f28*926e72fd994a5711",
     "src/pages/privacy-policy.astro": "c1b0d7ef5ea9e6b5",
     "src/pages/product/[...productEntry].astro": "5501cf494f7d7f2e",
     "src/pages/products/[...productsEntry].astro": "7083530422a606a1",
