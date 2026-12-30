@@ -91,7 +91,18 @@
       ]
     }
   },
-  "addons": {},
+  "addons": {
+    "forms": true,
+    "popups": true,
+    "consent": true,
+    "carousel": true,
+    "search": true,
+    "social": false,
+    "shop": false,
+    "lenis": false,
+    "gsap": true,
+    "database": false
+  },
   "framework": {
     "enabled": true,
     "config": {
