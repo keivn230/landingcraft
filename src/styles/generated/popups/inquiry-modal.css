@@ -46,6 +46,7 @@
 .inquiry-modal__field-label {
   color: var(--heading-color);
   font-size: var(--text-s);
+  font-weight: 700;
 }
 
 .inquiry-modal__field-input {

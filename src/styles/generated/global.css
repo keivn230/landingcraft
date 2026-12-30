@@ -1124,6 +1124,7 @@
 .contact-form__field label {
   color: var(--heading-color);
   font-size: var(--text-s);
+  font-weight: 700;
 }
 
 .contact-form__field input {

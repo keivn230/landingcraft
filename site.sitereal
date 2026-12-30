@@ -62,7 +62,7 @@
           "id": "hdr-font-preload",
           "path": "/*",
           "name": "Link",
-          "value": "</fonts/inter-var.woff2>; rel=preload; as=font; type=\"font/woff2\"; crossorigin"
+          "value": "</fonts/inter/400.woff2>; rel=preload; as=font; type=\"font/woff2\"; crossorigin"
         },
         {
           "id": "hdr-uploads-cache",
@@ -176,7 +176,7 @@
       "textColor": "var(--base-400)",
       "textWeight": 400,
       "textLineHeight": "1.6",
-      "headingWeight": 400,
+      "headingWeight": 700,
       "headingLineHeight": "1.1",
       "headingColor": "var(--base-400)",
       "spaceMinSize": 16,
@@ -199,7 +199,9 @@
       "elementStyles": {},
       "buttons": {
         "baseClass": "btn",
-        "tokens": {},
+        "tokens": {
+          "font-weight": "700"
+        },
         "variants": [
           {
             "id": "primary",
@@ -1030,7 +1032,7 @@
         },
         {
           "selector": ".contact-form__field label",
-          "css": "color: var(--heading-color);\nfont-size: var(--text-s);"
+          "css": "color: var(--heading-color);\nfont-size: var(--text-s);\nfont-weight: 700;"
         },
         {
           "selector": ".contact-form__field input",
@@ -1283,7 +1285,18 @@
       ]
     }
   ],
-  "fonts": [],
+  "fonts": [
+    {
+      "family": "Inter",
+      "slug": "inter",
+      "weights": [
+        "400",
+        "700"
+      ],
+      "files": 2,
+      "custom": true
+    }
+  ],
   "icons": [],
   "components": [
     {
@@ -4254,7 +4267,7 @@
             },
             {
               "selector": ".site-header__link",
-              "css": "padding: var(--space-xxs) var(--space-xs);\ntext-decoration: none;\ncolor: var(--white);\nfont-size: var(--h6);\n\n\nborder-radius: 0;\n\n@media (max-width: 900px) {\ncolor: var(--text-color);\n}"
+              "css": "padding: var(--space-xxs) var(--space-xs);\ntext-decoration: none;\ncolor: var(--white);\nfont-size: var(--h6);\nfont-weight: 700;\n\n\nborder-radius: 0;\n\n@media (max-width: 900px) {\ncolor: var(--text-color);\n}"
             },
             {
               "selector": ".site-header__link:hover",
@@ -4761,7 +4774,7 @@
             },
             {
               "selector": ".inquiry-modal__field-label",
-              "css": "color: var(--heading-color);\nfont-size: var(--text-s);"
+              "css": "color: var(--heading-color);\nfont-size: var(--text-s);\nfont-weight: 700;"
             },
             {
               "selector": ".inquiry-modal__field-input",
@@ -12349,10 +12362,10 @@
     "src/pages/products/[...productsEntry].astro": "7083530422a606a1",
     "src/pages/products/index.astro": "d7a80c9fffbd780d",
     "src/pages/thank-you.astro": "3141e593dd708266*ea8e5494342b14f7",
-    "src/styles/generated/framework.css": "b32c96b0f76d726f",
-    "src/styles/generated/global.css": "c278a25a85a0e69a",
-    "src/styles/generated/popups/inquiry-modal.css": "7f57bd300a9136a9",
+    "src/styles/generated/framework.css": "552ef06a58f74684",
+    "src/styles/generated/global.css": "e83177cde93d0fc3",
+    "src/styles/generated/popups/inquiry-modal.css": "f03942a3a5e1e73d",
     "src/styles/generated/reset.css": "0d701446b73740b0",
-    "src/styles/generated/templates/tpl-mxsecpq5-1.css": "11dcac0766e37a50"
+    "src/styles/generated/templates/tpl-mxsecpq5-1.css": "dd5ef091be7850f9"
   }
 }
