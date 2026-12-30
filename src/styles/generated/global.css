@@ -5,10 +5,6 @@
   inline-size: 100%;
 }
 
-.center-lead {
-  max-inline-size: var(--content-width); margin-inline: auto; text-align: center;
-}
-
 .hero {
   padding-block: 0; padding-inline: 0; row-gap: 0;
 }
@@ -206,26 +202,6 @@
 
 .about__list-label {
   color: var(--text-color);
-}
-
-.about__actions {
-  display: flex; flex-wrap: wrap; gap: var(--space-s);
-}
-
-.about__grid--reverse .about__media {
-  order: 2;
-
-  @media (max-width: 1079px) {
-  order: 0;
-  }
-}
-
-.about__grid--reverse .about__body {
-  order: 1;
-
-  @media (max-width: 1079px) {
-  order: 0;
-  }
 }
 
 .models__grid {
@@ -521,16 +497,6 @@
   font-size: var(--text-m);
 }
 
-.video__frame {
-  display: block;
-  inline-size: 100%;
-  max-inline-size: none;
-  aspect-ratio: 16 / 9;
-  margin-inline: 0;
-  border: 0;
-  border-radius: 0;
-}
-
 .video-facade {
   inline-size: 100%;
   max-inline-size: none;
@@ -625,10 +591,6 @@
 
 .blog-card:hover .blog-card__title {
   color: var(--primary);
-}
-
-.blog-card__excerpt {
-  display: none;
 }
 
 .blog-card__image {
@@ -1023,19 +985,6 @@
   }
 }
 
-.figure-block {
-  max-inline-size: none;
-  margin-inline: 0;
-  overflow: hidden;
-  border-radius: var(--radius-m);
-}
-
-.figure-block img {
-  display: block;
-  inline-size: 100%;
-  block-size: auto;
-}
-
 .reviews {
   position: relative;
   display: grid;
@@ -1147,42 +1096,6 @@
   opacity: 1;
 }
 
-.contact-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-m) var(--space-l);
-
-  @media (max-width: 1079px) {
-  grid-template-columns: 1fr;
-  }
-}
-
-.contact-card {
-  padding: 0;
-  text-align: start;
-  background: transparent;
-  border-radius: 0;
-}
-
-.contact-card__label {
-  margin-block-end: var(--space-xxs);
-  color: var(--heading-color);
-  font-size: var(--h6);
-}
-
-.contact-card__value {
-  margin: 0;
-  color: var(--text-color);
-}
-
-.contact-card__value a {
-  color: var(--text-color); text-decoration: none;
-}
-
-.contact-card__value a:hover {
-  color: var(--primary);
-}
-
 .contact-form-wrap {
   max-inline-size: var(--content-width);
   margin-block-start: var(--space-xxl);
@@ -1260,29 +1173,6 @@
 
 .contact-form__submit {
   justify-self: start;
-}
-
-.feature-card {
-  display: grid;
-  gap: var(--space-xs);
-  padding: var(--space-m);
-  background: var(--white);
-  border: var(--border);
-  border-radius: var(--radius-m);
-}
-
-.feature-card__icon {
-  color: var(--primary);
-}
-
-.feature-card__title {
-  color: var(--heading-color);
-  font-size: var(--h6);
-}
-
-.feature-card__text {
-  margin: 0;
-  color: var(--text-color);
 }
 
 .detail-hero__actions {

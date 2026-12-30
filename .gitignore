@@ -23,6 +23,7 @@ pnpm-debug.log*
 
 # sitereal engine state (one machine, one run)
 .sitereal/
+site.sitereal.bak
 
 # AI assistant setup (where sitereal is on this computer; each machine writes its own)
 .mcp.json

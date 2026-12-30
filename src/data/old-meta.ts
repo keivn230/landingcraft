@@ -1,13 +1,13 @@
 // Meta descriptions mirrored from the original poseidonlandingcraft.com pages.
 export const metaDescriptions: Record<string, string> = {
   "10m-landing-craft": "10m (33ft) aluminum landing craft with enclosed cabin: 4-ton payload, 3 m beam, 0.4 m draft, twin outboards and wide bow ramp. Welded 5083 hull, built in China.",
-  "11m-landing-craft": "11m (36ft) wide-body aluminum landing craft with 5-seat wheelhouse and bathroom: 5–6 ton payload, 4 m beam, 0.31 m draft. Welded 5083 hull from our China factory.",
+  "11m-landing-craft": "11m (36ft) wide-body aluminum landing craft with 5-seat wheelhouse and bathroom: 5–6 ton payload, 4 m beam, 0.31 m draft. Welded 5083 hull from China factory.",
   "12m-landing-craft": "12m (39ft) aluminum landing craft with flybridge wheelhouse and bathroom: 6-ton payload, up to 25 knots on three 200 hp outboards. Built to order in China.",
-  "14m-landing-craft": "14m (46ft) welded aluminum transport landing craft: 8–10 ton payload for two trucks, flybridge helm, 5 m beam and 0.7 m draft. Custom-built in China. Get a quote.",
+  "14m-landing-craft": "14m (46ft) welded aluminum transport landing craft: 8–10 ton payload for two trucks, flybridge helm, 5 m beam and 0.7 m draft. Custom-built in China.",
   "15m-landing-craft": "15m (49ft) heavy-duty aluminum landing craft with 5 m beam, 4 m wide bow ramp and 5–10 ton payload for vehicles and machinery. Built to order in China.",
   "18-meter-all-purpose-landing-craft": "Why the 18-meter aluminum landing craft is so versatile: size and payload balance, 37-knot top speed, a convertible deck, 0.55 m draft for beaching and scale.",
   "18m-landing-craft": "18m (59ft) multi-purpose aluminum landing craft: 15-ton payload, open deck, wide bow and cabin for cargo, crew transfer or diving. 3-year hull warranty.",
-  "21m-cargo-landing-craft": "21m (69ft) aluminum landing craft with 20-ton payload, 5 m beam and reinforced 5083 hull for coastal logistics, vehicles and research gear. 3-year hull warranty.",
+  "21m-cargo-landing-craft": "21m (69ft) aluminum landing craft with 20-ton payload, 5 m beam and 5083 hull for coastal logistics, vehicles and research gear. 3-year hull warranty.",
   "21m-passenger-landing-craft": "21m (69ft) aluminum passenger and cargo landing craft: 6 m beam, 25–30 ton payload or up to 100 seats for coastal ferry runs. 3-year hull warranty. Get a quote.",
   "7-9m-landing-craft": "7.9m (26ft) aluminum landing craft with steering wheelhouse: 1-ton payload, 0.35 m draft, 6 mm 5083 bottom and wide bow ramp. Built to order in China.",
   "9m-landing-craft": "9m (30ft) center-console aluminum landing craft: 3-ton payload, 2.45 m beam, 6 mm 5083 bottom, wide bow ramp and 300–500 hp. Welded in our China factory.",
@@ -47,7 +47,7 @@ export const metaDescriptions: Record<string, string> = {
   "manufacturing-process-for-landing-craft": "How aluminum landing craft are built: design and approval, 5083 material checks, CNC cutting, CCS-qualified welding, sectional assembly, outfitting and trials.",
   "marine-grade-aluminum-materials": "Learn how marine-grade aluminum alloys such as 5083, 5086 and 6061 give landing craft high strength, low weight and strong corrosion resistance.",
   "multi-purpose-heavy-duty-landing-craft": "What makes a multi-purpose heavy-duty landing craft: RoRo transport, crew transfer and deck cranes in one aluminum hull for marine engineering and logistics.",
-  "multi-purpose-landing-craft": "Multi-purpose aluminum landing craft with modular decks that switch between cargo, passenger, dive and work roles, so one 5083 aluminum hull covers several jobs.",
+  "multi-purpose-landing-craft": "Multi-purpose aluminum landing craft with modular decks that switch between cargo, passenger, dive and work roles, so one 5083 hull covers several jobs.",
   "multiple-uses-of-landing-craft": "Six commercial uses of landing craft: aquaculture, cargo supply, construction support, crew transport, disaster relief and multi-purpose tourism work.",
   "passenger-and-crew-transfer-landing-craft": "Passenger and crew transfer landing craft with an enclosed cabin, side boarding doors and a wide bow ramp. 5083 aluminum hull built for fast, stable transfers.",
   "passenger-landing-craft": "Passenger landing craft for island shuttles and tours: direct beach boarding, safety features, capacity by size, regulations and cost versus building piers.",
@@ -66,15 +66,15 @@ export const metaDescriptions: Record<string, string> = {
 
 /** Old page <title> values for product detail pages (distinct from the on-page h1). */
 export const seoTitles: Record<string, string> = {
-  "7-9m-landing-craft": "7.9m (26ft) Aluminum Wheelhouse Landing Craft | Poseidon Boat",
-  "9m-landing-craft": "9m (30ft) Center Console Aluminum Landing Craft | Poseidon Boat",
+  "7-9m-landing-craft": "7.9m (26ft) Wheelhouse Landing Craft | Poseidon Boat",
+  "9m-landing-craft": "9m (30ft) Center Console Landing Craft | Poseidon Boat",
   "10m-landing-craft": "10m (33ft) Aluminum Landing Craft with Cabin | Poseidon Boat",
   "11m-landing-craft": "11m (36ft) Aluminum Landing Craft with Cabin | Poseidon Boat",
   "12m-landing-craft": "12m (39ft) Flybridge Aluminum Landing Craft | Poseidon Boat",
-  "14m-landing-craft": "14m (46ft) Welded Aluminum Transport Landing Craft | Poseidon Boat",
+  "14m-landing-craft": "14m (46ft) Welded Aluminum Landing Craft | Poseidon Boat",
   "15m-landing-craft": "15m (49ft) Heavy-Duty Aluminum Landing Craft | Poseidon Boat",
-  "18m-landing-craft": "18m (59ft) Multi-Purpose Aluminum Landing Craft | Poseidon Boat",
-  "21m-cargo-landing-craft": "21m (69ft) Aluminum Cargo Landing Craft, 20-Ton | Poseidon Boat",
+  "18m-landing-craft": "18m (59ft) Multi-Purpose Landing Craft | Poseidon Boat",
+  "21m-cargo-landing-craft": "21m (69ft) Aluminum Cargo Landing Craft | Poseidon Boat",
   "21m-passenger-landing-craft": "21m (69ft) Passenger & Cargo Landing Craft | Poseidon Boat",
 };
 

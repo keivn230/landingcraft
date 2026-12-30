@@ -158,9 +158,9 @@
   --heading-measure: none;
   --text-size: var(--text-m);
   --text-weight: 400;
-  --heading-weight: 700;
+  --heading-weight: 400;
   --font-primary: Inter, system-ui, sans-serif;
-  --font-heading: Inter, system-ui, sans-serif;
+  --font-heading: Inter;
   --border-width: 1px;
   --border-light: var(--neutral-200);
   --border-dark: var(--neutral-400);

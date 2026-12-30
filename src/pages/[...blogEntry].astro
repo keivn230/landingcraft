@@ -27,7 +27,6 @@ import '../styles/generated/global.css';
 import '../styles/generated/templates/tpl-mxsecpq5-1.css';
 import '../styles/generated/popups/inquiry-modal.css';
 import InquiryFormPopup from '../components/popups/InquiryFormPopup.astro';
-import InterFontSnippet from '../components/snippets/InterFontSnippet.astro';
 import { metaDescriptions, ogImageOverrides } from '../data/old-meta';
 const seoDescription = metaDescriptions[entry.id] || entry.title;
 const seoOgImage = ogImageOverrides[entry.id] || entry.image;
@@ -39,7 +38,6 @@ let blogEntries: Record<string, any>[] = blogEntriesData;
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:locale" content="en_US" />
     <meta name="author" content="Poseidon Boat" />
-    <InterFontSnippet />
   </Fragment>
   <section class="page-hero page-hero--crumb" builder-data-element="section">
     <div class="container page-hero__inner" builder-data-element="container">

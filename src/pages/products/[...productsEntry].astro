@@ -37,7 +37,6 @@ import '../../styles/generated/global.css';
 import '../../styles/generated/templates/tpl-mxsecpq5-1.css';
 import '../../styles/generated/popups/inquiry-modal.css';
 import InquiryFormPopup from '../../components/popups/InquiryFormPopup.astro';
-import InterFontSnippet from '../../components/snippets/InterFontSnippet.astro';
 import { models, modelGroups } from '../../data/site';
 import { faqs, companyIntroGroups, videoId } from '../../data/company';
 import { metaDescriptions } from '../../data/old-meta';
@@ -50,7 +49,7 @@ const productGroupLinks = [
   { name: modelGroups[3], href: '/products/commercial-landing-craft/' },
 ];
 const introGroups = companyIntroGroups.map((g) => ({ ...g, images: g.images.map((img) => ({ ...img, src: '/uploads/' + img.src })) }));
-const categoryAdvantages = (entry.advantages || []).map((a: any) => ({ title: a.title, text: a.text, image: '/uploads/' + a.image, alt: a.alt || '' }));
+const categoryAdvantages = (entry.advantages || []).map((a: any) => ({ title: a.title, text: a.text, image: a.image && a.image.startsWith('/uploads/') ? a.image : '/uploads/' + a.image, alt: a.alt || a.title }));
 const relatedProducts = (entry.related || []).map((id: string) => models.find((m) => m.slug === id)).filter((m): m is (typeof models)[number] => Boolean(m)).map((m) => ({ name: m.name, image: '/uploads/' + m.image, href: '/product/' + m.slug + '/' }));
 const seoDescription = metaDescriptions[entry.id] || entry.title;
 ---
@@ -59,7 +58,6 @@ const seoDescription = metaDescriptions[entry.id] || entry.title;
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:locale" content="en_US" />
     <meta name="author" content="Poseidon Boat" />
-    <InterFontSnippet />
   </Fragment>
   <section class="page-hero" builder-data-element="section">
     <div class="container page-hero__inner" builder-data-element="container">

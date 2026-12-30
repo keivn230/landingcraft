@@ -59,6 +59,12 @@
           "value": "camera=(), microphone=(), geolocation=()"
         },
         {
+          "id": "hdr-font-preload",
+          "path": "/*",
+          "name": "Link",
+          "value": "</fonts/inter-var.woff2>; rel=preload; as=font; type=\"font/woff2\"; crossorigin"
+        },
+        {
           "id": "hdr-uploads-cache",
           "path": "/uploads/*",
           "name": "Cache-Control",
@@ -164,13 +170,13 @@
       "headingMaxRatio": 1.333,
       "sizeOverrides": {},
       "colorOverrides": {},
-      "headingFont": "Inter, system-ui, sans-serif",
+      "headingFont": "Inter",
       "textFont": "Inter, system-ui, sans-serif",
       "textSize": "var(--text-m)",
       "textColor": "var(--base-400)",
       "textWeight": 400,
       "textLineHeight": "1.6",
-      "headingWeight": 700,
+      "headingWeight": 400,
       "headingLineHeight": "1.1",
       "headingColor": "var(--base-400)",
       "spaceMinSize": 16,
@@ -443,10 +449,6 @@
           "css": "inline-size: 100%;"
         },
         {
-          "selector": ".center-lead",
-          "css": "max-inline-size: var(--content-width); margin-inline: auto; text-align: center;"
-        },
-        {
           "selector": ".hero",
           "css": "padding-block: 0; padding-inline: 0; row-gap: 0;"
         },
@@ -545,18 +547,6 @@
         {
           "selector": ".about__list-label",
           "css": "color: var(--text-color);"
-        },
-        {
-          "selector": ".about__actions",
-          "css": "display: flex; flex-wrap: wrap; gap: var(--space-s);"
-        },
-        {
-          "selector": ".about__grid--reverse .about__media",
-          "css": "order: 2;\n\n@media (max-width: 1079px) {\norder: 0;\n}"
-        },
-        {
-          "selector": ".about__grid--reverse .about__body",
-          "css": "order: 1;\n\n@media (max-width: 1079px) {\norder: 0;\n}"
         },
         {
           "selector": ".models__grid",
@@ -711,10 +701,6 @@
           "css": "color: var(--white);\nfont-size: var(--text-m);"
         },
         {
-          "selector": ".video__frame",
-          "css": "display: block;\ninline-size: 100%;\nmax-inline-size: none;\naspect-ratio: 16 / 9;\nmargin-inline: 0;\nborder: 0;\nborder-radius: 0;"
-        },
-        {
           "selector": ".video-facade",
           "css": "inline-size: 100%;\nmax-inline-size: none;\nmargin-inline: 0;\naspect-ratio: 16 / 9;\noverflow: hidden;\nborder-radius: 0;\nbackground: var(--black);"
         },
@@ -765,10 +751,6 @@
         {
           "selector": ".blog-card:hover .blog-card__title",
           "css": "color: var(--primary);"
-        },
-        {
-          "selector": ".blog-card__excerpt",
-          "css": "display: none;"
         },
         {
           "selector": ".blog-card__image",
@@ -979,14 +961,6 @@
           "css": "display: inline;\npadding: 0;\ncolor: var(--text-color);\nfont-size: var(--text-m);\n\nborder: 0;\nborder-radius: 0;\nbackground: transparent;\n\n&:hover,\n&--current {\nbackground: transparent;\nborder-color: transparent;\ncolor: var(--primary);\n}"
         },
         {
-          "selector": ".figure-block",
-          "css": "max-inline-size: none;\nmargin-inline: 0;\noverflow: hidden;\nborder-radius: var(--radius-m);"
-        },
-        {
-          "selector": ".figure-block img",
-          "css": "display: block;\ninline-size: 100%;\nblock-size: auto;"
-        },
-        {
           "selector": ".reviews",
           "css": "position: relative;\ndisplay: grid;\ngap: 0;\nmin-block-size: 165px;"
         },
@@ -1039,30 +1013,6 @@
           "css": "opacity: 1;"
         },
         {
-          "selector": ".contact-grid",
-          "css": "display: grid;\ngrid-template-columns: repeat(3, minmax(0, 1fr));\ngap: var(--space-m) var(--space-l);\n\n@media (max-width: 1079px) {\ngrid-template-columns: 1fr;\n}"
-        },
-        {
-          "selector": ".contact-card",
-          "css": "padding: 0;\ntext-align: start;\nbackground: transparent;\nborder-radius: 0;"
-        },
-        {
-          "selector": ".contact-card__label",
-          "css": "margin-block-end: var(--space-xxs);\ncolor: var(--heading-color);\nfont-size: var(--h6);"
-        },
-        {
-          "selector": ".contact-card__value",
-          "css": "margin: 0;\ncolor: var(--text-color);"
-        },
-        {
-          "selector": ".contact-card__value a",
-          "css": "color: var(--text-color); text-decoration: none;"
-        },
-        {
-          "selector": ".contact-card__value a:hover",
-          "css": "color: var(--primary);"
-        },
-        {
           "selector": ".contact-form-wrap",
           "css": "max-inline-size: var(--content-width);\nmargin-block-start: var(--space-xxl);\nmargin-inline: auto;"
         },
@@ -1101,22 +1051,6 @@
         {
           "selector": ".contact-form__submit",
           "css": "justify-self: start;"
-        },
-        {
-          "selector": ".feature-card",
-          "css": "display: grid;\ngap: var(--space-xs);\npadding: var(--space-m);\nbackground: var(--white);\nborder: var(--border);\nborder-radius: var(--radius-m);"
-        },
-        {
-          "selector": ".feature-card__icon",
-          "css": "color: var(--primary);"
-        },
-        {
-          "selector": ".feature-card__title",
-          "css": "color: var(--heading-color);\nfont-size: var(--h6);"
-        },
-        {
-          "selector": ".feature-card__text",
-          "css": "margin: 0;\ncolor: var(--text-color);"
         },
         {
           "selector": ".detail-hero__actions",
@@ -1681,10 +1615,13 @@
               "id": "div-my1a6pi6-380"
             },
             {
-              "tag": "h3",
+              "tag": "h2",
               "classes": [
                 "blog-card__title"
               ],
+              "attrs": {
+                "builder-data-element": "heading"
+              },
               "children": [
                 {
                   "tag": "a",
@@ -1698,12 +1635,9 @@
                   },
                   "text": "{props.title}",
                   "name": "link",
-                  "id": "a-my80owtt-2650"
+                  "id": "a-my9g7uqn-2649"
                 }
               ],
-              "attrs": {
-                "builder-data-element": "heading"
-              },
               "name": "title",
               "id": "h3-my1a6pi6-382"
             }
@@ -4908,84 +4842,7 @@
     ],
     "host": "static"
   },
-  "snippets": [
-    {
-      "id": "inter-font",
-      "name": "Inter font",
-      "lang": "html",
-      "placement": "head",
-      "applyTo": {
-        "all": true
-      },
-      "code": "<link rel=\"preload\" href=\"/fonts/inter-var.woff2\" as=\"font\" type=\"font/woff2\" crossorigin />",
-      "enabled": true
-    },
-    {
-      "id": "ldjson-application",
-      "name": "Structured data application",
-      "lang": "html",
-      "placement": "head",
-      "applyTo": {
-        "routes": [
-          "application"
-        ]
-      },
-      "code": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://poseidonlandingcraft.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Applications\",\"item\":\"https://poseidonlandingcraft.com/application/\"}]}</script>",
-      "enabled": false
-    },
-    {
-      "id": "ldjson-blogs-index",
-      "name": "Structured data blogs/index",
-      "lang": "html",
-      "placement": "head",
-      "applyTo": {
-        "routes": [
-          "blogs/index"
-        ]
-      },
-      "code": "<script type=\"application/ld+json\">[{\"@context\":\"https://schema.org\",\"@type\":\"Blog\",\"name\":\"Landing Craft Guides & News\",\"url\":\"https://poseidonlandingcraft.com/blogs/\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Poseidon Boat\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://poseidonlandingcraft.com/uploads/Plogo.webp\"}}},{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://poseidonlandingcraft.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blogs\",\"item\":\"https://poseidonlandingcraft.com/blogs/\"}]}]</script>",
-      "enabled": false
-    },
-    {
-      "id": "ldjson-contact-us",
-      "name": "Structured data contact-us",
-      "lang": "html",
-      "placement": "head",
-      "applyTo": {
-        "routes": [
-          "contact-us"
-        ]
-      },
-      "code": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://poseidonlandingcraft.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Contact Us\",\"item\":\"https://poseidonlandingcraft.com/contact-us/\"}]}</script>",
-      "enabled": false
-    },
-    {
-      "id": "ldjson-privacy-policy",
-      "name": "Structured data privacy-policy",
-      "lang": "html",
-      "placement": "head",
-      "applyTo": {
-        "routes": [
-          "privacy-policy"
-        ]
-      },
-      "code": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://poseidonlandingcraft.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://poseidonlandingcraft.com/privacy-policy/\"}]}</script>",
-      "enabled": false
-    },
-    {
-      "id": "ldjson-products-index",
-      "name": "Structured data products/index",
-      "lang": "html",
-      "placement": "head",
-      "applyTo": {
-        "routes": [
-          "products/index"
-        ]
-      },
-      "code": "<script type=\"application/ld+json\">[{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://poseidonlandingcraft.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Products\",\"item\":\"https://poseidonlandingcraft.com/products/\"}]},{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How are the landing craft packed for shipping?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Each landing craft is wrapped in protective plastic film for shipping. Crating or other packing to your specifications is available on request.\"}},{\"@type\":\"Question\",\"name\":\"What are your payment terms?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Payment is by T/T: 30% deposit, 40% once the hull is completed and turned over, and the remaining 30% before delivery. We send you photos of the finished landing craft and its packing before you pay the balance.\"}},{\"@type\":\"Question\",\"name\":\"Which shipping terms do you offer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We can quote on EXW, FOB, CFR or CIF terms.\"}},{\"@type\":\"Question\",\"name\":\"How are the landing craft shipped?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It depends on the size of the landing craft and your destination port. Depending on the model, landing craft travel on flat-rack containers, as break-bulk cargo or on RoRo ships. We recommend the most cost-effective option and can include the freight in a CFR or CIF quote.\"}},{\"@type\":\"Question\",\"name\":\"What is the lead time?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Delivery normally takes about 120 days after we receive your advance payment. The exact lead time depends on the model, its specification and the number of units ordered.\"}},{\"@type\":\"Question\",\"name\":\"Do you test every landing craft before delivery?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Every landing craft passes a leak test before delivery, and all of our models are CE certified. We carry out quality checks at each stage of production and a full final inspection before shipment.\"}},{\"@type\":\"Question\",\"name\":\"What warranty do you offer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Every hull comes with a 3-year structural warranty covering material and workmanship defects in the hull structure. Outboard engines, electronics, hydraulic systems and other purchased components are covered by their original manufacturer’s warranty, and we help you with any claims. Full terms are set out in the sales contract.\"}},{\"@type\":\"Question\",\"name\":\"Can you supply and install outboard engines?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We can supply and pre-install Yamaha or other outboard brands of your choice.\"}},{\"@type\":\"Question\",\"name\":\"Can you supply a boat trailer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We offer trailers designed to fit our aluminum hulls.\"}},{\"@type\":\"Question\",\"name\":\"Why work with Poseidon Landing Craft?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"We combine consistent build quality with factory-direct pricing, and we treat every customer as a long-term partner, wherever they are. Our design team develops new models every year and can engineer a landing craft around your specific requirements.\"}}]}]</script>",
-      "enabled": false
-    }
-  ],
+  "snippets": [],
   "files": "astro",
   "collections": {
     "collections": [
@@ -6254,7 +6111,7 @@
                       "attrs": {
                         "builder-data-element": "image",
                         "src": "{entry.image}",
-                        "alt": "{entry.image_alt}",
+                        "alt": "{entry.image_alt || entry.h1 || entry.title}",
                         "loading": "eager",
                         "data-image-widths": "auto",
                         "sizes": "(max-width: 1079px) 100vw, 50vw"
@@ -6970,7 +6827,7 @@
                       "attrs": {
                         "builder-data-element": "image",
                         "src": "{entry.image}",
-                        "alt": "{entry.image_alt}",
+                        "alt": "{entry.image_alt || entry.title}",
                         "loading": "eager",
                         "data-image-widths": "auto",
                         "sizes": "(max-width: 1079px) 100vw, 50vw"
@@ -7550,7 +7407,7 @@
     "_entry-products": {
       "route": "_entry-products",
       "title": "{entry.title}",
-      "frontmatter": "import { models, modelGroups } from '../../data/site';\nimport { faqs, companyIntroGroups, videoId } from '../../data/company';\nimport { metaDescriptions } from '../../data/old-meta';\n\nconst allModelCards = models.map((m) => ({ ...m, image: '/uploads/' + m.image }));\nconst productGroupLinks = [\n  { name: modelGroups[0], href: '/products/small-landing-craft/' },\n  { name: modelGroups[1], href: '/products/civilian-landing-craft/' },\n  { name: modelGroups[2], href: '/products/landing-craft-work-boat/' },\n  { name: modelGroups[3], href: '/products/commercial-landing-craft/' },\n];\nconst introGroups = companyIntroGroups.map((g) => ({ ...g, images: g.images.map((img) => ({ ...img, src: '/uploads/' + img.src })) }));\nconst categoryAdvantages = (entry.advantages || []).map((a: any) => ({ title: a.title, text: a.text, image: '/uploads/' + a.image, alt: a.alt || '' }));\nconst relatedProducts = (entry.related || []).map((id: string) => models.find((m) => m.slug === id)).filter((m): m is (typeof models)[number] => Boolean(m)).map((m) => ({ name: m.name, image: '/uploads/' + m.image, href: '/product/' + m.slug + '/' }));\nconst seoDescription = metaDescriptions[entry.id] || entry.title;",
+      "frontmatter": "import { models, modelGroups } from '../../data/site';\nimport { faqs, companyIntroGroups, videoId } from '../../data/company';\nimport { metaDescriptions } from '../../data/old-meta';\n\nconst allModelCards = models.map((m) => ({ ...m, image: '/uploads/' + m.image }));\nconst productGroupLinks = [\n  { name: modelGroups[0], href: '/products/small-landing-craft/' },\n  { name: modelGroups[1], href: '/products/civilian-landing-craft/' },\n  { name: modelGroups[2], href: '/products/landing-craft-work-boat/' },\n  { name: modelGroups[3], href: '/products/commercial-landing-craft/' },\n];\nconst introGroups = companyIntroGroups.map((g) => ({ ...g, images: g.images.map((img) => ({ ...img, src: '/uploads/' + img.src })) }));\nconst categoryAdvantages = (entry.advantages || []).map((a: any) => ({ title: a.title, text: a.text, image: a.image && a.image.startsWith('/uploads/') ? a.image : '/uploads/' + a.image, alt: a.alt || a.title }));\nconst relatedProducts = (entry.related || []).map((id: string) => models.find((m) => m.slug === id)).filter((m): m is (typeof models)[number] => Boolean(m)).map((m) => ({ name: m.name, image: '/uploads/' + m.image, href: '/product/' + m.slug + '/' }));\nconst seoDescription = metaDescriptions[entry.id] || entry.title;",
       "root": [
         {
           "tag": "section",
@@ -12393,7 +12250,7 @@
     "public/scripts/nav.js": "a72c00765ce02ef4",
     "public/scripts/popup.js": "2379da48cc60077d",
     "src/components/ApplicationsMenu.astro": "8a220f49c6387451",
-    "src/components/BlogCard.astro": "38a0abec1a33778c",
+    "src/components/BlogCard.astro": "75002be2f183bb3d",
     "src/components/Certificates.astro": "094965ccf9153647",
     "src/components/CompanyAdvantages.astro": "14eda1f7eb73b5b4",
     "src/components/CompanyAdvantagesCompact.astro": "39f4a547b2585d93",
@@ -12407,7 +12264,6 @@
     "src/components/RelatedProducts.astro": "079f6dd76580c9c9",
     "src/components/SiterealImage.astro": "5a86e99706fa5e59",
     "src/components/SiterealRichText.astro": "5807240d42b7ea47",
-    "src/components/snippets/InterFontSnippet.astro": "32bf2e64c2efdc7d",
     "src/components/VideoBlock.astro": "130eb827fb14a3fa",
     "src/components/VideoFacade.astro": "9d554ae38d167602",
     "src/data/application.js": "e15401c805af622b",
@@ -12464,7 +12320,7 @@
     "src/entries/blog/types-of-commercial-landing-craft.md": "84eb50ef869baba1",
     "src/entries/blog/why-aluminum-landing-craft-are-better-suited-for-commercial-use.md": "d584df10c9d977ca",
     "src/entries/blog/why-landing-craft-are-made-of-aluminum.md": "7a60a8d21d6acd69",
-    "src/entries/product/10m-landing-craft.json": "6819d0cf91b5d1a4",
+    "src/entries/product/10m-landing-craft.json": "b4fb8c2fc2d56930",
     "src/entries/product/11m-landing-craft.json": "1263d8319c12ee71",
     "src/entries/product/12m-landing-craft.json": "12f23477ae90b736",
     "src/entries/product/14m-landing-craft.json": "e1e7c5eb2d92f5ba",
@@ -12474,28 +12330,27 @@
     "src/entries/product/21m-passenger-landing-craft.json": "2571f6191e36725e",
     "src/entries/product/7-9m-landing-craft.json": "26c2eadfd9fdc310",
     "src/entries/product/9m-landing-craft.json": "65bab860f9d74fc9",
-    "src/entries/products/civilian-landing-craft.json": "fd02a0bd37ab4b83",
+    "src/entries/products/civilian-landing-craft.json": "60a1492d34976a40",
     "src/entries/products/commercial-landing-craft.json": "7b2e9d01c3136d21",
-    "src/entries/products/landing-craft-work-boat.json": "511bb9bf2c1a487a",
+    "src/entries/products/landing-craft-work-boat.json": "3e389a1371ad5cb7",
     "src/entries/products/small-landing-craft.json": "2299079ed0acb2ba",
     "src/layouts/Base.astro": "bed105c44a2e8c5d*614115462bbafe30",
     "src/layouts/NotFound.astro": "b5da293840b4c942",
-    "src/pages/[...blogEntry].astro": "015480ef8d6a7c8f",
-    "src/pages/404.astro": "094460e66c7cd074*2fa0a2f924806a5b",
-    "src/pages/about-us.astro": "a0fc72f243927e9b*0dce081ca5f6d026",
-    "src/pages/application.astro": "03a10de27f3c70e0",
-    "src/pages/application/[...applicationEntry].astro": "c98663b47c5a4157",
-    "src/pages/blogs/index.astro": "76459cd5ed41c409",
-    "src/pages/contact-us.astro": "1174ca024fcb940d",
-    "src/pages/index.astro": "332bfc4d911442b4*5f6810e4b0bb19ee",
-    "src/pages/privacy-policy.astro": "9d16ae5ba0abb191",
-    "src/pages/product/[...productEntry].astro": "a8b6c70504d85f8a",
-    "src/pages/products/[...productsEntry].astro": "5ae355a54cc580f8",
-    "src/pages/products/index.astro": "688f78986357ccb9",
-    "src/pages/thank-you.astro": "32f79e368ab64dde*c5ba0021457ccb06",
-    "src/snippets/inter-font.html": "8b4c71ec7edb6250",
-    "src/styles/generated/framework.css": "33577c1e4a90819d",
-    "src/styles/generated/global.css": "6d004a819f51779c",
+    "src/pages/[...blogEntry].astro": "7a8481e9a8f999a6",
+    "src/pages/404.astro": "ad766fdc68907b84*2072f746f6940b5b",
+    "src/pages/about-us.astro": "a0fc72f243927e9b*f78decd328dc4710",
+    "src/pages/application.astro": "9c30c57ea891b278",
+    "src/pages/application/[...applicationEntry].astro": "aceabc44f494d1db",
+    "src/pages/blogs/index.astro": "8e38c43facdcc633",
+    "src/pages/contact-us.astro": "24a606558d4d2b2f",
+    "src/pages/index.astro": "332bfc4d911442b4*bf1a7b82a4028091",
+    "src/pages/privacy-policy.astro": "c1b0d7ef5ea9e6b5",
+    "src/pages/product/[...productEntry].astro": "5501cf494f7d7f2e",
+    "src/pages/products/[...productsEntry].astro": "7083530422a606a1",
+    "src/pages/products/index.astro": "d7a80c9fffbd780d",
+    "src/pages/thank-you.astro": "3141e593dd708266*ea8e5494342b14f7",
+    "src/styles/generated/framework.css": "b32c96b0f76d726f",
+    "src/styles/generated/global.css": "c278a25a85a0e69a",
     "src/styles/generated/popups/inquiry-modal.css": "7f57bd300a9136a9",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/templates/tpl-mxsecpq5-1.css": "11dcac0766e37a50"

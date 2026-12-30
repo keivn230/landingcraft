@@ -105,19 +105,27 @@
   "gallery": [
     {
       "src": "/uploads/10m-33ft-black-aluminum-landing-craft-with-cabin-running-at-sunset-scaled.webp",
-      "alt": "10m (33ft) black aluminum landing craft with cabin running at sunset"
+      "alt": "10m (33ft) black aluminum landing craft with cabin running at sunset",
+      "focus": null,
+      "resolution": "auto"
     },
     {
       "src": "/uploads/10m-black-aluminum-landing-craft-with-cabin-at-a-tropical-beach.webp",
-      "alt": "10m black aluminum landing craft with cabin at a tropical beach"
+      "alt": "10m black aluminum landing craft with cabin at a tropical beach",
+      "focus": null,
+      "resolution": "auto"
     },
     {
       "src": "/uploads/Bow-ramp-of-the-10m-landing-craft-lowered-onto-the-shore-cabin-aft.webp",
-      "alt": "Bow ramp of the 10m landing craft lowered onto the shore, cabin aft"
+      "alt": "Bow ramp of the 10m landing craft lowered onto the shore, cabin aft",
+      "focus": null,
+      "resolution": "auto"
     },
     {
       "src": "/uploads/Twin-outboard-engines-on-the-stern-of-the-black-10m-landing-craft.webp",
-      "alt": "Twin outboard engines on the stern of the black 10m landing craft"
+      "alt": "Twin outboard engines on the stern of the black 10m landing craft",
+      "focus": null,
+      "resolution": "auto"
     }
   ],
   "features": [
