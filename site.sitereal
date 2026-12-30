@@ -1353,105 +1353,6 @@
   "icons": [],
   "components": [
     {
-      "id": "pack-feature-card",
-      "name": "Feature card",
-      "root": [
-        {
-          "id": "pack-feature-card-1",
-          "tag": "div",
-          "attrs": {
-            "builder-data-element": "div"
-          },
-          "children": [
-            {
-              "id": "pack-feature-card-2",
-              "tag": "slot",
-              "attrs": {
-                "builder-data-element": "slot"
-              },
-              "children": [
-                {
-                  "id": "pack-feature-card-3",
-                  "tag": "svg",
-                  "attrs": {
-                    "builder-data-element": "icon",
-                    "xmlns": "http://www.w3.org/2000/svg",
-                    "viewBox": "0 0 24 24",
-                    "fill": "currentColor",
-                    "aria-hidden": "true"
-                  },
-                  "html": "<path d=\"M12 2 3 7v10l9 5 9-5V7l-9-5Zm0 2.3 6.5 3.6L12 11.5 5.5 7.9 12 4.3ZM5 9.6l6 3.3v6.8l-6-3.3V9.6Zm8 10.1v-6.8l6-3.3v6.8l-6 3.3Z\" />",
-                  "classes": [
-                    "feature-card__icon"
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "pack-feature-card-4",
-              "tag": "h3",
-              "attrs": {
-                "builder-data-element": "heading"
-              },
-              "text": "{props.title}",
-              "classes": [
-                "feature-card__title"
-              ]
-            },
-            {
-              "id": "pack-feature-card-5",
-              "tag": "p",
-              "attrs": {
-                "builder-data-element": "text"
-              },
-              "text": "{props.text}",
-              "classes": [
-                "feature-card__text"
-              ]
-            }
-          ],
-          "classes": [
-            "feature-card"
-          ]
-        }
-      ],
-      "props": [
-        {
-          "name": "title",
-          "label": "Title",
-          "type": "text",
-          "value": "Feature title"
-        },
-        {
-          "name": "text",
-          "label": "Text",
-          "type": "text",
-          "value": "One or two lines on what this feature does for the reader."
-        }
-      ],
-      "stylesheets": [
-        {
-          "id": "cmpcss-pack-feature-card",
-          "name": "Feature card",
-          "rules": [
-            {
-              "selector": ".feature-card",
-              "css": "display: grid;\ngap: var(--space-s, .75rem);\nalign-content: start;\npadding: var(--space-l, 1.5rem);\nborder: var(--border, 1px solid color-mix(in srgb, currentColor 15%, transparent));\nborder-radius: var(--radius-m, .5rem);"
-            },
-            {
-              "selector": ".feature-card__icon",
-              "css": "inline-size: 2rem;\nblock-size: 2rem;"
-            },
-            {
-              "selector": ".feature-card__title",
-              "css": "font-size: var(--h4, 1.75rem);"
-            }
-          ]
-        }
-      ],
-      "shape": "plain"
-    },
-    {
       "id": "model-card",
       "name": "ModelCard",
       "props": [
@@ -12498,7 +12399,6 @@
     "src/components/CompanyAdvantagesCompact.astro": "39f4a547b2585d93",
     "src/components/CompanyIntro.astro": "9346da507f2a9929",
     "src/components/Faq.astro": "d3d78caf4bd89ad1",
-    "src/components/FeatureCard.astro": "dd30ab5f7925c9af",
     "src/components/FooterApplicationsMenu.astro": "471f9f5712beec12",
     "src/components/HeaderApplicationsMenu.astro": "0356b3e476e47684",
     "src/components/HeaderProductsMenu.astro": "7eec71c6e8967932",
@@ -12506,7 +12406,7 @@
     "src/components/popups/InquiryFormPopup.astro": "80bec2184ac6f13f",
     "src/components/RelatedProducts.astro": "079f6dd76580c9c9",
     "src/components/SiterealImage.astro": "5a86e99706fa5e59",
-    "src/components/SiterealRichText.astro": "a1e82402327e6a95",
+    "src/components/SiterealRichText.astro": "5807240d42b7ea47",
     "src/components/snippets/InterFontSnippet.astro": "32bf2e64c2efdc7d",
     "src/components/VideoBlock.astro": "130eb827fb14a3fa",
     "src/components/VideoFacade.astro": "9d554ae38d167602",
