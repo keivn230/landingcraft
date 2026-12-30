@@ -18,6 +18,7 @@ const aboutAdvantageCards = aboutAdvantages.map((a) => ({ ...a, image: '/uploads
 <Base title="About Poseidon Boat: Aluminum Landing Craft Manufacturer" description="Poseidon Landing Craft builds 7.9–21 m aluminum landing craft in Qingdao, China. 14 years’ experience, 100+ certified welders, 200+ delivered to 30+ countries." siteName="Poseidon Boat" lang="en-US" image="https://poseidonlandingcraft.com/uploads/poseidon-aluminum-landing-craft.webp">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="privacy-policy" href="/privacy-policy" />
   </Fragment>
 
   <section class="page-hero" builder-data-element="section">
@@ -63,7 +64,7 @@ const aboutAdvantageCards = aboutAdvantages.map((a) => ({ ...a, image: '/uploads
       </div>
     </div>
   </section>
-  <CompanyAdvantagesCompact items={aboutAdvantageCards} />
+  <CompanyAdvantagesCompact items={aboutAdvantageCards} id="company-advantages" />
   <VideoBlock title="Factory Video" id="factory-video" video="2R_AaiJg5Rc" videoTitle="Poseidon Landing Craft Factory Video" thumb="https://i.ytimg.com/vi/2R_AaiJg5Rc/hqdefault.jpg" />
 
   <section class="section" builder-data-element="section">
@@ -101,7 +102,7 @@ const aboutAdvantageCards = aboutAdvantages.map((a) => ({ ...a, image: '/uploads
     </div>
   </section>
 
-  <Faq items={faqs} />
+  <Faq id="faq" items={faqs} />
   <Fragment slot="body-end">
   <InquiryFormPopup />
   <script is:inline src="/scripts/popup.js" defer></script>

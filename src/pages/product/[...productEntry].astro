@@ -54,6 +54,7 @@ const seoTitle = seoTitles[entry.id] || entry.title;
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:locale" content="en_US" />
     <meta name="author" content="Poseidon Boat" />
+    <link rel="privacy-policy" href="/privacy-policy" />
   </Fragment>
   <section class="page-hero page-hero--crumb" builder-data-element="section">
     <div class="container page-hero__inner" builder-data-element="container">
@@ -123,9 +124,9 @@ const seoTitle = seoTitles[entry.id] || entry.title;
       </div>
     </div>
   </section>
-  <CompanyAdvantages items={advantageCards} title="Company Advantages" />
-  <CompanyIntro groups={introGroups} />
-  <Certificates title="Our Certificates" items={certificateItems} />
+  <CompanyAdvantages items={advantageCards} title="Company Advantages" id="company-advantages" />
+  <CompanyIntro id="company-intro" groups={introGroups} />
+  <Certificates title="Our Certificates" id="certificates" items={certificateItems} />
   <section class="section" builder-data-element="section">
     <div class="container about__grid about__grid--even" builder-data-element="container">
       <div class="about__media" builder-data-element="div">
@@ -141,8 +142,8 @@ const seoTitle = seoTitles[entry.id] || entry.title;
     </div>
   </section>
   <VideoBlock title="Introduction Video" id="video" video={videoId} videoTitle="Poseidon Landing Craft Introduction Video" thumb="https://i.ytimg.com/vi/2R_AaiJg5Rc/hqdefault.jpg" />
-  <Faq items={faqs} />
-  <RelatedProducts items={relatedProducts} />
+  <Faq id="faq" items={faqs} />
+  <RelatedProducts id="related-products" items={relatedProducts} />
   <Fragment slot="body-end">
   <InquiryFormPopup />
   <script is:inline src="/scripts/nav.js" defer></script>

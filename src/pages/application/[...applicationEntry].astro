@@ -46,6 +46,7 @@ const relatedProducts = (entry.related || []).map((id: string) => models.find((m
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:locale" content="en_US" />
     <meta name="author" content="Poseidon Boat" />
+    <link rel="privacy-policy" href="/privacy-policy" />
   </Fragment>
   <section class="page-hero" builder-data-element="section">
     <div class="container page-hero__inner" builder-data-element="container">
@@ -101,7 +102,7 @@ const relatedProducts = (entry.related || []).map((id: string) => models.find((m
       </div>
     </div>
   </section>
-  <RelatedProducts title="Related Products" items={relatedProducts} />
+  <RelatedProducts title="Related Products" id="related-products" items={relatedProducts} />
   <Fragment slot="body-end">
   <InquiryFormPopup />
   <script is:inline src="/scripts/nav.js" defer></script>

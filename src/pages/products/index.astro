@@ -33,6 +33,7 @@ const productGroupLinks = [
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:locale" content="en_US" />
     <meta name="author" content="Poseidon Boat" />
+    <link rel="privacy-policy" href="/privacy-policy" />
   </Fragment>
   <section class="page-hero" builder-data-element="section">
     <div class="container page-hero__inner" builder-data-element="container">
@@ -89,11 +90,11 @@ const productGroupLinks = [
       </figure>
     </div>
   </section>
-  <CompanyAdvantages items={productAdvantageRows} title="Product Advantages" layout="rows" />
-  <CompanyIntro groups={introGroups} />
-  <Faq items={faqs} />
+  <CompanyAdvantages items={productAdvantageRows} title="Product Advantages" id="company-advantages" layout="rows" />
+  <CompanyIntro id="company-intro" groups={introGroups} />
+  <Faq id="faq" items={faqs} />
   <VideoBlock title="Introduction Video" id="video" video="2R_AaiJg5Rc" videoTitle="Poseidon Landing Craft Introduction Video" thumb="https://i.ytimg.com/vi/2R_AaiJg5Rc/hqdefault.jpg" />
-  <RelatedProducts items={relatedProductItems} />
+  <RelatedProducts id="related-products" items={relatedProductItems} />
   <Fragment slot="body-end">
   <InquiryFormPopup />
   <script is:inline src="/scripts/nav.js" defer></script>

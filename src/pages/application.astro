@@ -23,6 +23,7 @@ const relatedApplicationItems = ['10m-landing-craft', '18m-landing-craft', '14m-
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:locale" content="en_US" />
     <meta name="author" content="Poseidon Boat" />
+    <link rel="privacy-policy" href="/privacy-policy" />
   </Fragment>
   <section class="page-hero" builder-data-element="section">
     <div class="container page-hero__inner" builder-data-element="container">
@@ -75,7 +76,7 @@ const relatedApplicationItems = ['10m-landing-craft', '18m-landing-craft', '14m-
       </div>
     </div>
   </section>
-  <RelatedProducts items={relatedApplicationItems} />
+  <RelatedProducts id="related-products" items={relatedApplicationItems} />
   <Fragment slot="body-end">
   <InquiryFormPopup />
   <script is:inline src="/scripts/nav.js" defer></script>

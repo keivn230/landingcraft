@@ -58,6 +58,7 @@ const seoDescription = metaDescriptions[entry.id] || entry.title;
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:locale" content="en_US" />
     <meta name="author" content="Poseidon Boat" />
+    <link rel="privacy-policy" href="/privacy-policy" />
   </Fragment>
   <section class="page-hero" builder-data-element="section">
     <div class="container page-hero__inner" builder-data-element="container">
@@ -107,11 +108,11 @@ const seoDescription = metaDescriptions[entry.id] || entry.title;
       </figure>
     </div>
   </section>
-  <CompanyAdvantages items={categoryAdvantages} title="Product Advantages" layout="rows" />
-  <CompanyIntro groups={introGroups} />
-  <Faq items={faqs} />
+  <CompanyAdvantages items={categoryAdvantages} title="Product Advantages" id="company-advantages" layout="rows" />
+  <CompanyIntro id="company-intro" groups={introGroups} />
+  <Faq id="faq" items={faqs} />
   <VideoBlock title="Product Video" id="video" video={videoId} videoTitle="Poseidon Landing Craft Introduction Video" thumb="https://i.ytimg.com/vi/2R_AaiJg5Rc/hqdefault.jpg" />
-  <RelatedProducts items={relatedProducts} />
+  <RelatedProducts id="related-products" items={relatedProducts} />
   <Fragment slot="body-end">
   <InquiryFormPopup />
   <script is:inline src="/scripts/nav.js" defer></script>

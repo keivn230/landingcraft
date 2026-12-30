@@ -89,6 +89,9 @@
           "value": "public, max-age=86400"
         }
       ]
+    },
+    "legal": {
+      "privacy": "privacy-policy"
     }
   },
   "addons": {
@@ -4362,35 +4365,6 @@
       "applyTo": {
         "all": true
       }
-    },
-    {
-      "id": "tpl-mxsecpq5-2",
-      "name": "404",
-      "root": [
-        {
-          "id": "main-mxsecpq5-3",
-          "tag": "main",
-          "attrs": {
-            "builder-data-element": "site-content",
-            "id": "main"
-          },
-          "children": [
-            {
-              "id": "page-content-mxsecpq5-4",
-              "tag": "page-content",
-              "attrs": {
-                "builder-data-element": "page-content"
-              }
-            }
-          ]
-        }
-      ],
-      "stylesheets": [],
-      "applyTo": {
-        "routes": [
-          "404"
-        ]
-      }
     }
   ],
   "popups": [
@@ -6423,7 +6397,8 @@
           "component": "related-products",
           "props": {
             "title": "Related Products",
-            "items": "{relatedProducts}"
+            "items": "{relatedProducts}",
+            "id": "related-products"
           },
           "id": "div-my82p6lc-1191"
         }
@@ -7259,7 +7234,8 @@
           "component": "company-advantages",
           "props": {
             "title": "Company Advantages",
-            "items": "{advantageCards}"
+            "items": "{advantageCards}",
+            "id": "company-advantages"
           },
           "id": "div-my82sncf-1352"
         },
@@ -7267,7 +7243,8 @@
           "tag": "div",
           "component": "company-intro",
           "props": {
-            "groups": "{introGroups}"
+            "groups": "{introGroups}",
+            "id": "company-intro"
           },
           "id": "div-my82sncf-1353"
         },
@@ -7276,7 +7253,8 @@
           "component": "certificates",
           "props": {
             "title": "Our Certificates",
-            "items": "{certificateItems}"
+            "items": "{certificateItems}",
+            "id": "certificates"
           },
           "id": "div-my82sncf-1354"
         },
@@ -7409,7 +7387,8 @@
           "tag": "div",
           "component": "faq",
           "props": {
-            "items": "{faqs}"
+            "items": "{faqs}",
+            "id": "faq"
           },
           "id": "div-my82sncf-1365"
         },
@@ -7417,7 +7396,8 @@
           "tag": "div",
           "component": "related-products",
           "props": {
-            "items": "{relatedProducts}"
+            "items": "{relatedProducts}",
+            "id": "related-products"
           },
           "id": "div-my82sncf-1366"
         }
@@ -7809,7 +7789,8 @@
           "props": {
             "title": "Product Advantages",
             "layout": "rows",
-            "items": "{categoryAdvantages}"
+            "items": "{categoryAdvantages}",
+            "id": "company-advantages"
           },
           "id": "div-my82q9gp-1273"
         },
@@ -7817,7 +7798,8 @@
           "tag": "div",
           "component": "company-intro",
           "props": {
-            "groups": "{introGroups}"
+            "groups": "{introGroups}",
+            "id": "company-intro"
           },
           "id": "div-my82q9gp-1274"
         },
@@ -7825,7 +7807,8 @@
           "tag": "div",
           "component": "faq",
           "props": {
-            "items": "{faqs}"
+            "items": "{faqs}",
+            "id": "faq"
           },
           "id": "div-my82q9gp-1275"
         },
@@ -7845,7 +7828,8 @@
           "tag": "div",
           "component": "related-products",
           "props": {
-            "items": "{relatedProducts}"
+            "items": "{relatedProducts}",
+            "id": "related-products"
           },
           "id": "div-my82q9gp-1277"
         }
@@ -8225,7 +8209,8 @@
           "tag": "div",
           "component": "company-advantages-compact",
           "props": {
-            "items": "{aboutAdvantageCards}"
+            "items": "{aboutAdvantageCards}",
+            "id": "company-advantages"
           },
           "id": "div-my7z3yai-1"
         },
@@ -8509,7 +8494,8 @@
           "tag": "div",
           "component": "faq",
           "props": {
-            "items": "{faqs}"
+            "items": "{faqs}",
+            "id": "faq"
           },
           "id": "r-code-os"
         }
@@ -8938,7 +8924,8 @@
           "tag": "div",
           "component": "related-products",
           "props": {
-            "items": "{relatedApplicationItems}"
+            "items": "{relatedApplicationItems}",
+            "id": "related-products"
           },
           "id": "r-code-8h6"
         }
@@ -12025,7 +12012,8 @@
           "props": {
             "items": "{productAdvantageRows}",
             "title": "Product Advantages",
-            "layout": "rows"
+            "layout": "rows",
+            "id": "company-advantages"
           },
           "id": "div-my7z3yxr-2"
         },
@@ -12033,7 +12021,8 @@
           "tag": "div",
           "component": "company-intro",
           "props": {
-            "groups": "{introGroups}"
+            "groups": "{introGroups}",
+            "id": "company-intro"
           },
           "id": "r-code-ip"
         },
@@ -12041,7 +12030,8 @@
           "tag": "div",
           "component": "faq",
           "props": {
-            "items": "{faqs}"
+            "items": "{faqs}",
+            "id": "faq"
           },
           "id": "r-code-iq"
         },
@@ -12061,7 +12051,8 @@
           "tag": "div",
           "component": "related-products",
           "props": {
-            "items": "{relatedProductItems}"
+            "items": "{relatedProductItems}",
+            "id": "related-products"
           },
           "id": "r-code-86w"
         }
@@ -12359,20 +12350,19 @@
     "src/entries/products/landing-craft-work-boat.json": "3e389a1371ad5cb7",
     "src/entries/products/small-landing-craft.json": "2299079ed0acb2ba",
     "src/layouts/Base.astro": "bed105c44a2e8c5d*614115462bbafe30",
-    "src/layouts/NotFound.astro": "b5da293840b4c942",
-    "src/pages/[...blogEntry].astro": "7a8481e9a8f999a6",
-    "src/pages/404.astro": "ad766fdc68907b84*2072f746f6940b5b",
-    "src/pages/about-us.astro": "a0fc72f243927e9b*f78decd328dc4710",
-    "src/pages/application.astro": "9c30c57ea891b278",
-    "src/pages/application/[...applicationEntry].astro": "aceabc44f494d1db",
-    "src/pages/blogs/index.astro": "8e38c43facdcc633",
-    "src/pages/contact-us.astro": "24a606558d4d2b2f",
-    "src/pages/index.astro": "6bdcb3fb29882f28*926e72fd994a5711",
-    "src/pages/privacy-policy.astro": "c1b0d7ef5ea9e6b5",
-    "src/pages/product/[...productEntry].astro": "5501cf494f7d7f2e",
-    "src/pages/products/[...productsEntry].astro": "7083530422a606a1",
-    "src/pages/products/index.astro": "d7a80c9fffbd780d",
-    "src/pages/thank-you.astro": "3141e593dd708266*ea8e5494342b14f7",
+    "src/pages/[...blogEntry].astro": "416c179161836016",
+    "src/pages/404.astro": "b005fe3859b27fae*fcde8ade6f9e43e6",
+    "src/pages/about-us.astro": "9f2475c4cdf61eae*214fa28ae91c0a94",
+    "src/pages/application.astro": "c4dc6756dbb0cf82",
+    "src/pages/application/[...applicationEntry].astro": "bbe3b7db5876f38a",
+    "src/pages/blogs/index.astro": "1c08ef9a4ef3955c",
+    "src/pages/contact-us.astro": "1f363ba7f5fda762",
+    "src/pages/index.astro": "6aa6f01e364f646d*db0127b1c57de496",
+    "src/pages/privacy-policy.astro": "cc03f9ef5f04d8a0",
+    "src/pages/product/[...productEntry].astro": "3cf9027d7de70503",
+    "src/pages/products/[...productsEntry].astro": "4b34dba85ddb12ff",
+    "src/pages/products/index.astro": "0db94e464ef3509d",
+    "src/pages/thank-you.astro": "3ba0e659c0f88997*0d08082750bc1d9c",
     "src/styles/generated/framework.css": "552ef06a58f74684",
     "src/styles/generated/global.css": "e83177cde93d0fc3",
     "src/styles/generated/popups/inquiry-modal.css": "f03942a3a5e1e73d",
