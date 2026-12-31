@@ -17,17 +17,6 @@ const blogCards = articles.map((b) => ({ title: b.title, image: b.image, slug: b
     <meta name="author" content="Poseidon Boat" />
     <link rel="privacy-policy" href="/privacy-policy" />
   </Fragment>
-  <section class="page-hero page-hero--crumb" builder-data-element="section">
-    <div class="container page-hero__inner" builder-data-element="container">
-      <nav class="breadcrumb" aria-label="Breadcrumb" builder-data-element="nav">
-        <a class="breadcrumb__link" href="/" builder-data-element="link">Home</a>
-        <span class="breadcrumb__sep" aria-hidden="true" builder-data-element="text">›</span>
-        <a class="breadcrumb__link-2" href="/blogs/" builder-data-element="link">Blogs</a>
-        <span class="breadcrumb__sep" aria-hidden="true" builder-data-element="text">›</span>
-        <h1 class="breadcrumb__title" builder-data-element="heading">Landing Craft Guides &amp; News</h1>
-      </nav>
-    </div>
-  </section>
   <section class="section blogs-page" builder-data-element="section">
     <div class="container" builder-data-element="container">
       <div class="blogs__grid" builder-data-element="div">
@@ -36,14 +25,14 @@ const blogCards = articles.map((b) => ({ title: b.title, image: b.image, slug: b
         ))}
       </div>
       <div class="blogs__pagination" builder-data-element="div" aria-label="Pagination">
-        <span class="blogs__page-btn" aria-disabled="true" builder-data-element="text">
+        <span class="blogs__page-btn" builder-data-element="text" aria-disabled="true">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 12H6m0 0 6 6m-6-6 6-6" vector-effect="non-scaling-stroke" /></svg>
           Previous
         </span>
-        <span class="blogs__page-num" aria-current="page" builder-data-element="text">1</span>
-        <span class="blogs__page-btn" aria-disabled="true" builder-data-element="text">
+        <span class="blogs__page-num" builder-data-element="text" aria-current="page">1</span>
+        <span class="blogs__page-btn" builder-data-element="text" aria-disabled="true">
           Next
-          <svg class="blogs-page__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true" builder-data-element="icon"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 12h12m0 0-6-6m6 6-6 6" vector-effect="non-scaling-stroke" /></svg>
+          <svg class="blogs-page__icon" builder-data-element="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 12h12m0 0-6-6m6 6-6 6" vector-effect="non-scaling-stroke" /></svg>
         </span>
       </div>
     </div>
