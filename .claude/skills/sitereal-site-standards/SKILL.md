@@ -79,7 +79,7 @@ description: sitereal 建站规范与操作手册（landingcraft / Poseidon Boat
 - `audit_full.js` —— 画布 + 构建产物综合核对（header/footer 唯一性、重复 id、断链、alt、heading、JSON-LD 等）；
 - `check_links.js`（内链断链 0）、`check_a11y.js`（只允许 71 个 honeypot `company` 输入）、`check_css_usage.js`（死类 / 字面尺寸）、`verify_seo.js`（69 页对照旧站：`jsonldDiff 0`，`metaDiff` 为既有标题/描述/og:image 优化）。
 
-2026-12-30 末基线（用于对比漂移）：71 个 HTML（69 索引页 + 404 + thank-you）、13 个页面设计（9 公开 + 4 entry）、14 组件、1 模板、1 popup、0 snippet、704 节点、252 条 CSS 规则、`emitted` 107（5 个 `*` 手工定制：`Base.astro`、`404.astro`、`about-us.astro`、`index.astro`、`thank-you.astro`）；断链 0、空 alt 0、heading 跳级 0、desc>160 0、title>60 仅 26 篇博客 entry。
+2026-12-30 末基线（用于对比漂移）：71 个 HTML（69 索引页 + 404 + thank-you）、13 个页面设计（9 公开 + 4 entry）、14 组件、1 模板、1 popup、0 snippet、702 节点、248 条 CSS 规则（2026-12-31 合并 header 状态规则后）、`emitted` 107（5 个 `*` 手工定制：`Base.astro`、`404.astro`、`about-us.astro`、`index.astro`、`thank-you.astro`）；断链 0、空 alt 0、heading 跳级 0、desc>160 0、title>60 仅 26 篇博客 entry。
 
 注意：`review` / `build_check` 会在后台重写 `.sitereal/check-dist`，**不要并发**跑链接/产物检查；全部跑完清掉缓存（见 §8）。
 

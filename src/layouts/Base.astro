@@ -32,15 +32,15 @@ import '../styles/generated/templates/tpl-mxsecpq5-1.css';
               <li class="site-header__item" builder-data-element="nav-item" data-nav-part="item">
                 <a class="site-header__link" builder-data-element="nav-link" href="/" data-nav-part="link">Home</a>
               </li>
-              <li class="site-header__item site-header__item--has-sub" builder-data-element="nav-item" data-nav-part="item">
-                <a class="site-header__link" builder-data-element="nav-link" href="/products/" data-nav-part="link" aria-haspopup="true">Products<span class="site-header__caret" aria-hidden="true" builder-data-element="icon"></span></a>
-                <ul class="site-header__submenu" role="list" builder-data-element="nav-list">
+              <li class="site-header__item site-header__item--has-sub" builder-data-element="nav-dropdown" data-nav-part="item">
+                <a class="site-header__link" builder-data-element="nav-trigger" href="/products/" data-nav-part="trigger" aria-haspopup="true">Products<span class="site-header__caret" aria-hidden="true" builder-data-element="icon"></span></a>
+                <ul class="site-header__submenu" role="list" builder-data-element="nav-list" data-nav-part="sub">
                   <HeaderProductsMenu />
                 </ul>
               </li>
-              <li class="site-header__item site-header__item--has-sub" builder-data-element="nav-item" data-nav-part="item">
-                <a class="site-header__link" builder-data-element="nav-link" href="/application/" data-nav-part="link" aria-haspopup="true">Applications<span class="site-header__caret" aria-hidden="true" builder-data-element="icon"></span></a>
-                <ul class="site-header__submenu" role="list" builder-data-element="nav-list">
+              <li class="site-header__item site-header__item--has-sub" builder-data-element="nav-dropdown" data-nav-part="item">
+                <a class="site-header__link" builder-data-element="nav-trigger" href="/application/" data-nav-part="trigger" aria-haspopup="true">Applications<span class="site-header__caret" aria-hidden="true" builder-data-element="icon"></span></a>
+                <ul class="site-header__submenu" role="list" builder-data-element="nav-list" data-nav-part="sub">
                   <HeaderApplicationsMenu />
                 </ul>
               </li>

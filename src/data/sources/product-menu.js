@@ -8,7 +8,7 @@
 
 const DATA = [
   {
-    "name": "7.9m/26ft – 9m/30ft landing craft",
+    "name": "7.9m/26ft – 9m/30ft Landing Craft",
     "href": "/products/small-landing-craft/",
     "models": [
       {
@@ -22,7 +22,7 @@ const DATA = [
     ]
   },
   {
-    "name": "10m/33ft – 12m/39ft landing craft",
+    "name": "10m/33ft – 12m/39ft Landing Craft",
     "href": "/products/civilian-landing-craft/",
     "models": [
       {
@@ -40,7 +40,7 @@ const DATA = [
     ]
   },
   {
-    "name": "14m/46ft – 15m/49ft landing craft",
+    "name": "14m/46ft – 15m/49ft Landing Craft",
     "href": "/products/landing-craft-work-boat/",
     "models": [
       {
@@ -54,7 +54,7 @@ const DATA = [
     ]
   },
   {
-    "name": "18m/59ft – 21m/69ft landing craft",
+    "name": "18m/59ft – 21m/69ft Landing Craft",
     "href": "/products/commercial-landing-craft/",
     "models": [
       {

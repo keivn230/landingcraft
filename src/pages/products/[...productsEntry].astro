@@ -41,7 +41,13 @@ import { models, modelGroups } from '../../data/site';
 import { faqs, companyIntroGroups, videoId } from '../../data/company';
 import { metaDescriptions } from '../../data/old-meta';
 
-const allModelCards = models.map((m) => ({ ...m, image: '/uploads/' + m.image }));
+const categoryModelSlugs: Record<string, string[]> = {
+  'civilian-landing-craft': ['10m-landing-craft', '11m-landing-craft', '12m-landing-craft', '7-9m-landing-craft', '14m-landing-craft', '21m-passenger-landing-craft', '9m-landing-craft'],
+  'commercial-landing-craft': ['18m-landing-craft', '21m-cargo-landing-craft', '21m-passenger-landing-craft', '9m-landing-craft', '14m-landing-craft'],
+  'landing-craft-work-boat': ['14m-landing-craft', '15m-landing-craft', '7-9m-landing-craft', '21m-passenger-landing-craft', '12m-landing-craft'],
+  'small-landing-craft': ['7-9m-landing-craft', '9m-landing-craft', '11m-landing-craft', '18m-landing-craft', '10m-landing-craft'],
+};
+const allModelCards = (categoryModelSlugs[entry.slug] || models.map((m) => m.slug)).map((slug) => models.find((m) => m.slug === slug)).filter((m): m is (typeof models)[number] => Boolean(m)).map((m) => ({ ...m, image: '/uploads/' + m.image }));
 const productGroupLinks = [
   { name: modelGroups[0], href: '/products/small-landing-craft/' },
   { name: modelGroups[1], href: '/products/civilian-landing-craft/' },
