@@ -25,6 +25,7 @@ import SiterealImage from '../components/SiterealImage.astro';
 import '../styles/generated/framework.css';
 import '../styles/generated/global.css';
 import '../styles/generated/templates/tpl-mxsecpq5-1.css';
+import '../styles/generated/pages/_entry-blog.css';
 import '../styles/generated/popups/inquiry-modal.css';
 import InquiryFormPopup from '../components/popups/InquiryFormPopup.astro';
 import { metaDescriptions, ogImageOverrides } from '../data/old-meta';
@@ -53,6 +54,28 @@ let blogEntries: Record<string, any>[] = blogEntriesData;
     <div class="container" builder-data-element="container">
       <h1 class="blog-post__title" builder-data-element="heading">{entry.h1}</h1>
       <div class="blog-post__body prose" builder-data-element="rich-text"><SiterealRichText html={entry.body} /></div>
+    </div>
+  </section>
+  <section class="section blog-share" builder-data-element="section">
+    <div class="container blog-share__inner" builder-data-element="container">
+      <p class="blog-share__label" builder-data-element="text">Share this article</p>
+      <ul class="blog-share__list" builder-data-element="list" role="list">
+        <li class="blog-share__item" builder-data-element="text">
+          <a class="blog-share__link" builder-data-element="link" href={`https://www.facebook.com/sharer/sharer.php?u=https://poseidonlandingcraft.com${entry.url}/`} target="_blank" rel="noopener" aria-label="Share on Facebook">
+            <svg class="blog-share__icon" builder-data-element="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M15.3334 8.04465C15.3334 3.96981 12.0501 0.666504 8.00002 0.666504C3.94993 0.666504 0.666687 3.96981 0.666687 8.04465C0.666687 11.7272 3.34837 14.7797 6.85419 15.3332V10.1774H4.99221V8.04465H6.85419V6.41915C6.85419 4.57001 7.94903 3.54859 9.6241 3.54859C10.4262 3.54859 11.2656 3.6927 11.2656 3.6927V5.50841H10.341C9.43002 5.50841 9.14585 6.07719 9.14585 6.66125V8.04465H11.1797L10.8546 10.1774H9.14585V15.3332C12.6517 14.7797 15.3334 11.7272 15.3334 8.04465Z" fill="currentcolor"/></svg>
+          </a>
+        </li>
+        <li class="blog-share__item" builder-data-element="text">
+          <a class="blog-share__link" builder-data-element="link" href={`https://twitter.com/intent/tweet?url=https://poseidonlandingcraft.com${entry.url}/`} target="_blank" rel="noopener" aria-label="Share on X">
+            <svg class="blog-share__icon" builder-data-element="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M9.26846 6.97925L14.2321 1.3335H13.0559L8.74595 6.23563L5.30362 1.3335H1.33331L6.53878 8.74639L1.33331 14.6668H2.5096L7.06099 9.49001L10.6963 14.6668H14.6666L9.26817 6.97925H9.26846ZM7.65737 8.8117L7.12995 8.07354L2.93344 2.19995H4.74015L8.12678 6.94012L8.6542 7.67828L13.0564 13.8398H11.2497L7.65737 8.81198V8.8117Z" fill="currentcolor"/></svg>
+          </a>
+        </li>
+        <li class="blog-share__item" builder-data-element="text">
+          <a class="blog-share__link" builder-data-element="link" href={`https://www.linkedin.com/sharing/share-offsite/?url=https://poseidonlandingcraft.com${entry.url}/`} target="_blank" rel="noopener" aria-label="Share on LinkedIn">
+            <svg class="blog-share__icon" builder-data-element="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4.74687 13.8844H4.99687V13.6344V5.99687V5.74687H4.74687H2.37188H2.12188V5.99687V13.6344V13.8844H2.37188H4.74687ZM11.0125 13.6344V13.8844H11.2625H13.6344V13.6344H13.8844V9.44375C13.8844 8.41013 13.7756 7.43749 13.3236 6.72057C12.8549 5.97721 12.0506 5.55625 10.7875 5.55625C9.90361 5.55625 9.21579 5.90096 8.7625 6.34267V5.99687V5.74687H8.5125H6.2375H5.9875V5.99687V13.6344V13.8844H6.2375H8.60625H8.85625V13.6344V9.85938C8.85625 9.36537 8.90508 8.93094 9.07339 8.62471C9.15429 8.47751 9.2617 8.36231 9.40653 8.28192C9.55279 8.20073 9.7521 8.14688 10.0281 8.14688C10.2929 8.14688 10.4695 8.2083 10.592 8.29386C10.715 8.3798 10.8049 8.50513 10.8698 8.66955C11.0054 9.01286 11.0125 9.46854 11.0125 9.92188V13.6344ZM1.18125 0.25H14.8156C15.3373 0.25 15.75 0.660179 15.75 1.15313V14.8469C15.75 15.3371 15.3368 15.75 14.8156 15.75H1.18125C0.661384 15.75 0.25 15.3384 0.25 14.8438V1.15313C0.25 0.659331 0.660493 0.25 1.18125 0.25ZM1.93125 3.58125C1.93125 4.47907 2.65917 5.20625 3.55938 5.20625C4.45719 5.20625 5.18437 4.4752 5.18437 3.58125C5.18437 2.6838 4.45682 1.95625 3.55938 1.95625C2.65917 1.95625 1.93125 2.68343 1.93125 3.58125Z" fill="currentcolor" stroke="#383838" stroke-width="0.5"/></svg>
+          </a>
+        </li>
+      </ul>
     </div>
   </section>
   <section class="section blog-post__related" builder-data-element="section">

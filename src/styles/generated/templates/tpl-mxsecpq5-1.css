@@ -48,6 +48,7 @@
   flex-direction: row;
   align-items: center;
   gap: var(--space-l);
+  --content-width: 1366px;
 }
 
 .site-header__logo {
@@ -208,6 +209,7 @@
   margin-inline: auto;
   display: grid;
   gap: var(--space-xl);
+  --content-width: 1366px;
 }
 
 .site-footer__top {

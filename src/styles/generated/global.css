@@ -7,6 +7,10 @@
 
 .hero {
   padding-block: 0; padding-inline: 0; row-gap: 0;
+  --content-width: 1366px;
+  --container-spacing: 32px;
+  --content-spacing: 16px;
+  --grid-gap: 16px;
 }
 
 .hero > .w-full {
@@ -647,6 +651,10 @@
   padding-inline: 0;
   row-gap: 0;
   background: var(--white);
+  --content-width: 1366px;
+  --container-spacing: 32px;
+  --content-spacing: 16px;
+  --grid-gap: 16px;
 
   @media (max-width: 1079px) {
     padding-block: 40px;
@@ -1565,6 +1573,9 @@ a.contact-row__text:hover {
 .section {
   padding-block: 80px;
   padding-inline: 0;
+  --content-width: 1366px;
+  --container-spacing: 32px;
+  --content-spacing: 16px;
   --grid-gap: 16px;
 
   @media (max-width: 1079px) {
@@ -1575,6 +1586,10 @@ a.contact-row__text:hover {
 
 .prose-section {
   padding-block: 0;
+  --content-width: 1366px;
+  --container-spacing: 32px;
+  --content-spacing: 16px;
+  --grid-gap: 16px;
 }
 
 .thank-you {
