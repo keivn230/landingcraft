@@ -33,7 +33,7 @@ const seoOgImage = ogImageOverrides[entry.id] || entry.image;
 import blogEntriesData from "../data/blog.js";
 let blogEntries: Record<string, any>[] = blogEntriesData;
 ---
-<Base title={entry.title} description={seoDescription} image={`https://poseidonlandingcraft.com${seoOgImage}`} siteName="Poseidon Boat" canonical={`https://poseidonlandingcraft.com${entry.url}`} lang="en-us">
+<Base title={entry.title} description={seoDescription} image={seoOgImage && URL.canParse(seoOgImage, "https://poseidonlandingcraft.com") ? new URL(seoOgImage, "https://poseidonlandingcraft.com").href : undefined} siteName="Poseidon Boat" canonical={`https://poseidonlandingcraft.com${entry.url}`} lang="en-us">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:locale" content="en_US" />

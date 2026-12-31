@@ -49,7 +49,7 @@ const relatedProducts = (entry.related || []).map((id: string) => models.find((m
 const seoDescription = metaDescriptions[entry.id] || entry.title;
 const seoTitle = seoTitles[entry.id] || entry.title;
 ---
-<Base title={seoTitle} description={seoDescription} image={`https://poseidonlandingcraft.com${entry.image}`} siteName="Poseidon Boat" canonical={`https://poseidonlandingcraft.com${entry.url}`} lang="en-us">
+<Base title={seoTitle} description={seoDescription} image={entry.image && URL.canParse(entry.image, "https://poseidonlandingcraft.com") ? new URL(entry.image, "https://poseidonlandingcraft.com").href : undefined} siteName="Poseidon Boat" canonical={`https://poseidonlandingcraft.com${entry.url}`} lang="en-us">
   <Fragment slot="head">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:locale" content="en_US" />

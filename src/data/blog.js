@@ -625,12 +625,39 @@ function entrySorted(list) {
 function entryFileKey(k) {
   return k === 'id' || k === 'created' || k === 'order' || k === 'draft' ? k + '_field' : k;
 }
+/* On a site whose clients edit entries, a script address runs nowhere: a
+   field that holds an address loses it, and in any other the words stay and
+   an unseen mark before the colon takes the scheme away, since a title may
+   well be "JavaScript: a talk (2026)". A browser reads the scheme past
+   spaces, tabs and line breaks. */
+function entryScript(v) {
+  if (v.indexOf(':') < 0) return false;
+  return /^(javascript:|vbscript:|data:text\/html)/i.test(v.replace(/[\u0000-\x20\u007f]+/g, '').slice(0, 20));
+}
+function entryNoScript(f, v) {
+  if (typeof v === 'string') {
+    if (f.type === 'richtext' || !entryScript(v)) return v;
+    if (['link', 'url', 'image', 'file', 'video', 'gallery', 'embed'].indexOf(f.type) >= 0) return '';
+    return /^\s*(javascript|vbscript): [^()=\[\]{}%\\\u0060;<>]*$/i.test(v) ? v : v.replace(':', '\u200b:');
+  }
+  if (Array.isArray(v)) return v.map(function (x) { return entryNoScript(f, x); });
+  if (v && typeof v === 'object') {
+    var o = {};
+    Object.keys(v).forEach(function (k) {
+      var sf = (f.fields || []).filter(function (x) { return x.key === k; })[0];
+      o[k] = entryNoScript(sf || (k === 'alt' ? { type: 'text' } : { type: f.type }), v[k]);
+    });
+    return o;
+  }
+  return v;
+}
 function entryRow(e, schema) {
   var data = e.data, id = entryIdOf(data, e.name);
   var row = { id: id, created: typeof data.created === 'string' ? data.created : null };
   schema.fields.forEach(function (f) {
     var raw = f.key === schema.body && e.body !== null && e.body.trim() ? entryMarkdown(e.body) : data[entryFileKey(f.key)];
     row[f.key] = entryValue(f, raw === undefined ? null : raw);
+    if (schema.guard) row[f.key] = entryNoScript(f, row[f.key]);
     if (f.type === 'image') {
       row[f.key + '_alt'] = String(data[f.key + '_alt'] == null ? '' : data[f.key + '_alt']);
       row[f.key + '_focus'] = entryFocus(data[f.key + '_focus']) || null;

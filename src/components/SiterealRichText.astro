@@ -201,7 +201,8 @@ function scrub(s = '') {
     out += changed ? tag + t.tail + '>' : s.slice(lt, t.end);
     if (t.name === 'iframe') {
       const e = scanRawEnd(s, i, 'iframe');
-      if (e >= 0) i = e;
+      /* one never closed would take the rest of the page as its words, up to wherever a value of it says </iframe> */
+      if (e >= 0) i = e; else out += '</iframe>';
     }
   }
   return out;
