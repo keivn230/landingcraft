@@ -36,7 +36,6 @@ import SiterealImage from '../../components/SiterealImage.astro';
 import '../../styles/generated/framework.css';
 import '../../styles/generated/global.css';
 import '../../styles/generated/templates/tpl-mxsecpq5-1.css';
-import '../../styles/generated/pages/_entry-product.css';
 import '../../styles/generated/popups/inquiry-modal.css';
 import InquiryFormPopup from '../../components/popups/InquiryFormPopup.astro';
 import { models } from '../../data/site';
@@ -91,38 +90,57 @@ const infoOptions = (entry.info || []).slice(infoSpecCount + infoStandardCount);
       </div>
     </div>
   </section>
-  <section class="tabs" builder-data-element="section">
+  <section class="tabs section" builder-data-element="section">
     <div class="tabs__inner" builder-data-element="container">
       <div class="tabs__head" builder-data-element="div">
         <h2 class="tabs__title" builder-data-element="heading">Product Information</h2>
+        <p class="tabs__intro" builder-data-element="text">Hull size, layout and equipment can be customized to your requirements.</p>
       </div>
       <div class="tabs__set" builder-data-element="div">
         <div class="tabs__list" builder-data-element="div">
           <label class="tabs__tab" builder-data-element="form-check">
-            <input class="tabs__radio" builder-data-element="form-check-input" type="radio" name="tabs" value="overview" checked="" id="f-tabs-myaxt88630" />
-            <span class="tabs__tab-label" builder-data-element="span">Overview</span>
+            <input class="tabs__radio" builder-data-element="form-check-input" type="radio" name="tabs" value="specifications" checked="" id="f-tabs-specifications" />
+            <span class="tabs__tab-label" builder-data-element="span">Specifications</span>
           </label>
           <label class="tabs__tab" builder-data-element="form-check">
-            <input class="tabs__radio" builder-data-element="form-check-input" type="radio" name="tabs" value="details" id="f-tabs-myaxt88631" />
-            <span class="tabs__tab-label" builder-data-element="span">Details</span>
+            <input class="tabs__radio" builder-data-element="form-check-input" type="radio" name="tabs" value="standards" id="f-tabs-standards" />
+            <span class="tabs__tab-label" builder-data-element="span">Standards</span>
           </label>
           <label class="tabs__tab" builder-data-element="form-check">
-            <input class="tabs__radio" builder-data-element="form-check-input" type="radio" name="tabs" value="pricing" id="f-tabs-myaxt88632" />
-            <span class="tabs__tab-label" builder-data-element="span">Pricing</span>
+            <input class="tabs__radio" builder-data-element="form-check-input" type="radio" name="tabs" value="options" id="f-tabs-options" />
+            <span class="tabs__tab-label" builder-data-element="span">Options</span>
           </label>
         </div>
         <div class="tabs__panels" builder-data-element="div">
           <div class="tabs__panel" builder-data-element="div">
-            <h3 class="tabs__panel-title" builder-data-element="heading">Overview</h3>
-            <p class="tabs__panel-text" builder-data-element="text">What this is, in the fewest words that are still true.</p>
+            <ul class="tabs__items" builder-data-element="list">
+              {((infoSpecs ?? []) as any[]).map((i) => (
+                <li class="tabs__item" builder-data-element="text">
+                  <svg class="tabs__icon" builder-data-element="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m20 6.5-11 11-5-5" vector-effect="non-scaling-stroke"></path></svg>
+                  <p class="tabs__item-text" builder-data-element="text">{i.text}</p>
+                </li>
+              ))}
+            </ul>
           </div>
           <div class="tabs__panel" builder-data-element="div">
-            <h3 class="tabs__panel-title" builder-data-element="heading">Details</h3>
-            <p class="tabs__panel-text" builder-data-element="text">The part somebody who is already interested came here to read.</p>
+            <ul class="tabs__items" builder-data-element="list">
+              {((infoStandards ?? []) as any[]).map((i) => (
+                <li class="tabs__item" builder-data-element="text">
+                  <svg class="tabs__icon" builder-data-element="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m20 6.5-11 11-5-5" vector-effect="non-scaling-stroke"></path></svg>
+                  <p class="tabs__item-text" builder-data-element="text">{i.text}</p>
+                </li>
+              ))}
+            </ul>
           </div>
           <div class="tabs__panel" builder-data-element="div">
-            <h3 class="tabs__panel-title" builder-data-element="heading">Pricing</h3>
-            <p class="tabs__panel-text" builder-data-element="text">What it costs, and what changes at each step.</p>
+            <ul class="tabs__items" builder-data-element="list">
+              {((infoOptions ?? []) as any[]).map((i) => (
+                <li class="tabs__item" builder-data-element="text">
+                  <svg class="tabs__icon" builder-data-element="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m20 6.5-11 11-5-5" vector-effect="non-scaling-stroke"></path></svg>
+                  <p class="tabs__item-text" builder-data-element="text">{i.text}</p>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </div>

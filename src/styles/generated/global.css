@@ -1602,53 +1602,60 @@ a.contact-row__text:hover {
 
 .tabs__inner {
   inline-size: 100%;
-  max-inline-size: var(--content-width, 1280px);
+  max-inline-size: var(--content-width);
   margin-inline: auto;
 }
 
 .tabs__head {
   display: grid;
-  gap: var(--space-s, .75rem);
-  max-inline-size: 48rem;
+  gap: var(--space-l);
   justify-items: start;
-}
-
-.tabs__tagline {
-  font-size: var(--text-s, .875rem);
 }
 
 .tabs__set {
   display: grid;
-  gap: var(--space-l, 1.5rem);
+  gap: var(--space-l);
   align-content: start;
+
+  &:has(.tabs__tab:nth-of-type(1) .tabs__radio:checked) .tabs__panel:nth-of-type(1) {
+    display: block;
+  }
+  &:has(.tabs__tab:nth-of-type(2) .tabs__radio:checked) .tabs__panel:nth-of-type(2) {
+    display: block;
+  }
+  &:has(.tabs__tab:nth-of-type(3) .tabs__radio:checked) .tabs__panel:nth-of-type(3) {
+    display: block;
+  }
 }
 
 .tabs__list {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  gap: var(--space-xs, .5rem);
-  border-block-end: var(--border, 1px solid color-mix(in srgb, currentColor 15%, transparent));
+  align-items: center;
+  justify-content: space-evenly;
+  gap: var(--space-xs);
 }
 
 .tabs__tab {
   position: relative;
   display: inline-flex;
   align-items: center;
-  padding: var(--space-s, .75rem) var(--space-m, 1rem);
-  margin-block-end: -1px;
-  border-block-end: 2px solid transparent;
+  padding: var(--space-xs) var(--space-m);
+  border-radius: var(--radius-m);
+  color: var(--text-color);
   cursor: pointer;
 
-  /* The ring belongs to the tab: the control that takes the focus is the
-     radio inside it, and the radio is off the screen. */
-  &:has(.tabs__radio:focus-visible) {
-    outline: var(--focus-width, 2px) var(--focus-style, solid) var(--focus-color, currentColor);
-    outline-offset: var(--focus-offset, 2px);
+  &:hover {
+    color: var(--link-color-hover);
   }
-
   &:has(.tabs__radio:checked) {
-    border-block-end-color: currentColor;
+    color: var(--white);
+    background-color: var(--primary);
+  }
+  &:has(.tabs__radio:focus-visible) {
+    outline: var(--focus-width) var(--focus-style) var(--focus-color);
+    outline-offset: var(--focus-offset);
   }
 }
 
@@ -1663,21 +1670,51 @@ a.contact-row__text:hover {
 
 .tabs__panel {
   display: none;
-  gap: var(--space-xs, .5rem);
 }
 
-.tabs__panel-title {
-  font-size: var(--h4, 1.75rem);
+.tabs__intro {
+  margin: 0;
+  color: var(--text-color);
 }
 
-.tabs__set:has(.tabs__tab:nth-of-type(1) .tabs__radio:checked) .tabs__panel:nth-of-type(1) {
+.tabs__tab-label {
+  font-size: var(--text-m);
+}
+
+.tabs__panels {
   display: grid;
 }
 
-.tabs__set:has(.tabs__tab:nth-of-type(2) .tabs__radio:checked) .tabs__panel:nth-of-type(2) {
+.tabs__items {
   display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-l);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @media (max-width: 1079px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  @media (max-width: 767px) {
+    grid-template-columns: 1fr;
+  }
 }
 
-.tabs__set:has(.tabs__tab:nth-of-type(3) .tabs__radio:checked) .tabs__panel:nth-of-type(3) {
-  display: grid;
+.tabs__item {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: var(--space-xs);
+  color: var(--text-color);
+}
+
+.tabs__icon {
+  flex-shrink: 0;
+  color: var(--text-color);
+}
+
+.tabs__item-text {
+  margin: 0;
+  color: var(--text-color);
 }

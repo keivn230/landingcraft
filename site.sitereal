@@ -1298,27 +1298,23 @@
         },
         {
           "selector": ".tabs__inner",
-          "css": "inline-size: 100%;\nmax-inline-size: var(--content-width, 1280px);\nmargin-inline: auto;"
+          "css": "inline-size: 100%;\nmax-inline-size: var(--content-width);\nmargin-inline: auto;"
         },
         {
           "selector": ".tabs__head",
-          "css": "display: grid;\ngap: var(--space-s, .75rem);\nmax-inline-size: 48rem;\njustify-items: start;"
-        },
-        {
-          "selector": ".tabs__tagline",
-          "css": "font-size: var(--text-s, .875rem);"
+          "css": "display: grid;\ngap: var(--space-l);\njustify-items: start;"
         },
         {
           "selector": ".tabs__set",
-          "css": "display: grid;\ngap: var(--space-l, 1.5rem);\nalign-content: start;"
+          "css": "display: grid;\ngap: var(--space-l);\nalign-content: start;\n\n&:has(.tabs__tab:nth-of-type(1) .tabs__radio:checked) .tabs__panel:nth-of-type(1) {\n  display: block;\n}\n&:has(.tabs__tab:nth-of-type(2) .tabs__radio:checked) .tabs__panel:nth-of-type(2) {\n  display: block;\n}\n&:has(.tabs__tab:nth-of-type(3) .tabs__radio:checked) .tabs__panel:nth-of-type(3) {\n  display: block;\n}"
         },
         {
           "selector": ".tabs__list",
-          "css": "display: flex;\nflex-direction: row;\nflex-wrap: wrap;\ngap: var(--space-xs, .5rem);\nborder-block-end: var(--border, 1px solid color-mix(in srgb, currentColor 15%, transparent));"
+          "css": "display: flex;\nflex-direction: row;\nflex-wrap: wrap;\nalign-items: center;\njustify-content: space-evenly;\ngap: var(--space-xs);"
         },
         {
           "selector": ".tabs__tab",
-          "css": "position: relative;\ndisplay: inline-flex;\nalign-items: center;\npadding: var(--space-s, .75rem) var(--space-m, 1rem);\nmargin-block-end: -1px;\nborder-block-end: 2px solid transparent;\ncursor: pointer;\n\n/* The ring belongs to the tab: the control that takes the focus is the\n   radio inside it, and the radio is off the screen. */\n&:has(.tabs__radio:focus-visible) {\n  outline: var(--focus-width, 2px) var(--focus-style, solid) var(--focus-color, currentColor);\n  outline-offset: var(--focus-offset, 2px);\n}\n\n&:has(.tabs__radio:checked) {\n  border-block-end-color: currentColor;\n}"
+          "css": "position: relative;\ndisplay: inline-flex;\nalign-items: center;\npadding: var(--space-xs) var(--space-m);\nborder-radius: var(--radius-m);\ncolor: var(--text-color);\ncursor: pointer;\n\n&:hover {\n  color: var(--link-color-hover);\n}\n&:has(.tabs__radio:checked) {\n  color: var(--white);\n  background-color: var(--primary);\n}\n&:has(.tabs__radio:focus-visible) {\n  outline: var(--focus-width) var(--focus-style) var(--focus-color);\n  outline-offset: var(--focus-offset);\n}"
         },
         {
           "selector": ".tabs__radio",
@@ -1326,23 +1322,35 @@
         },
         {
           "selector": ".tabs__panel",
-          "css": "display: none;\ngap: var(--space-xs, .5rem);"
+          "css": "display: none;"
         },
         {
-          "selector": ".tabs__panel-title",
-          "css": "font-size: var(--h4, 1.75rem);"
+          "selector": ".tabs__intro",
+          "css": "margin: 0;\ncolor: var(--text-color);"
         },
         {
-          "selector": ".tabs__set:has(.tabs__tab:nth-of-type(1) .tabs__radio:checked) .tabs__panel:nth-of-type(1)",
+          "selector": ".tabs__tab-label",
+          "css": "font-size: var(--text-m);"
+        },
+        {
+          "selector": ".tabs__panels",
           "css": "display: grid;"
         },
         {
-          "selector": ".tabs__set:has(.tabs__tab:nth-of-type(2) .tabs__radio:checked) .tabs__panel:nth-of-type(2)",
-          "css": "display: grid;"
+          "selector": ".tabs__items",
+          "css": "display: grid;\ngrid-template-columns: repeat(4, minmax(0, 1fr));\ngap: var(--space-l);\nmargin: 0;\npadding: 0;\nlist-style: none;\n\n@media (max-width: 1079px) {\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n}\n@media (max-width: 767px) {\n  grid-template-columns: 1fr;\n}"
         },
         {
-          "selector": ".tabs__set:has(.tabs__tab:nth-of-type(3) .tabs__radio:checked) .tabs__panel:nth-of-type(3)",
-          "css": "display: grid;"
+          "selector": ".tabs__item",
+          "css": "display: flex;\nflex-direction: row;\nalign-items: flex-start;\ngap: var(--space-xs);\ncolor: var(--text-color);"
+        },
+        {
+          "selector": ".tabs__icon",
+          "css": "flex-shrink: 0;\ncolor: var(--text-color);"
+        },
+        {
+          "selector": ".tabs__item-text",
+          "css": "margin: 0;\ncolor: var(--text-color);"
         }
       ]
     }
@@ -6848,6 +6856,18 @@
                       "classes": [
                         "tabs__title"
                       ]
+                    },
+                    {
+                      "tag": "p",
+                      "classes": [
+                        "tabs__intro"
+                      ],
+                      "attrs": {
+                        "builder-data-element": "text"
+                      },
+                      "text": "Hull size, layout and equipment can be customized to your requirements.",
+                      "name": "intro",
+                      "id": "p-myayeaic-2682"
                     }
                   ],
                   "classes": [
@@ -6882,9 +6902,9 @@
                                 "builder-data-element": "form-check-input",
                                 "type": "radio",
                                 "name": "tabs",
-                                "value": "overview",
+                                "value": "specifications",
                                 "checked": "",
-                                "id": "f-tabs-myaxt88630"
+                                "id": "f-tabs-specifications"
                               },
                               "classes": [
                                 "tabs__radio"
@@ -6896,7 +6916,7 @@
                               "attrs": {
                                 "builder-data-element": "span"
                               },
-                              "text": "Overview",
+                              "text": "Specifications",
                               "classes": [
                                 "tabs__tab-label"
                               ]
@@ -6920,8 +6940,8 @@
                                 "builder-data-element": "form-check-input",
                                 "type": "radio",
                                 "name": "tabs",
-                                "value": "details",
-                                "id": "f-tabs-myaxt88631"
+                                "value": "standards",
+                                "id": "f-tabs-standards"
                               },
                               "classes": [
                                 "tabs__radio"
@@ -6933,7 +6953,7 @@
                               "attrs": {
                                 "builder-data-element": "span"
                               },
-                              "text": "Details",
+                              "text": "Standards",
                               "classes": [
                                 "tabs__tab-label"
                               ]
@@ -6957,8 +6977,8 @@
                                 "builder-data-element": "form-check-input",
                                 "type": "radio",
                                 "name": "tabs",
-                                "value": "pricing",
-                                "id": "f-tabs-myaxt88632"
+                                "value": "options",
+                                "id": "f-tabs-options"
                               },
                               "classes": [
                                 "tabs__radio"
@@ -6970,7 +6990,7 @@
                               "attrs": {
                                 "builder-data-element": "span"
                               },
-                              "text": "Pricing",
+                              "text": "Options",
                               "classes": [
                                 "tabs__tab-label"
                               ]
@@ -7000,26 +7020,70 @@
                           },
                           "children": [
                             {
-                              "id": "h3-myaxt886-15017",
-                              "tag": "h3",
-                              "attrs": {
-                                "builder-data-element": "heading"
-                              },
-                              "text": "Overview",
+                              "tag": "ul",
                               "classes": [
-                                "tabs__panel-title"
-                              ]
-                            },
-                            {
-                              "id": "p-myaxt886-15018",
-                              "tag": "p",
+                                "tabs__items"
+                              ],
                               "attrs": {
-                                "builder-data-element": "text"
+                                "builder-data-element": "list"
                               },
-                              "text": "What this is, in the fewest words that are still true.",
-                              "classes": [
-                                "tabs__panel-text"
-                              ]
+                              "children": [
+                                {
+                                  "tag": "loop",
+                                  "attrs": {
+                                    "builder-data-element": "loop"
+                                  },
+                                  "loop": {
+                                    "source": "custom",
+                                    "custom": "infoSpecs",
+                                    "itemName": "i"
+                                  },
+                                  "children": [
+                                    {
+                                      "tag": "li",
+                                      "classes": [
+                                        "tabs__item"
+                                      ],
+                                      "attrs": {
+                                        "builder-data-element": "text"
+                                      },
+                                      "children": [
+                                        {
+                                          "tag": "svg",
+                                          "classes": [
+                                            "tabs__icon"
+                                          ],
+                                          "attrs": {
+                                            "builder-data-element": "icon",
+                                            "aria-hidden": "true",
+                                            "xmlns": "http://www.w3.org/2000/svg",
+                                            "width": "24",
+                                            "height": "24",
+                                            "viewBox": "0 0 24 24",
+                                            "fill": "none"
+                                          },
+                                          "html": "<path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m20 6.5-11 11-5-5\" vector-effect=\"non-scaling-stroke\"></path>",
+                                          "id": "svg-myayf0n2-2686"
+                                        },
+                                        {
+                                          "tag": "p",
+                                          "classes": [
+                                            "tabs__item-text"
+                                          ],
+                                          "attrs": {
+                                            "builder-data-element": "text"
+                                          },
+                                          "text": "{i.text}",
+                                          "id": "p-myayf0n2-2687"
+                                        }
+                                      ],
+                                      "id": "li-myayf0n2-2685"
+                                    }
+                                  ],
+                                  "id": "loop-myayf0n2-2684"
+                                }
+                              ],
+                              "id": "ul-myayf0n2-2683"
                             }
                           ],
                           "classes": [
@@ -7034,26 +7098,70 @@
                           },
                           "children": [
                             {
-                              "id": "h3-myaxt886-15020",
-                              "tag": "h3",
-                              "attrs": {
-                                "builder-data-element": "heading"
-                              },
-                              "text": "Details",
+                              "tag": "ul",
                               "classes": [
-                                "tabs__panel-title"
-                              ]
-                            },
-                            {
-                              "id": "p-myaxt886-15021",
-                              "tag": "p",
+                                "tabs__items"
+                              ],
                               "attrs": {
-                                "builder-data-element": "text"
+                                "builder-data-element": "list"
                               },
-                              "text": "The part somebody who is already interested came here to read.",
-                              "classes": [
-                                "tabs__panel-text"
-                              ]
+                              "children": [
+                                {
+                                  "tag": "loop",
+                                  "attrs": {
+                                    "builder-data-element": "loop"
+                                  },
+                                  "loop": {
+                                    "source": "custom",
+                                    "custom": "infoStandards",
+                                    "itemName": "i"
+                                  },
+                                  "children": [
+                                    {
+                                      "tag": "li",
+                                      "classes": [
+                                        "tabs__item"
+                                      ],
+                                      "attrs": {
+                                        "builder-data-element": "text"
+                                      },
+                                      "children": [
+                                        {
+                                          "tag": "svg",
+                                          "classes": [
+                                            "tabs__icon"
+                                          ],
+                                          "attrs": {
+                                            "builder-data-element": "icon",
+                                            "aria-hidden": "true",
+                                            "xmlns": "http://www.w3.org/2000/svg",
+                                            "width": "24",
+                                            "height": "24",
+                                            "viewBox": "0 0 24 24",
+                                            "fill": "none"
+                                          },
+                                          "html": "<path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m20 6.5-11 11-5-5\" vector-effect=\"non-scaling-stroke\"></path>",
+                                          "id": "svg-myayf6d6-2691"
+                                        },
+                                        {
+                                          "tag": "p",
+                                          "classes": [
+                                            "tabs__item-text"
+                                          ],
+                                          "attrs": {
+                                            "builder-data-element": "text"
+                                          },
+                                          "text": "{i.text}",
+                                          "id": "p-myayf6d6-2692"
+                                        }
+                                      ],
+                                      "id": "li-myayf6d6-2690"
+                                    }
+                                  ],
+                                  "id": "loop-myayf6d6-2689"
+                                }
+                              ],
+                              "id": "ul-myayf6d6-2688"
                             }
                           ],
                           "classes": [
@@ -7068,26 +7176,70 @@
                           },
                           "children": [
                             {
-                              "id": "h3-myaxt886-15023",
-                              "tag": "h3",
-                              "attrs": {
-                                "builder-data-element": "heading"
-                              },
-                              "text": "Pricing",
+                              "tag": "ul",
                               "classes": [
-                                "tabs__panel-title"
-                              ]
-                            },
-                            {
-                              "id": "p-myaxt886-15024",
-                              "tag": "p",
+                                "tabs__items"
+                              ],
                               "attrs": {
-                                "builder-data-element": "text"
+                                "builder-data-element": "list"
                               },
-                              "text": "What it costs, and what changes at each step.",
-                              "classes": [
-                                "tabs__panel-text"
-                              ]
+                              "children": [
+                                {
+                                  "tag": "loop",
+                                  "attrs": {
+                                    "builder-data-element": "loop"
+                                  },
+                                  "loop": {
+                                    "source": "custom",
+                                    "custom": "infoOptions",
+                                    "itemName": "i"
+                                  },
+                                  "children": [
+                                    {
+                                      "tag": "li",
+                                      "classes": [
+                                        "tabs__item"
+                                      ],
+                                      "attrs": {
+                                        "builder-data-element": "text"
+                                      },
+                                      "children": [
+                                        {
+                                          "tag": "svg",
+                                          "classes": [
+                                            "tabs__icon"
+                                          ],
+                                          "attrs": {
+                                            "builder-data-element": "icon",
+                                            "aria-hidden": "true",
+                                            "xmlns": "http://www.w3.org/2000/svg",
+                                            "width": "24",
+                                            "height": "24",
+                                            "viewBox": "0 0 24 24",
+                                            "fill": "none"
+                                          },
+                                          "html": "<path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"m20 6.5-11 11-5-5\" vector-effect=\"non-scaling-stroke\"></path>",
+                                          "id": "svg-myayf6d6-2696"
+                                        },
+                                        {
+                                          "tag": "p",
+                                          "classes": [
+                                            "tabs__item-text"
+                                          ],
+                                          "attrs": {
+                                            "builder-data-element": "text"
+                                          },
+                                          "text": "{i.text}",
+                                          "id": "p-myayf6d6-2697"
+                                        }
+                                      ],
+                                      "id": "li-myayf6d6-2695"
+                                    }
+                                  ],
+                                  "id": "loop-myayf6d6-2694"
+                                }
+                              ],
+                              "id": "ul-myayf6d6-2693"
                             }
                           ],
                           "classes": [
@@ -7111,7 +7263,8 @@
             }
           ],
           "classes": [
-            "tabs"
+            "tabs",
+            "section"
           ]
         },
         {
@@ -7513,60 +7666,7 @@
         {
           "id": "sheet-myaxnhr1-1",
           "name": "Page",
-          "rules": [
-            {
-              "selector": ".products-info__content",
-              "css": "display: grid;\ngap: var(--space-xl);"
-            },
-            {
-              "selector": ".products-info__intro",
-              "css": "margin: 0;\ncolor: var(--text-color);\nalign-self: center;"
-            },
-            {
-              "selector": ".products-info__set",
-              "css": "display: grid;\ngap: var(--space-l);\nalign-content: start;\n\n&:has(.products-info__tab:nth-of-type(1) .products-info__radio:checked) .products-info__panel:nth-of-type(1) {\n  display: block;\n}\n&:has(.products-info__tab:nth-of-type(2) .products-info__radio:checked) .products-info__panel:nth-of-type(2) {\n  display: block;\n}\n&:has(.products-info__tab:nth-of-type(3) .products-info__radio:checked) .products-info__panel:nth-of-type(3) {\n  display: block;\n}"
-            },
-            {
-              "selector": ".products-info__list",
-              "css": "display: flex;\nflex-direction: row;\nflex-wrap: wrap;\nalign-items: center;\njustify-content: space-evenly;\ngap: var(--space-xs);"
-            },
-            {
-              "selector": ".products-info__tab",
-              "css": "position: relative;\ndisplay: inline-flex;\nalign-items: center;\npadding: var(--space-xs) var(--space-m);\nborder-radius: var(--radius-m);\ncolor: var(--text-color);\ncursor: pointer;\n\n&:hover {\n  color: var(--link-color-hover);\n}\n&:has(.products-info__radio:checked) {\n  color: var(--white);\n  background-color: var(--primary);\n}\n&:has(.products-info__radio:focus-visible) {\n  outline: var(--focus-width) var(--focus-style) var(--focus-color);\n  outline-offset: var(--focus-offset);\n}"
-            },
-            {
-              "selector": ".products-info__radio",
-              "css": "position: absolute;\ninline-size: 1px;\nblock-size: 1px;\nopacity: 0;\npointer-events: none;\nmargin: 0;"
-            },
-            {
-              "selector": ".products-info__tab-label",
-              "css": "font-size: var(--text-m);"
-            },
-            {
-              "selector": ".products-info__panels",
-              "css": "display: grid;"
-            },
-            {
-              "selector": ".products-info__panel",
-              "css": "display: none;"
-            },
-            {
-              "selector": ".products-info__items",
-              "css": "display: grid;\ngrid-template-columns: repeat(4, minmax(0, 1fr));\ngap: var(--space-l);\nmargin: 0;\npadding: 0;\nlist-style: none;\n\n@media (max-width: 1079px) {\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n}\n@media (max-width: 767px) {\n  grid-template-columns: 1fr;\n}"
-            },
-            {
-              "selector": ".products-info__item",
-              "css": "display: flex;\nflex-direction: row;\nalign-items: flex-start;\ngap: var(--space-xs);\ncolor: var(--text-color);"
-            },
-            {
-              "selector": ".products-info__icon",
-              "css": "flex-shrink: 0;\ncolor: var(--text-color);"
-            },
-            {
-              "selector": ".products-info__item-text",
-              "css": "margin: 0;\ncolor: var(--text-color);"
-            }
-          ]
+          "rules": []
         }
       ],
       "seo": {
@@ -11842,14 +11942,13 @@
     "src/pages/contact-us.astro": "255e73510b5af364",
     "src/pages/index.astro": "4e0b6cbeef29f73a*cd08cbbd9f224251",
     "src/pages/privacy-policy.astro": "528151adcfb01ff8",
-    "src/pages/product/[...productEntry].astro": "d4f37f390e8d1426",
+    "src/pages/product/[...productEntry].astro": "7ec4560bb565c638",
     "src/pages/products/[...productsEntry].astro": "cef1ba465b557bda",
     "src/pages/products/index.astro": "e87eedd722404c6b",
     "src/pages/thank-you.astro": "f989bd8765e1ea91*72ae0a07ad04e445",
     "src/styles/generated/framework.css": "7315d705aa2267bb",
-    "src/styles/generated/global.css": "680dd07a4d18fd09",
+    "src/styles/generated/global.css": "f794acb6668c637d",
     "src/styles/generated/pages/_entry-blog.css": "4edb83e7ce4a59ce",
-    "src/styles/generated/pages/_entry-product.css": "f1aace0e6f2e417b",
     "src/styles/generated/popups/inquiry-modal.css": "f03942a3a5e1e73d",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/templates/tpl-mxsecpq5-1.css": "bf8789af34e281e4"
