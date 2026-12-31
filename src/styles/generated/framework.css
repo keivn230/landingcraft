@@ -146,10 +146,10 @@
   --content-gap: var(--content-spacing);
   --grid-gap: var(--space-m);
   --site-padding: clamp(1rem, 4vw, 2.5rem);
-  --container-spacing: var(--space-l);
-  --content-spacing: var(--space-m);
+  --container-spacing: 32px;
+  --content-spacing: 16px;
   --content-gap: var(--content-spacing);
-  --content-width: 1280px;
+  --content-width: 1366px;
   --content-width-inset: min(var(--content-width), calc(100% - 2 * var(--site-padding)));
   --text-xs: clamp(0.694rem, 0.685rem + 0.038vw, 0.72rem);
   --text-s: clamp(0.833rem, 0.81rem + 0.1vw, 0.9rem);
@@ -1003,7 +1003,7 @@
 :where([data-nav-drop="full"] > [builder-data-element="nav-mega"]) {
   border-radius: 0;
   border-inline: 0;
-  padding-inline: max(var(--site-padding, clamp(1rem, 4vw, 2.5rem)), calc((var(--nav-full-size, 100%) - var(--content-width, 1280px)) / 2));
+  padding-inline: max(var(--site-padding, clamp(1rem, 4vw, 2.5rem)), calc((var(--nav-full-size, 100%) - var(--content-width, 1366px)) / 2));
 }
 
 :where([builder-data-element="nav-panel"]) {
@@ -1781,12 +1781,12 @@
 }
 
 :where([builder-data-element="form-steps"] > [data-form-part="step"][data-form-current]) {
-  gap: var(--content-gap, clamp(1rem, 0.824rem + 0.751vw, 1.5rem));
+  gap: var(--content-gap, 16px);
 }
 
 :where([builder-data-element="form-step"]) {
   display: grid;
-  gap: var(--content-gap, clamp(1rem, 0.824rem + 0.751vw, 1.5rem));
+  gap: var(--content-gap, 16px);
 }
 
 :where([builder-data-element="form-step-indicator"]) {
@@ -1833,7 +1833,7 @@
 
 :where([builder-data-element="form-repeat-item"]) {
   display: grid;
-  gap: var(--content-gap, clamp(1rem, 0.824rem + 0.751vw, 1.5rem));
+  gap: var(--content-gap, 16px);
   padding: var(--space-s, clamp(0.667rem, 0.549rem + 0.501vw, 1rem));
   border: var(--border, 1px solid #d6d6dc);
   border-radius: var(--radius-s, calc(8px / 2));
@@ -2081,7 +2081,7 @@
 :where([builder-data-element="filter"]) {
   display: flex;
   flex-direction: column;
-  gap: var(--content-spacing, clamp(1rem, 0.824rem + 0.751vw, 1.5rem));
+  gap: var(--content-spacing, 16px);
 }
 
 :where([builder-data-element="filter"] > [builder-data-element="flex"]) {
@@ -2099,7 +2099,7 @@
 :where([builder-data-element="filter"] > [builder-data-element="div"]) {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));
-  gap: var(--content-spacing, clamp(1rem, 0.824rem + 0.751vw, 1.5rem));
+  gap: var(--content-spacing, 16px);
 }
 
 :where([builder-data-element="filter"] > [builder-data-element="div"] > [data-filter-item]), :where([builder-data-element="filter"] > [builder-data-element="div"] > [builder-data-element="div"]) {
@@ -2430,7 +2430,7 @@
 :where([builder-data-element="shop-grid"]) {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr));
-  gap: var(--content-spacing, clamp(1rem, 0.824rem + 0.751vw, 1.5rem));
+  gap: var(--content-spacing, 16px);
 }
 
 :where([builder-data-element="shop-card"]) {
@@ -2559,7 +2559,7 @@
 :where([builder-data-element="shop-details"]) {
   display: flex;
   flex-direction: column;
-  gap: var(--content-spacing, clamp(1rem, 0.824rem + 0.751vw, 1.5rem));
+  gap: var(--content-spacing, 16px);
 }
 
 :where([builder-data-element="shop-details"] > :where(h1, h2, h3)) {
