@@ -11,6 +11,10 @@
   background: var(--surface);
   color: var(--text-color);
   border-radius: var(--radius-m);
+
+  &:not(:popover-open) {
+    display: none;
+  }
 }
 
 .inquiry-modal__close {

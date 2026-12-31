@@ -4777,7 +4777,7 @@
           "rules": [
             {
               "selector": ".inquiry-modal",
-              "css": "display: grid;\ngap: var(--space-s);\ninline-size: min(100%, 37rem);\nmax-block-size: calc(100vh - var(--space-xxl));\noverflow: auto;\npadding: var(--space-xl);\nbackground: var(--surface);\ncolor: var(--text-color);\nborder-radius: var(--radius-m);"
+              "css": "display: grid;\ngap: var(--space-s);\ninline-size: min(100%, 37rem);\nmax-block-size: calc(100vh - var(--space-xxl));\noverflow: auto;\npadding: var(--space-xl);\nbackground: var(--surface);\ncolor: var(--text-color);\nborder-radius: var(--radius-m);\n\n&:not(:popover-open) {\n  display: none;\n}"
             },
             {
               "selector": ".inquiry-modal__close",
@@ -11949,7 +11949,7 @@
     "src/styles/generated/framework.css": "7315d705aa2267bb",
     "src/styles/generated/global.css": "f794acb6668c637d",
     "src/styles/generated/pages/_entry-blog.css": "4edb83e7ce4a59ce",
-    "src/styles/generated/popups/inquiry-modal.css": "f03942a3a5e1e73d",
+    "src/styles/generated/popups/inquiry-modal.css": "50d587be5e8c6d0f",
     "src/styles/generated/reset.css": "0d701446b73740b0",
     "src/styles/generated/templates/tpl-mxsecpq5-1.css": "bf8789af34e281e4"
   }
