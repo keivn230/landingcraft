@@ -36,6 +36,7 @@ import SiterealImage from '../../components/SiterealImage.astro';
 import '../../styles/generated/framework.css';
 import '../../styles/generated/global.css';
 import '../../styles/generated/templates/tpl-mxsecpq5-1.css';
+import '../../styles/generated/pages/_entry-product.css';
 import '../../styles/generated/popups/inquiry-modal.css';
 import InquiryFormPopup from '../../components/popups/InquiryFormPopup.astro';
 import { models } from '../../data/site';
@@ -48,6 +49,23 @@ const introGroups = companyIntroGroups.map((g) => ({ ...g, images: g.images.map(
 const relatedProducts = (entry.related || []).map((id: string) => models.find((m) => m.slug === id)).filter((m): m is (typeof models)[number] => Boolean(m)).map((m) => ({ name: m.name, image: '/uploads/' + m.image, href: '/product/' + m.slug + '/' }));
 const seoDescription = metaDescriptions[entry.id] || entry.title;
 const seoTitle = seoTitles[entry.id] || entry.title;
+
+const infoTabCounts: Record<string, [number, number]> = {
+  '7-9m-landing-craft': [10, 18],
+  '9m-landing-craft': [6, 12],
+  '10m-landing-craft': [9, 14],
+  '11m-landing-craft': [10, 15],
+  '12m-landing-craft': [10, 15],
+  '14m-landing-craft': [10, 14],
+  '15m-landing-craft': [10, 14],
+  '18m-landing-craft': [6, 15],
+  '21m-cargo-landing-craft': [6, 15],
+  '21m-passenger-landing-craft': [6, 15],
+};
+const [infoSpecCount, infoStandardCount] = infoTabCounts[entry.id] || [10, 14];
+const infoSpecs = (entry.info || []).slice(0, infoSpecCount);
+const infoStandards = (entry.info || []).slice(infoSpecCount, infoSpecCount + infoStandardCount);
+const infoOptions = (entry.info || []).slice(infoSpecCount + infoStandardCount);
 ---
 <Base title={seoTitle} description={seoDescription} image={entry.image && URL.canParse(entry.image, "https://poseidonlandingcraft.com") ? new URL(entry.image, "https://poseidonlandingcraft.com").href : undefined} siteName="Poseidon Boat" canonical={`https://poseidonlandingcraft.com${entry.url}`} lang="en-us">
   <Fragment slot="head">
@@ -73,14 +91,41 @@ const seoTitle = seoTitles[entry.id] || entry.title;
       </div>
     </div>
   </section>
-  <section class="section" builder-data-element="section">
-    <div class="container" builder-data-element="container">
-      <h2 class="section__title" builder-data-element="heading">Product Information</h2>
-      <ul class="products-intro__list" builder-data-element="list">
-        {((entry.info ?? []) as any[]).map((i) => (
-          <li class="products-intro__item" builder-data-element="text">{i.text}</li>
-        ))}
-      </ul>
+  <section class="tabs" builder-data-element="section">
+    <div class="tabs__inner" builder-data-element="container">
+      <div class="tabs__head" builder-data-element="div">
+        <h2 class="tabs__title" builder-data-element="heading">Product Information</h2>
+      </div>
+      <div class="tabs__set" builder-data-element="div">
+        <div class="tabs__list" builder-data-element="div">
+          <label class="tabs__tab" builder-data-element="form-check">
+            <input class="tabs__radio" builder-data-element="form-check-input" type="radio" name="tabs" value="overview" checked="" id="f-tabs-myaxt88630" />
+            <span class="tabs__tab-label" builder-data-element="span">Overview</span>
+          </label>
+          <label class="tabs__tab" builder-data-element="form-check">
+            <input class="tabs__radio" builder-data-element="form-check-input" type="radio" name="tabs" value="details" id="f-tabs-myaxt88631" />
+            <span class="tabs__tab-label" builder-data-element="span">Details</span>
+          </label>
+          <label class="tabs__tab" builder-data-element="form-check">
+            <input class="tabs__radio" builder-data-element="form-check-input" type="radio" name="tabs" value="pricing" id="f-tabs-myaxt88632" />
+            <span class="tabs__tab-label" builder-data-element="span">Pricing</span>
+          </label>
+        </div>
+        <div class="tabs__panels" builder-data-element="div">
+          <div class="tabs__panel" builder-data-element="div">
+            <h3 class="tabs__panel-title" builder-data-element="heading">Overview</h3>
+            <p class="tabs__panel-text" builder-data-element="text">What this is, in the fewest words that are still true.</p>
+          </div>
+          <div class="tabs__panel" builder-data-element="div">
+            <h3 class="tabs__panel-title" builder-data-element="heading">Details</h3>
+            <p class="tabs__panel-text" builder-data-element="text">The part somebody who is already interested came here to read.</p>
+          </div>
+          <div class="tabs__panel" builder-data-element="div">
+            <h3 class="tabs__panel-title" builder-data-element="heading">Pricing</h3>
+            <p class="tabs__panel-text" builder-data-element="text">What it costs, and what changes at each step.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
   <section class="section" builder-data-element="section">

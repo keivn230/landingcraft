@@ -1599,3 +1599,85 @@ a.contact-row__text:hover {
     padding-block: 40px;
   }
 }
+
+.tabs__inner {
+  inline-size: 100%;
+  max-inline-size: var(--content-width, 1280px);
+  margin-inline: auto;
+}
+
+.tabs__head {
+  display: grid;
+  gap: var(--space-s, .75rem);
+  max-inline-size: 48rem;
+  justify-items: start;
+}
+
+.tabs__tagline {
+  font-size: var(--text-s, .875rem);
+}
+
+.tabs__set {
+  display: grid;
+  gap: var(--space-l, 1.5rem);
+  align-content: start;
+}
+
+.tabs__list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: var(--space-xs, .5rem);
+  border-block-end: var(--border, 1px solid color-mix(in srgb, currentColor 15%, transparent));
+}
+
+.tabs__tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-s, .75rem) var(--space-m, 1rem);
+  margin-block-end: -1px;
+  border-block-end: 2px solid transparent;
+  cursor: pointer;
+
+  /* The ring belongs to the tab: the control that takes the focus is the
+     radio inside it, and the radio is off the screen. */
+  &:has(.tabs__radio:focus-visible) {
+    outline: var(--focus-width, 2px) var(--focus-style, solid) var(--focus-color, currentColor);
+    outline-offset: var(--focus-offset, 2px);
+  }
+
+  &:has(.tabs__radio:checked) {
+    border-block-end-color: currentColor;
+  }
+}
+
+.tabs__radio {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  opacity: 0;
+  pointer-events: none;
+  margin: 0;
+}
+
+.tabs__panel {
+  display: none;
+  gap: var(--space-xs, .5rem);
+}
+
+.tabs__panel-title {
+  font-size: var(--h4, 1.75rem);
+}
+
+.tabs__set:has(.tabs__tab:nth-of-type(1) .tabs__radio:checked) .tabs__panel:nth-of-type(1) {
+  display: grid;
+}
+
+.tabs__set:has(.tabs__tab:nth-of-type(2) .tabs__radio:checked) .tabs__panel:nth-of-type(2) {
+  display: grid;
+}
+
+.tabs__set:has(.tabs__tab:nth-of-type(3) .tabs__radio:checked) .tabs__panel:nth-of-type(3) {
+  display: grid;
+}
